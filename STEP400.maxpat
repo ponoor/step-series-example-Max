@@ -11040,6 +11040,210 @@
                         "boxes": [
                             {
                                 "box": {
+                                    "id": "obj-125",
+                                    "maxclass": "newobj",
+                                    "numinlets": 0,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patcher": {
+                                        "fileversion": 1,
+                                        "appversion": {
+                                            "major": 9,
+                                            "minor": 2,
+                                            "revision": 2,
+                                            "architecture": "x64",
+                                            "modernui": 1
+                                        },
+                                        "classnamespace": "box",
+                                        "rect": [ 100.0, 100.0, 340.0, 240.0 ],
+                                        "boxes": [
+                                            {
+                                                "box": {
+                                                    "comment": "",
+                                                    "id": "obj-1",
+                                                    "index": 1,
+                                                    "maxclass": "outlet",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 0,
+                                                    "patching_rect": [ 22.25, 190.0, 30.0, 30.0 ]
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-117",
+                                                    "maxclass": "comment",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 0,
+                                                    "patching_rect": [ 22.25, 29.0, 275.0, 20.0 ],
+                                                    "text": "Sets the target positions for all 4 motors at once."
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "dontreplace": 1,
+                                                    "id": "obj-114",
+                                                    "maxclass": "message",
+                                                    "numinlets": 2,
+                                                    "numoutlets": 1,
+                                                    "outlettype": [ "" ],
+                                                    "patching_rect": [ 45.0, 153.0, 215.0, 22.0 ]
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-111",
+                                                    "maxclass": "comment",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 0,
+                                                    "patching_rect": [ 224.0, 54.0, 49.0, 20.0 ],
+                                                    "text": "motor 4"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-112",
+                                                    "maxclass": "number",
+                                                    "maximum": 2097151,
+                                                    "minimum": -2097152,
+                                                    "numinlets": 1,
+                                                    "numoutlets": 2,
+                                                    "outlettype": [ "", "bang" ],
+                                                    "parameter_enable": 0,
+                                                    "patching_rect": [ 224.5, 79.0, 50.0, 22.0 ],
+                                                    "varname": "arg__setTargetPositionList__3"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-109",
+                                                    "maxclass": "comment",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 0,
+                                                    "patching_rect": [ 173.0, 54.0, 49.0, 20.0 ],
+                                                    "text": "motor 3"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-110",
+                                                    "maxclass": "number",
+                                                    "maximum": 2097151,
+                                                    "minimum": -2097152,
+                                                    "numinlets": 1,
+                                                    "numoutlets": 2,
+                                                    "outlettype": [ "", "bang" ],
+                                                    "parameter_enable": 0,
+                                                    "patching_rect": [ 173.5, 79.0, 50.0, 22.0 ],
+                                                    "varname": "arg__setTargetPositionList__2"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-107",
+                                                    "maxclass": "comment",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 0,
+                                                    "patching_rect": [ 122.0, 54.0, 49.0, 20.0 ],
+                                                    "text": "motor 2"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-108",
+                                                    "maxclass": "number",
+                                                    "maximum": 2097151,
+                                                    "minimum": -2097152,
+                                                    "numinlets": 1,
+                                                    "numoutlets": 2,
+                                                    "outlettype": [ "", "bang" ],
+                                                    "parameter_enable": 0,
+                                                    "patching_rect": [ 122.5, 79.0, 50.0, 22.0 ],
+                                                    "varname": "arg__setTargetPositionList__1"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-106",
+                                                    "maxclass": "comment",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 0,
+                                                    "patching_rect": [ 71.0, 54.0, 49.0, 20.0 ],
+                                                    "text": "motor 1"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-101",
+                                                    "maxclass": "number",
+                                                    "maximum": 2097151,
+                                                    "minimum": -2097152,
+                                                    "numinlets": 1,
+                                                    "numoutlets": 2,
+                                                    "outlettype": [ "", "bang" ],
+                                                    "parameter_enable": 0,
+                                                    "patching_rect": [ 71.5, 79.0, 50.0, 22.0 ],
+                                                    "varname": "arg__setTargetPositionList__0"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-95",
+                                                    "maxclass": "newobj",
+                                                    "numinlets": 5,
+                                                    "numoutlets": 1,
+                                                    "outlettype": [ "" ],
+                                                    "patching_rect": [ 22.25, 110.0, 185.0, 22.0 ],
+                                                    "text": "pak /setTargetPositionList 0 0 0 0"
+                                                }
+                                            }
+                                        ],
+                                        "lines": [
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-1", 0 ],
+                                                    "source": [ "obj-95", 0 ]
+                                                }
+                                            },
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-95", 1 ],
+                                                    "source": [ "obj-101", 0 ]
+                                                }
+                                            },
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-95", 2 ],
+                                                    "source": [ "obj-108", 0 ]
+                                                }
+                                            },
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-95", 3 ],
+                                                    "source": [ "obj-110", 0 ]
+                                                }
+                                            },
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-95", 4 ],
+                                                    "source": [ "obj-112", 0 ]
+                                                }
+                                            },
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-114", 1 ],
+                                                    "order": 0,
+                                                    "source": [ "obj-95", 0 ]
+                                                }
+                                            }
+                                        ]
+                                    },
+                                    "patching_rect": [ 22.25, 550.0, 115.0, 22.0 ],
+                                    "text": "p servo_positions",
+                                    "varname": "swap__servo_positions"
+                                }
+                            },
+                            {
+                                "box": {
                                     "hidden": 1,
                                     "id": "obj-116",
                                     "maxclass": "message",
@@ -11603,147 +11807,12 @@
                             },
                             {
                                 "box": {
-                                    "id": "obj-117",
-                                    "maxclass": "comment",
-                                    "numinlets": 1,
-                                    "numoutlets": 0,
-                                    "patching_rect": [ 22.25, 469.0, 275.0, 20.0 ],
-                                    "text": "Sets the target positions for all 4 motors at once.",
-                                    "varname": "swap__servo_positions__1"
-                                }
-                            },
-                            {
-                                "box": {
                                     "id": "obj-115",
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 22.25, 623.0, 79.0, 22.0 ],
                                     "text": "s toSTEP400"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "dontreplace": 1,
-                                    "id": "obj-114",
-                                    "maxclass": "message",
-                                    "numinlets": 2,
-                                    "numoutlets": 1,
-                                    "outlettype": [ "" ],
-                                    "patching_rect": [ 45.0, 593.0, 215.0, 22.0 ],
-                                    "varname": "swap__servo_positions__7"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-111",
-                                    "maxclass": "comment",
-                                    "numinlets": 1,
-                                    "numoutlets": 0,
-                                    "patching_rect": [ 224.0, 494.0, 49.0, 20.0 ],
-                                    "text": "motor 4",
-                                    "varname": "swap__servo_positions__5"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-112",
-                                    "maxclass": "number",
-                                    "maximum": 2097151,
-                                    "minimum": -2097152,
-                                    "numinlets": 1,
-                                    "numoutlets": 2,
-                                    "outlettype": [ "", "bang" ],
-                                    "parameter_enable": 0,
-                                    "patching_rect": [ 224.5, 519.0, 50.0, 22.0 ],
-                                    "varname": "arg__setTargetPositionList__3"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-109",
-                                    "maxclass": "comment",
-                                    "numinlets": 1,
-                                    "numoutlets": 0,
-                                    "patching_rect": [ 173.0, 494.0, 49.0, 20.0 ],
-                                    "text": "motor 3",
-                                    "varname": "swap__servo_positions__4"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-110",
-                                    "maxclass": "number",
-                                    "maximum": 2097151,
-                                    "minimum": -2097152,
-                                    "numinlets": 1,
-                                    "numoutlets": 2,
-                                    "outlettype": [ "", "bang" ],
-                                    "parameter_enable": 0,
-                                    "patching_rect": [ 173.5, 519.0, 50.0, 22.0 ],
-                                    "varname": "arg__setTargetPositionList__2"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-107",
-                                    "maxclass": "comment",
-                                    "numinlets": 1,
-                                    "numoutlets": 0,
-                                    "patching_rect": [ 122.0, 494.0, 49.0, 20.0 ],
-                                    "text": "motor 2",
-                                    "varname": "swap__servo_positions__3"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-108",
-                                    "maxclass": "number",
-                                    "maximum": 2097151,
-                                    "minimum": -2097152,
-                                    "numinlets": 1,
-                                    "numoutlets": 2,
-                                    "outlettype": [ "", "bang" ],
-                                    "parameter_enable": 0,
-                                    "patching_rect": [ 122.5, 519.0, 50.0, 22.0 ],
-                                    "varname": "arg__setTargetPositionList__1"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-106",
-                                    "maxclass": "comment",
-                                    "numinlets": 1,
-                                    "numoutlets": 0,
-                                    "patching_rect": [ 71.0, 494.0, 49.0, 20.0 ],
-                                    "text": "motor 1",
-                                    "varname": "swap__servo_positions__2"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-101",
-                                    "maxclass": "number",
-                                    "maximum": 2097151,
-                                    "minimum": -2097152,
-                                    "numinlets": 1,
-                                    "numoutlets": 2,
-                                    "outlettype": [ "", "bang" ],
-                                    "parameter_enable": 0,
-                                    "patching_rect": [ 71.5, 519.0, 50.0, 22.0 ],
-                                    "varname": "arg__setTargetPositionList__0"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-95",
-                                    "maxclass": "newobj",
-                                    "numinlets": 5,
-                                    "numoutlets": 1,
-                                    "outlettype": [ "" ],
-                                    "patching_rect": [ 22.25, 550.0, 185.0, 22.0 ],
-                                    "text": "pak /setTargetPositionList 0 0 0 0",
-                                    "varname": "swap__servo_positions__6"
                                 }
                             },
                             {
@@ -12491,12 +12560,6 @@
                             },
                             {
                                 "patchline": {
-                                    "destination": [ "obj-95", 1 ],
-                                    "source": [ "obj-101", 0 ]
-                                }
-                            },
-                            {
-                                "patchline": {
                                     "destination": [ "obj-18", 0 ],
                                     "source": [ "obj-104", 1 ]
                                 }
@@ -12528,26 +12591,8 @@
                             },
                             {
                                 "patchline": {
-                                    "destination": [ "obj-95", 2 ],
-                                    "source": [ "obj-108", 0 ]
-                                }
-                            },
-                            {
-                                "patchline": {
                                     "destination": [ "obj-9", 0 ],
                                     "source": [ "obj-11", 0 ]
-                                }
-                            },
-                            {
-                                "patchline": {
-                                    "destination": [ "obj-95", 3 ],
-                                    "source": [ "obj-110", 0 ]
-                                }
-                            },
-                            {
-                                "patchline": {
-                                    "destination": [ "obj-95", 4 ],
-                                    "source": [ "obj-112", 0 ]
                                 }
                             },
                             {
@@ -12856,16 +12901,8 @@
                             },
                             {
                                 "patchline": {
-                                    "destination": [ "obj-114", 1 ],
-                                    "order": 0,
-                                    "source": [ "obj-95", 0 ]
-                                }
-                            },
-                            {
-                                "patchline": {
                                     "destination": [ "obj-115", 0 ],
-                                    "order": 1,
-                                    "source": [ "obj-95", 0 ]
+                                    "source": [ "obj-125", 0 ]
                                 }
                             }
                         ]
