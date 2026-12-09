@@ -1960,7 +1960,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 479.0, 572.0, 330.0, 34.0 ],
-                                    "text": "These commands set the driving parameters of the current mode.<br>See the PowerSTEP01 datasheet for details.<br>/setDecayModeParam can be changed only while the motor is in HiZ state."
+                                    "text": "These commands set the driving parameters of the current mode.\nSee the PowerSTEP01 datasheet for details.\n/setDecayModeParam can be changed only while the motor is in HiZ state."
                                 }
                             },
                             {
@@ -2239,7 +2239,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 40.0, 258.0, 407.0, 48.0 ],
-                                    "text": "The motor must be in HiZ state before switching (send /hardHiZ first).<br>When the motor is switched to the current mode, the 1/32, 1/64 and 1/128 microstep modes are changed to 1/16."
+                                    "text": "The motor must be in HiZ state before switching (send /hardHiZ first).\nWhen the motor is switched to the current mode, the 1/32, 1/64 and 1/128 microstep modes are changed to 1/16."
                                 }
                             },
                             {
@@ -2292,7 +2292,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 40.0, 52.0, 277.0, 20.0 ],
-                                    "text": "STEP400 starts in the voltage mode.<br>The motor must be in HiZ state to switch the mode (otherwise MotorNotHiZ is returned)."
+                                    "text": "STEP400 starts in the voltage mode.\nThe motor must be in HiZ state to switch the mode (otherwise MotorNotHiZ is returned)."
                                 }
                             },
                             {
@@ -5589,7 +5589,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 46.0, 58.0, 306.0, 48.0 ],
-                                    "text": "The speed profile defines the acceleration, deceleration, and maximum speed for motions. These values affect all motions.<br>Acc and dec can be changed only while the motor is stopped (MotorNotStopped)."
+                                    "text": "The speed profile defines the acceleration, deceleration, and maximum speed for motions. These values affect all motions.\nAcc and dec can be changed only while the motor is stopped (MotorNotStopped)."
                                 }
                             },
                             {
@@ -5892,7 +5892,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 414.0, 540.0, 353.0, 48.0 ],
-                                    "text": "Sets the transition duration when enabling/disabling the brake.<br>You don't need to adjust this value for most brakes designed for stepper motors."
+                                    "text": "Sets the transition duration when enabling/disabling the brake.\nYou don't need to adjust this value for most brakes designed for stepper motors."
                                 }
                             },
                             {
@@ -5924,7 +5924,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 128.0, 631.0, 165.0, 34.0 ],
-                                    "text": "Caution:<br>A hanging load may fall!",
+                                    "text": "Caution:\nA hanging load may fall!",
                                     "textcolor": [ 1.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
@@ -5936,7 +5936,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 128.0, 582.0, 189.0, 48.0 ],
-                                    "text": "Makes the motor shaft free.<br>= Releases the motor excitation and keeps the EM brake released."
+                                    "text": "Makes the motor shaft free.\n= Releases the motor excitation and keeps the EM brake released."
                                 }
                             },
                             {
@@ -5989,7 +5989,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 44.0, 382.0, 267.0, 20.0 ],
-                                    "text": "Enables / disables the electromagnetic brake mode.<br>It can be changed only in HiZ state. /activate and /free need the brake to be enabled."
+                                    "text": "Enables / disables the electromagnetic brake mode.\nIt can be changed only in HiZ state. /activate and /free need the brake to be enabled."
                                 }
                             },
                             {
@@ -7500,7 +7500,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 452.6666666666665, 355.0, 461.0, 131.0 ],
-                                    "text": "The /goTo command produces a motion to the target absolute position through the shortest path. Shortest path? The smallest (-2,097,152) and the largest (2,097,151) absolute positions are next to each other for the driver IC. So a motion from an extremely small position to an extremely large position could be unexpected (although this should not happen often).<br><br>The /goTo command keeps the BUSY flag low until the target position is reached.<br>If the motor is busy, the board holds the command and executes it when the driver can accept it."
+                                    "text": "The /goTo command produces a motion to the target absolute position through the shortest path. Shortest path? The smallest (-2,097,152) and the largest (2,097,151) absolute positions are next to each other for the driver IC. So a motion from an extremely small position to an extremely large position could be unexpected (although this should not happen often).\n\nThe /goTo command keeps the BUSY flag low until the target position is reached.\nIf the motor is busy, the board holds the command and executes it when the driver can accept it."
                                 }
                             },
                             {
@@ -7586,7 +7586,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 30.0, 355.0, 415.0, 62.0 ],
-                                    "text": "The /move command produces a motion of the specified number of steps.<br>This command keeps the BUSY flag low until the target number of steps is performed.<br>This command can be performed only when the motor is stopped."
+                                    "text": "The /move command produces a motion of the specified number of steps.\nThis command keeps the BUSY flag low until the target number of steps is performed.\nThis command can be performed only when the motor is stopped."
                                 }
                             },
                             {
@@ -7597,7 +7597,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 35.0, 90.0, 457.0, 62.0 ],
-                                    "text": "The /run command produces a motion at a specified speed. The speed value should be lower than the max speed specified with the /setSpeedProfile command.<br>This command keeps the BUSY flag low until the target speed is reached.<br>This command can be given at any time and is executed immediately, except in the servo mode, while the brake is engaged, or toward a direction prohibited by a switch."
+                                    "text": "The /run command produces a motion at a specified speed. The speed value should be lower than the max speed specified with the /setSpeedProfile command.\nThis command keeps the BUSY flag low until the target speed is reached.\nThis command can be given at any time and is executed immediately, except in the servo mode, while the brake is engaged, or toward a direction prohibited by a switch."
                                 }
                             },
                             {
@@ -7907,7 +7907,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 617.0, 37.0, 284.0, 20.0 ],
-                                    "text": "The speed profile affects most motion commands.<br>Acc and dec can be changed only while the motor is stopped (MotorNotStopped)."
+                                    "text": "The speed profile affects most motion commands.\nAcc and dec can be changed only while the motor is stopped (MotorNotStopped)."
                                 }
                             }
                         ],
@@ -9418,7 +9418,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 443.25, 715.0, 272.0, 34.0 ],
-                                    "text": "minSpeed defines the /releaseSw speed.<br>Note: low-speed optimization should be turned off."
+                                    "text": "minSpeed defines the /releaseSw speed.\nNote: low-speed optimization should be turned off."
                                 }
                             },
                             {
@@ -11613,7 +11613,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 360.5, 377.0, 404.0, 62.0 ],
-                                    "text": "But there are several possible values depending on the requirements, such as:<br>- settling time<br>- smoothness<br>- faster response"
+                                    "text": "But there are several possible values depending on the requirements, such as:\n- settling time\n- smoothness\n- faster response"
                                 }
                             },
                             {
@@ -11625,7 +11625,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 384.5, 178.5, 382.0, 34.0 ],
-                                    "text": "Basically, the servo parameters depend on the speed profile,<br>and the speed profile depends on the motor specifications and its load.<br>Acc and dec can be changed only while the motor is stopped (MotorNotStopped).",
+                                    "text": "Basically, the servo parameters depend on the speed profile,\nand the speed profile depends on the motor specifications and its load.\nAcc and dec can be changed only while the motor is stopped (MotorNotStopped).",
                                     "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
@@ -12104,7 +12104,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 37.5, 138.5, 301.0, 89.0 ],
-                                    "text": "When the servo mode is enabled, the following reports are disabled automatically, because they cause a massive amount of messages:<br>- busy report<br>- motor status report<br>- direction report"
+                                    "text": "When the servo mode is enabled, the following reports are disabled automatically, because they cause a massive amount of messages:\n- busy report\n- motor status report\n- direction report"
                                 }
                             },
                             {
@@ -13226,7 +13226,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 162.5, 293.0, 302.0, 117.0 ],
-                    "text": "The /run command generates a constant-speed motion.<br><br><- Try some values. This command rotates the motor connected to motor output #1 of STEP400.<br><br>If the motor is not turning or is making noise, some more adjustments are required.<br>Wrong motor wire connection is also a possible reason."
+                    "text": "The /run command generates a constant-speed motion.\n\n<- Try some values. This command rotates the motor connected to motor output #1 of STEP400.\n\nIf the motor is not turning or is making noise, some more adjustments are required.\nWrong motor wire connection is also a possible reason."
                 }
             },
             {
@@ -14116,7 +14116,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 649.5, 101.0, 331.0, 62.0 ],
-                                    "text": "Note:<br>KVAL registers are used only in the voltage mode. In the current mode, use the TVAL registers instead. See the \"CurrentMode\" tab.",
+                                    "text": "Note:\nKVAL registers are used only in the voltage mode. In the current mode, use the TVAL registers instead. See the \"CurrentMode\" tab.",
                                     "varname": "only400__kval_current_mode_note"
                                 }
                             },
@@ -15099,7 +15099,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 46.0, 54.0, 358.0, 34.0 ],
-                                    "text": "The motor supply voltage is multiplied by a coefficient, KVAL.<br>Different KVAL values can be programmed for each motor state."
+                                    "text": "The motor supply voltage is multiplied by a coefficient, KVAL.\nDifferent KVAL values can be programmed for each motor state."
                                 }
                             },
                             {
@@ -15733,7 +15733,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 539.75, 516.0, 404.0, 34.0 ],
-                    "text": "This defines the acceleration, deceleration, and maximum speed for motions. Values that are too high cause step loss.<br>Acc and dec can be changed only while the motor is stopped (MotorNotStopped)."
+                    "text": "This defines the acceleration, deceleration, and maximum speed for motions. Values that are too high cause step loss.\nAcc and dec can be changed only while the motor is stopped (MotorNotStopped)."
                 }
             },
             {
@@ -15801,7 +15801,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 122.0, 207.0, 233.0, 75.0 ],
-                    "text": "Set the destination IP address, where STEP400 sends its replies. Send this message before starting to communicate with STEP400. Otherwise, no replies come.<br>The reply may take a few seconds (on Wi-Fi). If it does not come, send /setDestIp again."
+                    "text": "Set the destination IP address, where STEP400 sends its replies. Send this message before starting to communicate with STEP400. Otherwise, no replies come.\nThe reply may take a few seconds (on Wi-Fi). If it does not come, send /setDestIp again."
                 }
             },
             {
@@ -16226,7 +16226,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 742.0, 412.0, 220.0, 48.0 ],
-                                    "text": "Reset the entire device.<br>Same as pushing the reset button."
+                                    "text": "Reset the entire device.\nSame as pushing the reset button."
                                 }
                             },
                             {
@@ -17323,7 +17323,7 @@
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
                                                     "patching_rect": [ 787.0, 381.0, 100.0, 34.0 ],
-                                                    "text": "should be 5 (and EXT_CLK should be 1)<br>for STEP400"
+                                                    "text": "should be 5 (and EXT_CLK should be 1)\nfor STEP400"
                                                 }
                                             },
                                             {

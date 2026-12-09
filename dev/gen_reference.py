@@ -109,7 +109,7 @@ def arg_line(arg, board):
 
 def text_lines(text, width):
     chars = max(1, int(width / CHAR_W))
-    return sum(max(1, math.ceil(len(part) / chars)) for part in text.split("<br>"))
+    return sum(max(1, math.ceil(len(part) / chars)) for part in text.split("\n"))
 
 
 # --- patcher builder ------------------------------------------------------------
@@ -185,7 +185,7 @@ def command_block(b, spec, board, group_key, group, commands, x0, y0, settings):
         timing = [t for t in (timing or []) if t in ("stopped", "hiz")]
         if timing:
             lines.append("Accepted: " + " + ".join(timings[t]["en"] for t in timing))
-        rows.append((command, text, width, "<br>".join(lines)))
+        rows.append((command, text, width, "\n".join(lines)))
     msg_w = max(w for _, _, w, _ in rows) if rows else 100
     comment_x = x0 + 30 + msg_w + 10
     sender, _ = b.newobj(x0 - 0, 0, "s to" + board, 1, 0)  # moved below
