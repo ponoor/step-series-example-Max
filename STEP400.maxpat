@@ -12053,13 +12053,14 @@
                                 "box": {
                                     "id": "obj-59",
                                     "maxclass": "number",
-                                    "maximum": 8,
+                                    "maximum": 4,
                                     "minimum": 1,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 778.5, 265.0, 33.0, 22.0 ]
+                                    "patching_rect": [ 778.5, 265.0, 33.0, 22.0 ],
+                                    "varname": "motorid__2"
                                 }
                             },
                             {
@@ -12113,13 +12114,14 @@
                                 "box": {
                                     "id": "obj-36",
                                     "maxclass": "number",
-                                    "maximum": 8,
+                                    "maximum": 4,
                                     "minimum": 1,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 431.5, 216.5, 33.0, 22.0 ]
+                                    "patching_rect": [ 431.5, 216.5, 33.0, 22.0 ],
+                                    "varname": "motorid__1"
                                 }
                             },
                             {
