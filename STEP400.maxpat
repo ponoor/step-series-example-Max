@@ -3538,12 +3538,12 @@
                                             {
                                                 "box": {
                                                     "id": "obj-17",
-                                                    "maxclass": "number",
+                                                    "maxclass": "button",
                                                     "numinlets": 1,
-                                                    "numoutlets": 2,
-                                                    "outlettype": [ "", "bang" ],
+                                                    "numoutlets": 1,
+                                                    "outlettype": [ "bang" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 528.0, 213.0, 50.0, 22.0 ]
+                                                    "patching_rect": [ 528.0, 212.0, 24.0, 24.0 ]
                                                 }
                                             },
                                             {
@@ -3562,10 +3562,10 @@
                                                     "id": "obj-14",
                                                     "maxclass": "newobj",
                                                     "numinlets": 1,
-                                                    "numoutlets": 2,
-                                                    "outlettype": [ "int", "int" ],
+                                                    "numoutlets": 1,
+                                                    "outlettype": [ "int" ],
                                                     "patching_rect": [ 500.0, 169.0, 47.0, 22.0 ],
-                                                    "text": "unpack"
+                                                    "text": "unpack 0"
                                                 }
                                             },
                                             {
@@ -3673,12 +3673,6 @@
                                             },
                                             {
                                                 "patchline": {
-                                                    "destination": [ "obj-17", 0 ],
-                                                    "source": [ "obj-14", 1 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
                                                     "destination": [ "obj-87", 0 ],
                                                     "source": [ "obj-2", 0 ]
                                                 }
@@ -3779,6 +3773,12 @@
                                                 "patchline": {
                                                     "destination": [ "obj-87", 0 ],
                                                     "source": [ "obj-9", 0 ]
+                                                }
+                                            },
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-17", 0 ],
+                                                    "source": [ "obj-14", 0 ]
                                                 }
                                             }
                                         ]
@@ -4151,10 +4151,10 @@
                             {
                                 "box": {
                                     "id": "obj-60",
-                                    "maxclass": "toggle",
+                                    "maxclass": "button",
                                     "numinlets": 1,
                                     "numoutlets": 1,
-                                    "outlettype": [ "int" ],
+                                    "outlettype": [ "bang" ],
                                     "parameter_enable": 0,
                                     "patching_rect": [ 205.66666666666652, 444.0, 24.0, 24.0 ]
                                 }
@@ -4175,10 +4175,10 @@
                                     "id": "obj-62",
                                     "maxclass": "newobj",
                                     "numinlets": 1,
-                                    "numoutlets": 2,
-                                    "outlettype": [ "int", "int" ],
+                                    "numoutlets": 1,
+                                    "outlettype": [ "int" ],
                                     "patching_rect": [ 151.66666666666652, 411.0, 73.0, 22.0 ],
-                                    "text": "unpack 0 0"
+                                    "text": "unpack 0"
                                 }
                             },
                             {
@@ -4783,12 +4783,6 @@
                             },
                             {
                                 "patchline": {
-                                    "destination": [ "obj-60", 0 ],
-                                    "source": [ "obj-62", 1 ]
-                                }
-                            },
-                            {
-                                "patchline": {
                                     "destination": [ "obj-61", 0 ],
                                     "source": [ "obj-62", 0 ]
                                 }
@@ -4893,6 +4887,12 @@
                                 "patchline": {
                                     "destination": [ "obj-80", 0 ],
                                     "source": [ "obj-67", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-60", 0 ],
+                                    "source": [ "obj-62", 0 ]
                                 }
                             }
                         ]
