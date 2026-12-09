@@ -4888,6 +4888,12 @@
                                     "destination": [ "obj-98", 0 ],
                                     "source": [ "obj-94", 0 ]
                                 }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-80", 0 ],
+                                    "source": [ "obj-67", 0 ]
+                                }
                             }
                         ]
                     },
