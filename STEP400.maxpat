@@ -197,7 +197,8 @@
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
                                                     "patching_rect": [ 34.0, 42.0, 159.0, 23.0 ],
-                                                    "text": "LIMIT switch functions"
+                                                    "text": "LIMIT switch functions",
+                                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                                 }
                                             },
                                             {
@@ -709,7 +710,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 531.5, 525.0, 101.0, 20.0 ],
-                                    "text": "Homing Direction"
+                                    "text": "Homing Direction",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -820,7 +822,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 38.0, 394.0, 467.0, 20.0 ],
-                                    "text": "Motion prohibition on a sensor"
+                                    "text": "Motion prohibition on a sensor",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -976,7 +979,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 531.5, 82.0, 244.0, 20.0 ],
-                                    "text": "Reaction to a falling edge on the sensor input"
+                                    "text": "Reaction to a falling edge on the sensor input",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -988,7 +992,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 34.0, 83.0, 467.0, 20.0 ],
-                                    "text": "Get the sensor/switch input state"
+                                    "text": "Get the sensor/switch input state",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -1032,7 +1037,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 34.0, 42.0, 127.5, 23.0 ],
-                                    "text": "Sensor / Switch"
+                                    "text": "Sensor / Switch",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -1604,7 +1610,8 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 530.0, 494.0, 128.0, 20.0 ],
-                    "text": "Speed profile"
+                    "text": "Speed profile",
+                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                 }
             },
             {
@@ -1668,7 +1675,8 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 530.0, 297.0, 216.0, 20.0 ],
-                    "text": "Positioning commands"
+                    "text": "Positioning commands",
+                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                 }
             },
             {
@@ -1746,7 +1754,8 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 30.0, 476.0, 128.0, 20.0 ],
-                    "text": "KVAL settings"
+                    "text": "KVAL settings",
+                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                 }
             },
             {
@@ -1782,7 +1791,8 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 30.0, 293.0, 128.0, 20.0 ],
-                    "text": "Get the motor running"
+                    "text": "Get the motor running",
+                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                 }
             },
             {
@@ -1794,7 +1804,8 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 30.0, 13.5, 127.0, 20.0 ],
-                    "text": "Network settings"
+                    "text": "Network settings",
+                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                 }
             },
             {
@@ -1991,7 +2002,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 19.0, 27.0, 230.0, 23.0 ],
-                                    "text": "Voltage mode and current mode"
+                                    "text": "Voltage mode and current mode",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -2248,7 +2260,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 40.0, 83.0, 153.0, 20.0 ],
-                                    "text": "Switch to the voltage mode"
+                                    "text": "Switch to the voltage mode",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -2847,7 +2860,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 40.0, 168.0, 151.0, 20.0 ],
-                                    "text": "Switch to the current mode"
+                                    "text": "Switch to the current mode",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -3236,7 +3250,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 754.0, 183.0, 84.0, 20.0 ],
-                                    "text": "Stall detection"
+                                    "text": "Stall detection",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -3351,7 +3366,8 @@
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
                                                     "patching_rect": [ 34.0, 42.0, 127.5, 23.0 ],
-                                                    "text": "Stall detection"
+                                                    "text": "Stall detection",
+                                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                                 }
                                             },
                                             {
@@ -3842,7 +3858,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 62.0, 654.0, 225.0, 34.0 ],
-                                    "text": "Report the HiZ state automatically when it changes."
+                                    "text": "Report the HiZ state automatically when it changes.",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -3898,7 +3915,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 61.0, 574.0, 224.0, 34.0 ],
-                                    "text": "Report the current motor status automatically when it changes."
+                                    "text": "Report the current motor status automatically when it changes.",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -3910,7 +3928,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 61.5, 495.0, 223.0, 34.0 ],
-                                    "text": "Report the BUSY state automatically when it changes."
+                                    "text": "Report the BUSY state automatically when it changes.",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -4117,7 +4136,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 34.0, 42.0, 127.5, 23.0 ],
-                                    "text": "Alarms & Reports"
+                                    "text": "Alarms & Reports",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -4303,7 +4323,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 35.0, 90.0, 665.0, 20.0 ],
-                                    "text": "UVLO (Undervoltage Lockout)"
+                                    "text": "UVLO (Undervoltage Lockout)",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -4422,7 +4443,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 34.666666666666515, 293.0, 665.0, 20.0 ],
-                                    "text": "Overcurrent detection"
+                                    "text": "Overcurrent detection",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -4433,7 +4455,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 35.0, 189.0, 665.0, 20.0 ],
-                                    "text": "Thermal warning and thermal shutdown"
+                                    "text": "Thermal warning and thermal shutdown",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -4947,7 +4970,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 46.0, 29.0, 182.0, 23.0 ],
-                                    "text": "Speed Profile"
+                                    "text": "Speed Profile",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -5081,7 +5105,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 455.0, 248.0, 227.0, 20.0 ],
-                                    "text": "Set 3 values in one message"
+                                    "text": "Set 3 values in one message",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -6216,7 +6241,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 21.0, 338.0, 928.0, 23.0 ],
-                                    "text": "Electromagnetic brake (optional PCB)"
+                                    "text": "Electromagnetic brake (optional PCB)",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -6229,7 +6255,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 21.0, 30.0, 193.0, 23.0 ],
-                                    "text": "Stop and HiZ"
+                                    "text": "Stop and HiZ",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -6956,7 +6983,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 30.0, 567.0, 244.0, 20.0 ],
-                                    "text": "Reports (see also the \"Alarms\" tab)"
+                                    "text": "Reports (see also the \"Alarms\" tab)",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -6977,7 +7005,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 30.0, 330.0, 883.6666666666665, 20.0 ],
-                                    "text": "Positioning commands"
+                                    "text": "Positioning commands",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -6989,7 +7018,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 35.0, 69.0, 244.0, 20.0 ],
-                                    "text": "Constant speed commands"
+                                    "text": "Constant speed commands",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -7002,7 +7032,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 35.0, 30.0, 193.0, 23.0 ],
-                                    "text": "Motion commands"
+                                    "text": "Motion commands",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -8368,7 +8399,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 444.25, 82.5, 244.0, 20.0 ],
-                                    "text": "Position"
+                                    "text": "Position",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -8380,7 +8412,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 39.0, 222.0, 244.0, 20.0 ],
-                                    "text": "Microstepping mode"
+                                    "text": "Microstepping mode",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -8393,7 +8426,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 39.0, 30.0, 193.0, 23.0 ],
-                                    "text": "Position and microstepping"
+                                    "text": "Position and microstepping",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -9507,7 +9541,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 663.0, 152.0, 350.25, 20.0 ],
-                                    "text": "ABS_POS & MARK"
+                                    "text": "ABS_POS & MARK",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -9626,7 +9661,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 40.0, 584.0, 616.25, 20.0 ],
-                                    "text": "/releaseSw"
+                                    "text": "/releaseSw",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -9648,7 +9684,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 40.0, 416.0, 616.25, 20.0 ],
-                                    "text": "/goUntil"
+                                    "text": "/goUntil",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -9670,7 +9707,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 19.0, 368.0, 730.6666666666665, 20.0 ],
-                                    "text": "Homing procedure"
+                                    "text": "Homing procedure",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -9681,7 +9719,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 166.0, 307.0, 166.0, 20.0 ],
-                                    "text": "Get the current homing state"
+                                    "text": "Get the current homing state",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -9692,7 +9731,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 201.0, 135.0, 101.0, 20.0 ],
-                                    "text": "Homing Speed"
+                                    "text": "Homing Speed",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -9703,7 +9743,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 39.0, 135.0, 101.0, 20.0 ],
-                                    "text": "Homing Direction"
+                                    "text": "Homing Direction",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -9714,7 +9755,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 446.75, 143.0, 101.0, 20.0 ],
-                                    "text": "Homing Status"
+                                    "text": "Homing Status",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -9725,7 +9767,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 531.75, 254.0, 101.0, 20.0 ],
-                                    "text": "Homing Speed"
+                                    "text": "Homing Speed",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -9736,7 +9779,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 373.75, 254.0, 101.0, 20.0 ],
-                                    "text": "Homing Direction"
+                                    "text": "Homing Direction",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -9927,7 +9971,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 19.0, 27.0, 127.5, 23.0 ],
-                                    "text": "Homing"
+                                    "text": "Homing",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -11507,7 +11552,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 384.5, 178.5, 382.0, 34.0 ],
-                                    "text": "Basically, the servo parameters depend on the speed profile,<br>and the speed profile depends on the motor specifications and its load.<br>Acc and dec can be changed only while the motor is stopped (MotorNotStopped)."
+                                    "text": "Basically, the servo parameters depend on the speed profile,<br>and the speed profile depends on the motor specifications and its load.<br>Acc and dec can be changed only while the motor is stopped (MotorNotStopped).",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -11569,7 +11615,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 362.0, 57.5, 244.0, 20.0 ],
-                                    "text": "Servo parameters"
+                                    "text": "Servo parameters",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -11581,7 +11628,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 19.0, 60.0, 244.0, 20.0 ],
-                                    "text": "Basic usage"
+                                    "text": "Basic usage",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -11804,7 +11852,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 19.0, 27.0, 127.5, 23.0 ],
-                                    "text": "Servo mode"
+                                    "text": "Servo mode",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -12953,7 +13002,8 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 690.25, 54.0, 160.0, 20.0 ],
-                    "text": "motor ID"
+                    "text": "motor ID",
+                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                 }
             },
             {
@@ -14168,7 +14218,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 24.0, 616.0, 161.0, 20.0 ],
-                                    "text": "Tester"
+                                    "text": "Tester",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -14180,7 +14231,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 407.79999999999995, 472.0, 160.0, 20.0 ],
-                                    "text": "Back EMF compensation"
+                                    "text": "Back EMF compensation",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -14203,7 +14255,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 46.0, 29.0, 182.0, 23.0 ],
-                                    "text": "KVAL"
+                                    "text": "KVAL",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -14550,7 +14603,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 407.5999999999999, 198.0, 244.0, 20.0 ],
-                                    "text": "Set four KVAL values in one message"
+                                    "text": "Set four KVAL values in one message",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -16616,7 +16670,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 360.0, 328.0, 163.0, 20.0 ],
-                                    "text": "Errors"
+                                    "text": "Errors",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -16660,7 +16715,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 662.0, 324.0, 163.0, 20.0 ],
-                                    "text": "For debug"
+                                    "text": "For debug",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -16684,7 +16740,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 34.0, 328.0, 163.0, 20.0 ],
-                                    "text": "Motor driver settings"
+                                    "text": "Motor driver settings",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -16696,7 +16753,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 34.0, 82.0, 163.0, 20.0 ],
-                                    "text": "System settings"
+                                    "text": "System settings",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -16761,7 +16819,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 683.0, 107.0, 150.0, 20.0 ],
-                                    "text": "Booted"
+                                    "text": "Booted",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -16856,7 +16915,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 141.0, 197.0, 470.0, 20.0 ],
-                                    "text": "Returns the name of the configuration file read from the microSD card on system boot."
+                                    "text": "Returns the name of the configuration file read from the microSD card on system boot.",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -16946,7 +17006,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 34.0, 42.0, 127.5, 23.0 ],
-                                    "text": "Config"
+                                    "text": "Config",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -19132,7 +19193,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 105.0, 142.0, 430.0, 20.0 ],
-                                    "text": "Get the version text, which consists of a project name, version, compile date and time."
+                                    "text": "Get the version text, which consists of a project name, version, compile date and time.",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
@@ -19143,7 +19205,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 99.0, 107.0, 150.0, 20.0 ],
-                                    "text": "Set the destination IP."
+                                    "text": "Set the destination IP.",
+                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
                             },
                             {
