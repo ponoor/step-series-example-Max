@@ -22,7 +22,8 @@
                     "numoutlets": 1,
                     "outlettype": [ "" ],
                     "patching_rect": [ 534.0, 57.0, 191.0, 62.0 ],
-                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/"
+                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/",
+                    "varname": "link__top_url"
                 }
             },
             {
@@ -38,7 +39,8 @@
                     "texton": "Open Reference",
                     "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
                     "underline": 1,
-                    "usetextovercolor": 1
+                    "usetextovercolor": 1,
+                    "varname": "link__top"
                 }
             },
             {
@@ -1216,6 +1218,37 @@
                                     "patching_rect": [ 728.0, 112.0, 91.0, 22.0 ],
                                     "text": "r fromSTEP400"
                                 }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-168",
+                                    "maxclass": "textbutton",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "", "", "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 886.5, 4.5, 113.25, 29.0 ],
+                                    "text": "Open Guide",
+                                    "texton": "Open Guide",
+                                    "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
+                                    "underline": 1,
+                                    "usetextovercolor": 1,
+                                    "varname": "link__Sensor"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "hidden": 1,
+                                    "id": "obj-169",
+                                    "linecount": 4,
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 534.0, 57.0, 191.0, 62.0 ],
+                                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/guides/homing-and-position/",
+                                    "varname": "link__Sensor_url"
+                                }
                             }
                         ],
                         "lines": [
@@ -1471,6 +1504,13 @@
                                 "patchline": {
                                     "destination": [ "obj-84", 0 ],
                                     "source": [ "obj-86", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-169", 0 ],
+                                    "hidden": 1,
+                                    "source": [ "obj-168", 0 ]
                                 }
                             }
                         ]
@@ -2836,6 +2876,37 @@
                                     "patching_rect": [ 24.0, 527.0, 79.0, 22.0 ],
                                     "text": "s toSTEP400"
                                 }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-113",
+                                    "maxclass": "textbutton",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "", "", "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 886.5, 4.5, 113.25, 29.0 ],
+                                    "text": "Open Guide",
+                                    "texton": "Open Guide",
+                                    "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
+                                    "underline": 1,
+                                    "usetextovercolor": 1,
+                                    "varname": "link__CurrentMode"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "hidden": 1,
+                                    "id": "obj-114",
+                                    "linecount": 4,
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 534.0, 57.0, 191.0, 62.0 ],
+                                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/guides/voltage-and-current-mode/",
+                                    "varname": "link__CurrentMode_url"
+                                }
                             }
                         ],
                         "lines": [
@@ -3112,6 +3183,13 @@
                                 "patchline": {
                                     "destination": [ "obj-8", 0 ],
                                     "source": [ "obj-9", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-114", 0 ],
+                                    "hidden": 1,
+                                    "source": [ "obj-113", 0 ]
                                 }
                             }
                         ]
@@ -4492,6 +4570,37 @@
                                     "patching_rect": [ 34.666666666666515, 410.0, 79.0, 22.0 ],
                                     "text": "s toSTEP400"
                                 }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-113",
+                                    "maxclass": "textbutton",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "", "", "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 886.5, 4.5, 113.25, 29.0 ],
+                                    "text": "Open Guide",
+                                    "texton": "Open Guide",
+                                    "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
+                                    "underline": 1,
+                                    "usetextovercolor": 1,
+                                    "varname": "link__Alarms"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "hidden": 1,
+                                    "id": "obj-114",
+                                    "linecount": 4,
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 534.0, 57.0, 191.0, 62.0 ],
+                                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/guides/alarms-and-protection/",
+                                    "varname": "link__Alarms_url"
+                                }
                             }
                         ],
                         "lines": [
@@ -4771,6 +4880,13 @@
                                 "patchline": {
                                     "destination": [ "obj-98", 0 ],
                                     "source": [ "obj-94", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-114", 0 ],
+                                    "hidden": 1,
+                                    "source": [ "obj-113", 0 ]
                                 }
                             }
                         ]
@@ -6484,6 +6600,68 @@
                                     "patching_rect": [ 593.5, 70.0, 91.0, 22.0 ],
                                     "text": "r fromSTEP400"
                                 }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-105",
+                                    "maxclass": "textbutton",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "", "", "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 886.5, 4.5, 113.25, 29.0 ],
+                                    "text": "Motion Guide",
+                                    "texton": "Motion Guide",
+                                    "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
+                                    "underline": 1,
+                                    "usetextovercolor": 1,
+                                    "varname": "link__StopHiZ_motion"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "hidden": 1,
+                                    "id": "obj-106",
+                                    "linecount": 4,
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 534.0, 57.0, 191.0, 62.0 ],
+                                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/guides/speed-profile-and-motions/",
+                                    "varname": "link__StopHiZ_motion_url"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-107",
+                                    "maxclass": "textbutton",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "", "", "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 769.25, 4.5, 113.25, 29.0 ],
+                                    "text": "Brake Guide",
+                                    "texton": "Brake Guide",
+                                    "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
+                                    "underline": 1,
+                                    "usetextovercolor": 1,
+                                    "varname": "link__StopHiZ_brake"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "hidden": 1,
+                                    "id": "obj-108",
+                                    "linecount": 4,
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 534.0, 57.0, 191.0, 62.0 ],
+                                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/guides/electromagnetic-brake/",
+                                    "varname": "link__StopHiZ_brake_url"
+                                }
                             }
                         ],
                         "lines": [
@@ -6743,6 +6921,20 @@
                                 "patchline": {
                                     "destination": [ "obj-41", 0 ],
                                     "source": [ "obj-70", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-106", 0 ],
+                                    "hidden": 1,
+                                    "source": [ "obj-105", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-108", 0 ],
+                                    "hidden": 1,
+                                    "source": [ "obj-107", 0 ]
                                 }
                             }
                         ]
@@ -7656,6 +7848,37 @@
                                     "patching_rect": [ 617.0, 37.0, 289.0, 47.0 ],
                                     "text": "The speed profile affects most motion commands.\nAcc and dec can be changed only while the motor is stopped (MotorNotStopped)."
                                 }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-106",
+                                    "maxclass": "textbutton",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "", "", "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 886.5, 4.5, 113.25, 29.0 ],
+                                    "text": "Open Guide",
+                                    "texton": "Open Guide",
+                                    "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
+                                    "underline": 1,
+                                    "usetextovercolor": 1,
+                                    "varname": "link__Motion"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "hidden": 1,
+                                    "id": "obj-107",
+                                    "linecount": 4,
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 534.0, 57.0, 191.0, 62.0 ],
+                                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/guides/speed-profile-and-motions/",
+                                    "varname": "link__Motion_url"
+                                }
                             }
                         ],
                         "lines": [
@@ -7915,6 +8138,13 @@
                                 "patchline": {
                                     "destination": [ "obj-98", 0 ],
                                     "source": [ "obj-94", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-107", 0 ],
+                                    "hidden": 1,
+                                    "source": [ "obj-106", 0 ]
                                 }
                             }
                         ]
@@ -8761,6 +8991,37 @@
                                     "patching_rect": [ 444.25, 472.0, 91.0, 22.0 ],
                                     "text": "r fromSTEP400"
                                 }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-103",
+                                    "maxclass": "textbutton",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "", "", "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 886.5, 4.5, 113.25, 29.0 ],
+                                    "text": "Open Guide",
+                                    "texton": "Open Guide",
+                                    "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
+                                    "underline": 1,
+                                    "usetextovercolor": 1,
+                                    "varname": "link__Position"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "hidden": 1,
+                                    "id": "obj-104",
+                                    "linecount": 4,
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 534.0, 57.0, 191.0, 62.0 ],
+                                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/guides/homing-and-position/",
+                                    "varname": "link__Position_url"
+                                }
                             }
                         ],
                         "lines": [
@@ -9064,6 +9325,13 @@
                                 "patchline": {
                                     "destination": [ "obj-99", 0 ],
                                     "source": [ "obj-98", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-104", 0 ],
+                                    "hidden": 1,
+                                    "source": [ "obj-103", 0 ]
                                 }
                             }
                         ]
@@ -10317,6 +10585,37 @@
                                     "patching_rect": [ 36.0, 723.0, 79.0, 22.0 ],
                                     "text": "s toSTEP400"
                                 }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-210",
+                                    "maxclass": "textbutton",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "", "", "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 886.5, 4.5, 113.25, 29.0 ],
+                                    "text": "Open Guide",
+                                    "texton": "Open Guide",
+                                    "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
+                                    "underline": 1,
+                                    "usetextovercolor": 1,
+                                    "varname": "link__Homing"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "hidden": 1,
+                                    "id": "obj-211",
+                                    "linecount": 4,
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 534.0, 57.0, 191.0, 62.0 ],
+                                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/guides/homing-and-position/",
+                                    "varname": "link__Homing_url"
+                                }
                             }
                         ],
                         "lines": [
@@ -10696,6 +10995,13 @@
                                 "patchline": {
                                     "destination": [ "obj-71", 0 ],
                                     "source": [ "obj-83", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-211", 0 ],
+                                    "hidden": 1,
+                                    "source": [ "obj-210", 0 ]
                                 }
                             }
                         ]
@@ -12118,6 +12424,37 @@
                                     "patching_rect": [ 19.0, 419.0, 79.0, 22.0 ],
                                     "text": "s toSTEP400"
                                 }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-123",
+                                    "maxclass": "textbutton",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "", "", "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 886.5, 4.5, 113.25, 29.0 ],
+                                    "text": "Open Guide",
+                                    "texton": "Open Guide",
+                                    "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
+                                    "underline": 1,
+                                    "usetextovercolor": 1,
+                                    "varname": "link__Servo"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "hidden": 1,
+                                    "id": "obj-124",
+                                    "linecount": 4,
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 534.0, 57.0, 191.0, 62.0 ],
+                                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/guides/servo-mode/",
+                                    "varname": "link__Servo_url"
+                                }
                             }
                         ],
                         "lines": [
@@ -12511,6 +12848,13 @@
                                     "destination": [ "obj-115", 0 ],
                                     "order": 1,
                                     "source": [ "obj-95", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-124", 0 ],
+                                    "hidden": 1,
+                                    "source": [ "obj-123", 0 ]
                                 }
                             }
                         ]
@@ -14675,6 +15019,37 @@
                                     "patching_rect": [ 46.0, 204.0, 125.0, 22.0 ],
                                     "text": "pak /setHoldKval 1 32"
                                 }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-113",
+                                    "maxclass": "textbutton",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "", "", "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 886.5, 4.5, 113.25, 29.0 ],
+                                    "text": "Open Guide",
+                                    "texton": "Open Guide",
+                                    "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
+                                    "underline": 1,
+                                    "usetextovercolor": 1,
+                                    "varname": "link__KVAL"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "hidden": 1,
+                                    "id": "obj-114",
+                                    "linecount": 4,
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 534.0, 57.0, 191.0, 62.0 ],
+                                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/guides/voltage-and-current-mode/",
+                                    "varname": "link__KVAL_url"
+                                }
                             }
                         ],
                         "lines": [
@@ -14990,6 +15365,13 @@
                                 "patchline": {
                                     "destination": [ "obj-88", 0 ],
                                     "source": [ "obj-89", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-114", 0 ],
+                                    "hidden": 1,
+                                    "source": [ "obj-113", 0 ]
                                 }
                             }
                         ]
@@ -18752,6 +19134,37 @@
                                     "patching_rect": [ 34.0, 106.0, 63.0, 22.0 ],
                                     "text": "/setDestIp"
                                 }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-115",
+                                    "maxclass": "textbutton",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "", "", "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 886.5, 4.5, 113.25, 29.0 ],
+                                    "text": "Open Guide",
+                                    "texton": "Open Guide",
+                                    "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
+                                    "underline": 1,
+                                    "usetextovercolor": 1,
+                                    "varname": "link__Config"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "hidden": 1,
+                                    "id": "obj-116",
+                                    "linecount": 4,
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 534.0, 57.0, 191.0, 62.0 ],
+                                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/guides/communication-and-messages/",
+                                    "varname": "link__Config_url"
+                                }
                             }
                         ],
                         "lines": [
@@ -19039,6 +19452,13 @@
                                 "patchline": {
                                     "destination": [ "obj-67", 0 ],
                                     "source": [ "obj-96", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-116", 0 ],
+                                    "hidden": 1,
+                                    "source": [ "obj-115", 0 ]
                                 }
                             }
                         ]
