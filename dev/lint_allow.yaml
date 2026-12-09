@@ -1,0 +1,11 @@
+# Deliberate mistakes in the sample patches. lint.py reports them separately.
+# An entry matches one message box by patcher path and exact text.
+- path: /p Config
+  text: /wrongCommand
+  reason: 存在しないアドレスを送って /error/osc MessageNotMatch を見せる例
+- path: /p Config
+  text: /run 9 200.
+  reason: 範囲外の motorID を送って /error/command MotorIdNotMatch を見せる例
+- path: /p Config
+  text: /run 2 Strange_Data
+  reason: 型の違う引数を送って /error を見せる例（v2.2.0 では /error/osc WrongDataType）
