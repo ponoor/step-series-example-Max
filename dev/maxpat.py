@@ -25,6 +25,14 @@ class Box:
     def path(self):
         return self.patcher.path
 
+    def set(self, key, value):
+        """Set an attribute. Max writes the attributes of a box in sorted order, so
+        the dictionary is kept sorted."""
+        self.raw[key] = value
+        items = sorted(self.raw.items())
+        self.raw.clear()
+        self.raw.update(items)
+
     @property
     def words(self):
         return self.text.split()

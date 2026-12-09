@@ -13445,7 +13445,7 @@
                                                     "numoutlets": 1,
                                                     "outlettype": [ "" ],
                                                     "patching_rect": [ 538.0, 274.0, 79.0, 22.0 ],
-                                                    "text": "/setElPos 1 1"
+                                                    "text": "/setElPos 1 1 0"
                                                 }
                                             },
                                             {
