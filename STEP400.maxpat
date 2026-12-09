@@ -13199,6 +13199,18 @@
                                         "boxes": [
                                             {
                                                 "box": {
+                                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
+                                                    "id": "obj-94",
+                                                    "maxclass": "comment",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 0,
+                                                    "patching_rect": [ 752.0, 313.0, 50.0, 20.0 ],
+                                                    "text": "resend",
+                                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                                }
+                                            },
+                                            {
+                                                "box": {
                                                     "id": "obj-9",
                                                     "maxclass": "button",
                                                     "numinlets": 1,
@@ -13803,13 +13815,6 @@
                                                 "patchline": {
                                                     "destination": [ "obj-83", 0 ],
                                                     "source": [ "obj-26", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-29", 0 ],
-                                                    "order": 0,
-                                                    "source": [ "obj-27", 0 ]
                                                 }
                                             },
                                             {
