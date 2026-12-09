@@ -2,6 +2,7 @@
 # the arg__ names by itself. Keys: patcher path, then box id.
 # only400__*  boxes the STEP800 generator deletes
 # swap__*     boxes the STEP800 generator replaces
+# text__*     boxes whose text differs on STEP800 (the sentence is in board_text.yaml)
 only400:
   /:
     obj-53: only400__CurrentMode              # p CurrentMode (a tab)
@@ -36,3 +37,12 @@ swap:
     obj-111: swap__servo_positions__5         # comment "motor 4"
     obj-95: swap__servo_positions__6          # pak /setTargetPositionList 0 0 0 0
     obj-114: swap__servo_positions__7         # message box that shows the list
+text:
+  /:
+    obj-86: text__motor_id_range              # "... printed on STEP400 (1 to 4)." (8 motors on STEP800)
+  /p SpeedProfile:
+    obj-35: text__dec_range                   # "14.55 - 59590 [step/s/s]" (dec upper limit differs)
+  /p Stop&HiZ:
+    obj-90: text__hold_hint                   # "Set KVAL_HOLD or TVAL_HOLD ..." (no TVAL on STEP800)
+  /p Homing:
+    obj-207: text__homing_mark_driver         # "... implemented in the PowerSTEP01 ..." (L6470)

@@ -5080,7 +5080,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 158.0, 411.0, 150.0, 20.0 ],
-                                    "text": "14.55 - 59590 [step/s/s]"
+                                    "text": "14.55 - 59590 [step/s/s]",
+                                    "varname": "text__dec_range"
                                 }
                             },
                             {
@@ -5775,7 +5776,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 712.0, 378.0, 210.0, 33.0 ],
-                                    "text": "Set KVAL_HOLD or TVAL_HOLD high enough to hold a hanging load."
+                                    "text": "Set KVAL_HOLD or TVAL_HOLD high enough to hold a hanging load.",
+                                    "varname": "text__hold_hint"
                                 }
                             },
                             {
@@ -9425,7 +9427,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 756.25, 340.0, 258.0, 60.0 ],
-                                    "text": "Some commands are implemented in the PowerSTEP01 with a MARK register. But we are not sure what to do with it; maybe they are historical/obsolete commands."
+                                    "text": "Some commands are implemented in the PowerSTEP01 with a MARK register. But we are not sure what to do with it; maybe they are historical/obsolete commands.",
+                                    "varname": "text__homing_mark_driver"
                                 }
                             },
                             {
@@ -12950,7 +12953,8 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 748.75, 79.0, 251.0, 33.0 ],
-                    "text": "The motor ID corresponds to the number printed on STEP400 (1 to 4)."
+                    "text": "The motor ID corresponds to the number printed on STEP400 (1 to 4).",
+                    "varname": "text__motor_id_range"
                 }
             },
             {
