@@ -8,37 +8,37 @@
 # spec = ../step-series-support/spec/osc-commands.yaml
 
 text__motor_id_range:
-  text: The motor ID corresponds to the number printed on STEP800 (1 to 8).
-  source: spec boards.STEP800.motors = 8 (motorID range 1-8)
+  text: "The motor ID corresponds to the number printed on STEP800 (1 to 8)."
+  source: "spec boards.STEP800.motors = 8 (motorID range 1-8)"
 
 text__dec_range:
-  text: 14.55 - 59575 [step/s/s]
-  source: spec /setDec and /setSpeedProfile, arg dec, range STEP800 [14.55, 59575] (STEP400 [14.55, 59590])
+  text: "14.55 - 59575 [step/s/s]"
+  source: "spec /setDec and /setSpeedProfile, arg dec, range STEP800 [14.55, 59575] (STEP400 [14.55, 59590])"
 
 text__hold_hint:
-  text: Set KVAL_HOLD high enough to hold a hanging load.
-  source: spec settings currentMode.TVAL_HOLD has boards [STEP400] (L6470 has the voltage mode only, no TVAL)
+  text: "Set KVAL_HOLD high enough to hold a hanging load."
+  source: "spec settings currentMode.TVAL_HOLD has boards [STEP400] (L6470 has the voltage mode only, no TVAL)"
 
 text__homing_mark_driver:
-  text: Some commands are implemented in the L6470 with a MARK register. But we are not sure what to do with it; maybe they are historical/obsolete commands.
-  source: spec boards.STEP800.driver = L6470; /setMark, /getMark, /goMark are not limited to a board
+  text: "Some commands are implemented in the L6470 with a MARK register. But we are not sure what to do with it; maybe they are historical/obsolete commands."
+  source: "spec boards.STEP800.driver = L6470; /setMark, /getMark, /goMark are not limited to a board"
 
 swap__thermal_status:
   items: [Normal, Warning, Bridge shutdown]
-  source: spec /thermalStatus tables rows STEP800 (0 Normal, 1 Warning, 2 Bridge shutdown; no Device shutdown); range 0-3 is the STEP400 one
+  source: "spec /thermalStatus tables rows STEP800 (0 Normal, 1 Warning, 2 Bridge shutdown; no Device shutdown); range 0-3 is the STEP400 one"
 
 swap__overcurrent_calc:
   text: "* 375."
-  source: spec setting alarmAndReport.OCThreshold current_step_mA STEP800 = 375 (the patch adds 1 first: (OCD_TH + 1) * step)
+  source: "spec setting alarmAndReport.OCThreshold current_step_mA STEP800 = 375 (the patch adds 1 first: (OCD_TH + 1) * step)"
 
 swap__overcurrent_range:
-  text: 0-15
-  source: spec /setOverCurrentThreshold OCD_TH range STEP800 [0, 15] (STEP400 [0, 31])
+  text: "0-15"
+  source: "spec /setOverCurrentThreshold OCD_TH range STEP800 [0, 15] (STEP400 [0, 31])"
 
 swap__stall_calc:
   text: "* 31.25"
-  source: spec setting voltageMode.STALL_TH current_step_mA STEP800 = 31.25 ((STALL_TH + 1) * step)
+  source: "spec setting voltageMode.STALL_TH current_step_mA STEP800 = 31.25 ((STALL_TH + 1) * step)"
 
 swap__stall_range:
-  text: 0-127
-  source: spec /setStallThreshold STALL_TH range STEP800 [0, 127] (STEP400 [0, 31])
+  text: "0-127"
+  source: "spec /setStallThreshold STALL_TH range STEP800 [0, 127] (STEP400 [0, 31])"
