@@ -7907,7 +7907,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 617.0, 37.0, 284.0, 20.0 ],
-                                    "text": "The speed profile affects most motion commands."
+                                    "text": "The speed profile affects most motion commands.<br>Acc and dec can be changed only while the motor is stopped (MotorNotStopped)."
                                 }
                             }
                         ],
