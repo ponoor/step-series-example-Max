@@ -42,3 +42,7 @@ swap__stall_calc:
 swap__stall_range:
   text: "0-127"
   source: "spec /setStallThreshold STALL_TH range STEP800 [0, 127] (STEP400 [0, 31])"
+
+text__servo_positions_desc:
+  text: "Sets the target positions for all 8 motors at once."
+  source: "spec /setTargetPositionList: one position per motor (repeat: motors), boards.STEP800.motors = 8"
