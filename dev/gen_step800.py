@@ -16,11 +16,9 @@ Reads the master, applies (in this order) and writes the result with maxpat.writ
    the motor IDs ``1..4`` and ``255`` becomes ``1..8`` and ``255``.
 5. ``arg__<address>__<n>`` number boxes: ``minimum`` / ``maximum`` from the range of the
    argument on STEP800, when it differs from STEP400.
-6. ``swap__config`` / ``swap__status``: the subpatcher (``patcher``) and the name of the
+6. ``swap__config`` / ``swap__status`` / ``swap__servo_positions``: the subpatcher (``patcher``) and the name of the
    box are taken from the parts patch. The box, its place and its lines stay; a different
    number of inlets / outlets stops the script.
-   ``swap__servo_positions__*`` is NOT replaced yet (first version): it keeps the four
-   STEP400 positions.
 ``appversion`` is the master's. The master is never written.
 """
 import argparse
@@ -37,7 +35,7 @@ from spec import DEFAULT_YAML, REPO, Spec, allowed  # noqa: E402
 
 BOARD, TARGET = "STEP400", "STEP800"
 ARG_RE = re.compile(r"^arg__(.+?)__(\d+)(?:__[b-z])?$")
-SUBPATCHER_SWAPS = ("swap__config", "swap__status")
+SUBPATCHER_SWAPS = ("swap__config", "swap__status", "swap__servo_positions")
 
 
 class Report:
@@ -217,9 +215,6 @@ def generate(master, spec, table, parts_path, report):
     motor_ids(patch, spec, report)
     arg_ranges(patch, spec, report)
     swap_subpatchers(patch, maxpat.load(parts_path), report)
-    for box in patch.boxes():
-        if varname(box).startswith("swap__servo_positions__"):
-            report.add("not_swapped_servo_positions", where(box))
     return patch
 
 
