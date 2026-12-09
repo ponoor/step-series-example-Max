@@ -2,42 +2,15 @@
     "patcher": {
         "fileversion": 1,
         "appversion": {
-            "major": 8,
-            "minor": 3,
+            "major": 9,
+            "minor": 2,
             "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 552.0, 212.0, 1006.0, 801.0 ],
-        "bglocked": 0,
-        "openinpresentation": 0,
-        "default_fontsize": 12.0,
-        "default_fontface": 0,
-        "default_fontname": "Arial",
-        "gridonopen": 1,
-        "gridsize": [ 15.0, 15.0 ],
-        "gridsnaponopen": 1,
-        "objectsnaponopen": 1,
-        "statusbarvisible": 2,
-        "toolbarvisible": 1,
-        "lefttoolbarpinned": 0,
-        "toptoolbarpinned": 0,
-        "righttoolbarpinned": 0,
-        "bottomtoolbarpinned": 0,
-        "toolbars_unpinned_last_save": 0,
-        "tallnewobj": 0,
-        "boxanimatetime": 200,
-        "enablehscroll": 1,
-        "enablevscroll": 1,
-        "devicewidth": 0.0,
-        "description": "",
-        "digest": "",
-        "tags": "",
-        "style": "",
-        "subpatcher_template": "",
+        "rect": [ 552.0, 212.0, 1019.0, 801.0 ],
         "showontab": 1,
-        "assistshowspatchername": 0,
         "boxes": [
             {
                 "box": {
@@ -48,42 +21,15 @@
                     "patcher": {
                         "fileversion": 1,
                         "appversion": {
-                            "major": 8,
-                            "minor": 3,
+                            "major": 9,
+                            "minor": 2,
                             "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 0.0, 26.0, 1006.0, 775.0 ],
-                        "bglocked": 0,
-                        "openinpresentation": 0,
-                        "default_fontsize": 12.0,
-                        "default_fontface": 0,
-                        "default_fontname": "Arial",
-                        "gridonopen": 1,
-                        "gridsize": [ 15.0, 15.0 ],
-                        "gridsnaponopen": 1,
-                        "objectsnaponopen": 1,
-                        "statusbarvisible": 2,
-                        "toolbarvisible": 1,
-                        "lefttoolbarpinned": 0,
-                        "toptoolbarpinned": 0,
-                        "righttoolbarpinned": 0,
-                        "bottomtoolbarpinned": 0,
-                        "toolbars_unpinned_last_save": 0,
-                        "tallnewobj": 0,
-                        "boxanimatetime": 200,
-                        "enablehscroll": 1,
-                        "enablevscroll": 1,
-                        "devicewidth": 0.0,
-                        "description": "",
-                        "digest": "",
-                        "tags": "",
-                        "style": "",
-                        "subpatcher_template": "",
+                        "rect": [ 0.0, 26.0, 1019.0, 775.0 ],
                         "showontab": 1,
-                        "assistshowspatchername": 0,
                         "boxes": [
                             {
                                 "box": {
@@ -92,7 +38,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 734.5, 378.0, 150.0, 34.0 ],
+                                    "patching_rect": [ 734.5, 378.0, 150.0, 33.0 ],
                                     "text": "The same functions exist for the LIMIT inputs.",
                                     "varname": "only400__limitSensor__comment"
                                 }
@@ -118,46 +64,19 @@
                                     "patcher": {
                                         "fileversion": 1,
                                         "appversion": {
-                                            "major": 8,
-                                            "minor": 3,
+                                            "major": 9,
+                                            "minor": 2,
                                             "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
                                         "classnamespace": "box",
                                         "rect": [ -2166.0, 310.0, 980.0, 783.0 ],
-                                        "bglocked": 0,
-                                        "openinpresentation": 0,
-                                        "default_fontsize": 12.0,
-                                        "default_fontface": 0,
-                                        "default_fontname": "Arial",
-                                        "gridonopen": 1,
-                                        "gridsize": [ 15.0, 15.0 ],
-                                        "gridsnaponopen": 1,
-                                        "objectsnaponopen": 1,
-                                        "statusbarvisible": 2,
-                                        "toolbarvisible": 1,
-                                        "lefttoolbarpinned": 0,
-                                        "toptoolbarpinned": 0,
-                                        "righttoolbarpinned": 0,
-                                        "bottomtoolbarpinned": 0,
-                                        "toolbars_unpinned_last_save": 0,
-                                        "tallnewobj": 0,
-                                        "boxanimatetime": 200,
-                                        "enablehscroll": 1,
-                                        "enablevscroll": 1,
-                                        "devicewidth": 0.0,
-                                        "description": "",
-                                        "digest": "",
-                                        "tags": "",
-                                        "style": "",
-                                        "subpatcher_template": "",
-                                        "assistshowspatchername": 0,
                                         "boxes": [
                                             {
                                                 "box": {
                                                     "id": "obj-57",
-                                                    "linecount": 2,
+                                                    "linecount": 3,
                                                     "maxclass": "comment",
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
@@ -609,12 +528,6 @@
                                         ]
                                     },
                                     "patching_rect": [ 708.5, 416.0, 78.0, 22.0 ],
-                                    "saved_object_attributes": {
-                                        "description": "",
-                                        "digest": "",
-                                        "globalpatchername": "",
-                                        "tags": ""
-                                    },
                                     "text": "p limitSensor",
                                     "varname": "only400__limitSensor"
                                 }
@@ -649,8 +562,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 691.0, 531.0, 231.0, 22.0 ],
-                                    "text": "CommandIgnored 1"
+                                    "patching_rect": [ 691.0, 531.0, 231.0, 22.0 ]
                                 }
                             },
                             {
@@ -984,7 +896,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 531.5, 82.0, 244.0, 20.0 ],
+                                    "patching_rect": [ 531.5, 82.0, 269.0, 20.0 ],
                                     "text": "Reaction to a falling edge on the sensor input",
                                     "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
@@ -1019,7 +931,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 93.5, 247.0, 290.0, 48.0 ],
+                                    "patching_rect": [ 93.5, 247.0, 290.0, 47.0 ],
                                     "text": "This looks like the one above, but this command is implemented inside the driver IC, so the polling period is much faster. It only detects a falling edge."
                                 }
                             },
@@ -1042,7 +954,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 34.0, 42.0, 127.5, 23.0 ],
+                                    "patching_rect": [ 34.0, 42.0, 127.5, 22.0 ],
                                     "text": "Sensor / Switch",
                                     "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
@@ -1170,7 +1082,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 531.5, 264.0, 165.0, 34.0 ],
+                                    "patching_rect": [ 531.5, 264.0, 285.0, 33.0 ],
                                     "text": "homeSwMode can be changed only while the motor is in HiZ state (otherwise MotorNotHiZ is returned)."
                                 }
                             },
@@ -1240,7 +1152,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 135.5, 148.0, 150.0, 34.0 ],
+                                    "patching_rect": [ 135.5, 148.0, 150.0, 33.0 ],
                                     "text": "Get the current state of the HOME switch input"
                                 }
                             },
@@ -1535,12 +1447,6 @@
                         ]
                     },
                     "patching_rect": [ 1019.0, 615.0, 57.0, 22.0 ],
-                    "saved_object_attributes": {
-                        "description": "",
-                        "digest": "",
-                        "globalpatchername": "",
-                        "tags": ""
-                    },
                     "text": "p Sensor"
                 }
             },
@@ -1550,7 +1456,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 543.75, 708.0, 361.0, 20.0 ],
+                    "patching_rect": [ 543.25, 732.0, 361.0, 20.0 ],
                     "text": "/setSpeedProfile (int)motorID (float)acc (float)dec (float)maxSpeed"
                 }
             },
@@ -1564,7 +1470,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 490.0, 490.5, 37.0, 27.0 ],
+                    "patching_rect": [ 490.0, 490.5, 37.0, 26.0 ],
                     "style": "default",
                     "text": "6"
                 }
@@ -1579,7 +1485,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 490.0, 293.0, 37.0, 27.0 ],
+                    "patching_rect": [ 490.0, 293.0, 37.0, 26.0 ],
                     "style": "default",
                     "text": "5"
                 }
@@ -1590,7 +1496,7 @@
                     "maxclass": "live.line",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 676.5, 14.5, 6.795045047998428, 274.84234234690666 ]
+                    "patching_rect": [ 734.0, 14.5, 6.795045047998428, 274.84234234690666 ]
                 }
             },
             {
@@ -1608,7 +1514,7 @@
                     "maxclass": "live.line",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 23.0, 190.0, 656.0, 7.0 ]
+                    "patching_rect": [ 23.0, 189.0, 709.0, 8.0 ]
                 }
             },
             {
@@ -1630,7 +1536,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 696.5, 319.0, 99.0, 20.0 ],
+                    "patching_rect": [ 696.5, 319.0, 100.0, 20.0 ],
                     "text": "Absolute position"
                 }
             },
@@ -1640,7 +1546,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 540.0, 319.0, 92.0, 20.0 ],
+                    "patching_rect": [ 540.0, 319.0, 97.0, 20.0 ],
                     "text": "Relative position"
                 }
             },
@@ -1699,7 +1605,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 2.0, 499.5, 37.0, 27.0 ],
+                    "patching_rect": [ 2.0, 499.5, 37.0, 26.0 ],
                     "style": "default",
                     "text": "4"
                 }
@@ -1710,7 +1616,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 225.25, 57.0, 121.0, 20.0 ],
+                    "patching_rect": [ 225.25, 57.0, 125.0, 20.0 ],
                     "text": "Print transmitted OSC"
                 }
             },
@@ -1778,7 +1684,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 2.0, 316.5, 37.0, 27.0 ],
+                    "patching_rect": [ 2.0, 316.5, 37.0, 26.0 ],
                     "style": "default",
                     "text": "3"
                 }
@@ -1800,7 +1706,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 30.0, 293.0, 128.0, 20.0 ],
+                    "patching_rect": [ 30.0, 293.0, 135.0, 20.0 ],
                     "text": "Get the motor running",
                     "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                 }
@@ -1825,7 +1731,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 495.0, 140.0, 185.0, 48.0 ],
+                    "patching_rect": [ 495.0, 140.0, 191.0, 47.0 ],
                     "text": "Connect your PC and STEP400 with Ethernet, and set the static IP address of your PC to 10.0.0.10."
                 }
             },
@@ -1839,7 +1745,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 2.0, 203.0, 37.0, 27.0 ],
+                    "patching_rect": [ 2.0, 203.0, 37.0, 26.0 ],
                     "style": "default",
                     "text": "2"
                 }
@@ -1854,7 +1760,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 83.0, 35.5, 37.0, 27.0 ],
+                    "patching_rect": [ 83.0, 35.5, 37.0, 26.0 ],
                     "style": "default",
                     "text": "1"
                 }
@@ -1878,42 +1784,15 @@
                     "patcher": {
                         "fileversion": 1,
                         "appversion": {
-                            "major": 8,
-                            "minor": 3,
+                            "major": 9,
+                            "minor": 2,
                             "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 0.0, 26.0, 1006.0, 775.0 ],
-                        "bglocked": 0,
-                        "openinpresentation": 0,
-                        "default_fontsize": 12.0,
-                        "default_fontface": 0,
-                        "default_fontname": "Arial",
-                        "gridonopen": 1,
-                        "gridsize": [ 15.0, 15.0 ],
-                        "gridsnaponopen": 1,
-                        "objectsnaponopen": 1,
-                        "statusbarvisible": 2,
-                        "toolbarvisible": 1,
-                        "lefttoolbarpinned": 0,
-                        "toptoolbarpinned": 0,
-                        "righttoolbarpinned": 0,
-                        "bottomtoolbarpinned": 0,
-                        "toolbars_unpinned_last_save": 0,
-                        "tallnewobj": 0,
-                        "boxanimatetime": 200,
-                        "enablehscroll": 1,
-                        "enablevscroll": 1,
-                        "devicewidth": 0.0,
-                        "description": "",
-                        "digest": "",
-                        "tags": "",
-                        "style": "",
-                        "subpatcher_template": "",
+                        "rect": [ 0.0, 26.0, 1019.0, 775.0 ],
                         "showontab": 2,
-                        "assistshowspatchername": 0,
                         "boxes": [
                             {
                                 "box": {
@@ -1921,7 +1800,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 497.0, 678.0, 423.0, 20.0 ],
+                                    "patching_rect": [ 493.0, 698.0, 423.0, 20.0 ],
                                     "text": "/setDecayModeParam (int)motorID (int)T_FAST (int)TON_MIN (int)TOFF_MIN"
                                 }
                             },
@@ -1955,11 +1834,11 @@
                             {
                                 "box": {
                                     "id": "obj-79",
-                                    "linecount": 2,
+                                    "linecount": 3,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 479.0, 572.0, 330.0, 34.0 ],
+                                    "patching_rect": [ 479.0, 572.0, 426.0, 47.0 ],
                                     "text": "These commands set the driving parameters of the current mode.\nSee the PowerSTEP01 datasheet for details.\n/setDecayModeParam can be changed only while the motor is in HiZ state."
                                 }
                             },
@@ -1969,7 +1848,7 @@
                                     "maxclass": "live.line",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 34.0, 508.0, 426.0, 9.0 ]
+                                    "patching_rect": [ 34.0, 553.0, 426.0, 9.0 ]
                                 }
                             },
                             {
@@ -1978,7 +1857,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 40.0, 324.0, 274.0, 20.0 ],
+                                    "patching_rect": [ 40.0, 369.0, 284.0, 20.0 ],
                                     "text": "Check the difference in the rotation speed capability"
                                 }
                             },
@@ -1988,7 +1867,7 @@
                                     "maxclass": "live.line",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 34.0, 318.0, 426.0, 12.0 ]
+                                    "patching_rect": [ 34.0, 363.0, 426.0, 12.0 ]
                                 }
                             },
                             {
@@ -1998,7 +1877,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 338.0, 173.0, 78.0, 22.0 ],
+                                    "patching_rect": [ 338.0, 218.0, 78.0, 22.0 ],
                                     "text": "/hardHiZ 255"
                                 }
                             },
@@ -2011,7 +1890,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 19.0, 27.0, 230.0, 23.0 ],
+                                    "patching_rect": [ 19.0, 27.0, 230.0, 22.0 ],
                                     "text": "Voltage mode and current mode",
                                     "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
@@ -2025,7 +1904,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 664.0, 608.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 660.0, 628.0, 50.0, 22.0 ]
                                 }
                             },
                             {
@@ -2035,7 +1914,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 664.0, 639.0, 194.0, 22.0 ],
+                                    "patching_rect": [ 660.0, 659.0, 194.0, 22.0 ],
                                     "text": "/setDecayModeParam $1 26 42 42"
                                 }
                             },
@@ -2048,7 +1927,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 497.0, 608.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 493.0, 628.0, 50.0, 22.0 ]
                                 }
                             },
                             {
@@ -2094,7 +1973,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 497.0, 639.0, 145.0, 22.0 ],
+                                    "patching_rect": [ 493.0, 659.0, 145.0, 22.0 ],
                                     "text": "/getDecayModeParam $1"
                                 }
                             },
@@ -2115,7 +1994,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 89.0, 194.0, 55.0, 20.0 ],
+                                    "patching_rect": [ 89.0, 239.0, 55.0, 20.0 ],
                                     "text": "motor ID"
                                 }
                             },
@@ -2128,7 +2007,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 40.0, 194.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 40.0, 239.0, 50.0, 22.0 ]
                                 }
                             },
                             {
@@ -2137,7 +2016,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 89.0, 112.0, 55.0, 20.0 ],
+                                    "patching_rect": [ 89.0, 157.0, 55.0, 20.0 ],
                                     "text": "motor ID"
                                 }
                             },
@@ -2150,7 +2029,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 40.0, 110.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 40.0, 155.0, 50.0, 22.0 ]
                                 }
                             },
                             {
@@ -2159,7 +2038,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 338.0, 365.0, 150.0, 20.0 ],
+                                    "patching_rect": [ 338.0, 410.0, 150.0, 20.0 ],
                                     "text": "15.25 - 15610 [step/s]"
                                 }
                             },
@@ -2169,7 +2048,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 232.0, 346.0, 213.0, 20.0 ],
+                                    "patching_rect": [ 247.0, 391.0, 213.0, 20.0 ],
                                     "text": "The speed profile maximum speed."
                                 }
                             },
@@ -2179,7 +2058,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 399.0, 385.0, 57.0, 20.0 ],
+                                    "patching_rect": [ 187.5, 403.0, 57.0, 20.0 ],
                                     "text": "[step/s]"
                                 }
                             },
@@ -2194,7 +2073,7 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 340.0, 385.0, 57.0, 22.0 ],
+                                    "patching_rect": [ 340.0, 430.0, 57.0, 22.0 ],
                                     "varname": "arg__setMaxSpeed__1"
                                 }
                             },
@@ -2204,7 +2083,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 254.0, 363.0, 55.0, 20.0 ],
+                                    "patching_rect": [ 254.0, 408.0, 55.0, 20.0 ],
                                     "text": "motor ID"
                                 }
                             },
@@ -2217,7 +2096,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 254.0, 385.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 254.0, 430.0, 50.0, 22.0 ]
                                 }
                             },
                             {
@@ -2227,7 +2106,7 @@
                                     "numinlets": 3,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 214.0, 413.0, 145.0, 22.0 ],
+                                    "patching_rect": [ 214.0, 458.0, 145.0, 22.0 ],
                                     "text": "pak /setMaxSpeed 1 600."
                                 }
                             },
@@ -2238,7 +2117,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 40.0, 258.0, 407.0, 48.0 ],
+                                    "patching_rect": [ 40.0, 303.0, 407.0, 47.0 ],
                                     "text": "The motor must be in HiZ state before switching (send /hardHiZ first).\nWhen the motor is switched to the current mode, the 1/32, 1/64 and 1/128 microstep modes are changed to 1/16."
                                 }
                             },
@@ -2249,7 +2128,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 34.0, 524.0, 228.0, 34.0 ],
+                                    "patching_rect": [ 34.0, 569.0, 228.0, 33.0 ],
                                     "text": "In the current mode, the microstep mode is limited to 1/16 microstep."
                                 }
                             },
@@ -2259,7 +2138,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 154.0, 136.0, 151.0, 20.0 ],
+                                    "patching_rect": [ 154.0, 181.0, 151.0, 20.0 ],
                                     "text": "/setVoltageMode [motorID]"
                                 }
                             },
@@ -2270,7 +2149,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 40.0, 83.0, 153.0, 20.0 ],
+                                    "patching_rect": [ 40.0, 128.0, 153.0, 20.0 ],
                                     "text": "Switch to the voltage mode",
                                     "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
@@ -2281,17 +2160,18 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 154.0, 223.0, 151.0, 20.0 ],
+                                    "patching_rect": [ 154.0, 268.0, 151.0, 20.0 ],
                                     "text": "/setCurrentMode [motorID]"
                                 }
                             },
                             {
                                 "box": {
                                     "id": "obj-59",
+                                    "linecount": 3,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 40.0, 52.0, 277.0, 20.0 ],
+                                    "patching_rect": [ 19.0, 48.0, 280.0, 47.0 ],
                                     "text": "STEP400 starts in the voltage mode.\nThe motor must be in HiZ state to switch the mode (otherwise MotorNotHiZ is returned)."
                                 }
                             },
@@ -2311,7 +2191,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 493.0, 363.0, 316.0, 20.0 ],
+                                    "patching_rect": [ 493.0, 363.0, 371.0, 20.0 ],
                                     "text": "For safety reasons, TVALs are limited to 64 (about 5 A) in STEP400."
                                 }
                             },
@@ -2333,7 +2213,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 487.0, 495.0, 427.0, 48.0 ],
+                                    "patching_rect": [ 487.0, 495.0, 433.0, 47.0 ],
                                     "text": "Although KVAL and TVAL are the same registers inside the PowerSTEP01, STEP400 stores these values separately and writes the corresponding values into the PowerSTEP01 when switching between the voltage and current modes."
                                 }
                             },
@@ -2364,7 +2244,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 37.0, 665.0, 78.0, 22.0 ],
+                                    "patching_rect": [ 37.0, 710.0, 78.0, 22.0 ],
                                     "text": "/hardHiZ 255"
                                 }
                             },
@@ -2374,7 +2254,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 71.5, 358.0, 55.0, 20.0 ],
+                                    "patching_rect": [ 71.5, 403.0, 55.0, 20.0 ],
                                     "text": "motor ID"
                                 }
                             },
@@ -2384,7 +2264,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 144.5, 358.0, 41.0, 20.0 ],
+                                    "patching_rect": [ 144.5, 403.0, 41.0, 20.0 ],
                                     "text": "speed"
                                 }
                             },
@@ -2399,7 +2279,7 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 144.5, 380.0, 66.0, 22.0 ],
+                                    "patching_rect": [ 144.5, 425.0, 66.0, 22.0 ],
                                     "varname": "arg__run__1"
                                 }
                             },
@@ -2410,7 +2290,7 @@
                                     "numinlets": 3,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 60.5, 412.0, 92.5, 22.0 ],
+                                    "patching_rect": [ 60.5, 457.0, 92.5, 22.0 ],
                                     "text": "pak /run 1 0."
                                 }
                             },
@@ -2423,7 +2303,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 71.5, 380.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 71.5, 425.0, 50.0, 22.0 ]
                                 }
                             },
                             {
@@ -2433,7 +2313,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 40.0, 136.0, 115.0, 22.0 ],
+                                    "patching_rect": [ 40.0, 181.0, 115.0, 22.0 ],
                                     "text": "/setVoltageMode $1"
                                 }
                             },
@@ -2444,7 +2324,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 40.0, 221.0, 115.0, 22.0 ],
+                                    "patching_rect": [ 40.0, 266.0, 115.0, 22.0 ],
                                     "text": "/setCurrentMode $1"
                                 }
                             },
@@ -2455,7 +2335,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "int", "int" ],
-                                    "patching_rect": [ 293.5, 600.0, 47.0, 22.0 ],
+                                    "patching_rect": [ 293.5, 645.0, 47.0, 22.0 ],
                                     "text": "unpack"
                                 }
                             },
@@ -2468,7 +2348,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 295.5, 647.0, 146.0, 22.0 ]
+                                    "patching_rect": [ 295.5, 692.0, 146.0, 22.0 ]
                                 }
                             },
                             {
@@ -2478,7 +2358,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 159.5, 648.0, 121.0, 22.0 ],
+                                    "patching_rect": [ 159.5, 693.0, 121.0, 22.0 ],
                                     "text": "/getMicrostepMode 1"
                                 }
                             },
@@ -2492,7 +2372,7 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 119.5, 584.0, 40.0, 22.0 ],
+                                    "patching_rect": [ 119.5, 629.0, 40.0, 22.0 ],
                                     "varname": "arg__setMicrostepMode__1"
                                 }
                             },
@@ -2502,7 +2382,7 @@
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 119.5, 683.0, 79.0, 22.0 ],
+                                    "patching_rect": [ 119.5, 728.0, 79.0, 22.0 ],
                                     "text": "s toSTEP400"
                                 }
                             },
@@ -2515,7 +2395,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 119.5, 561.0, 146.0, 22.0 ]
+                                    "patching_rect": [ 119.5, 606.0, 146.0, 22.0 ]
                                 }
                             },
                             {
@@ -2525,7 +2405,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 119.5, 614.0, 150.0, 22.0 ],
+                                    "patching_rect": [ 119.5, 659.0, 150.0, 22.0 ],
                                     "text": "/setMicrostepMode 255 $1"
                                 }
                             },
@@ -2675,7 +2555,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 714.0, 384.0, 150.0, 34.0 ],
+                                    "patching_rect": [ 714.0, 384.0, 150.0, 33.0 ],
                                     "text": "Get the current setting for motor ID #1"
                                 }
                             },
@@ -2847,7 +2727,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 707.3, 189.0, 150.0, 34.0 ],
+                                    "patching_rect": [ 707.3, 189.0, 150.0, 33.0 ],
                                     "text": "Get the current setting for motor ID #1"
                                 }
                             },
@@ -2880,7 +2760,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 40.0, 168.0, 151.0, 20.0 ],
+                                    "patching_rect": [ 40.0, 213.0, 151.0, 20.0 ],
                                     "text": "Switch to the current mode",
                                     "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
@@ -2892,7 +2772,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 40.0, 443.0, 63.0, 22.0 ],
+                                    "patching_rect": [ 40.0, 488.0, 63.0, 22.0 ],
                                     "text": "/setDestIp"
                                 }
                             },
@@ -2903,7 +2783,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "" ],
-                                    "patching_rect": [ 293.5, 565.0, 125.0, 22.0 ],
+                                    "patching_rect": [ 293.5, 610.0, 125.0, 22.0 ],
                                     "text": "route /microstepMode"
                                 }
                             },
@@ -2914,7 +2794,7 @@
                                     "numinlets": 0,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 293.5, 530.0, 91.0, 22.0 ],
+                                    "patching_rect": [ 293.5, 575.0, 91.0, 22.0 ],
                                     "text": "r fromSTEP400"
                                 }
                             },
@@ -2924,7 +2804,7 @@
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 24.0, 482.0, 79.0, 22.0 ],
+                                    "patching_rect": [ 24.0, 527.0, 79.0, 22.0 ],
                                     "text": "s toSTEP400"
                                 }
                             }
@@ -3011,7 +2891,7 @@
                             {
                                 "patchline": {
                                     "destination": [ "obj-87", 0 ],
-                                    "midpoints": [ 223.5, 471.0, 33.5, 471.0 ],
+                                    "midpoints": [ 223.5, 516.0, 33.5, 516.0 ],
                                     "source": [ "obj-3", 0 ]
                                 }
                             },
@@ -3066,14 +2946,14 @@
                             {
                                 "patchline": {
                                     "destination": [ "obj-87", 0 ],
-                                    "midpoints": [ 33.5, 265.0 ],
+                                    "midpoints": [ 33.5, 310.0 ],
                                     "source": [ "obj-41", 0 ]
                                 }
                             },
                             {
                                 "patchline": {
                                     "destination": [ "obj-87", 0 ],
-                                    "midpoints": [ 33.5, 174.0 ],
+                                    "midpoints": [ 33.5, 219.0 ],
                                     "source": [ "obj-42", 0 ]
                                 }
                             },
@@ -3081,7 +2961,7 @@
                                 "patchline": {
                                     "destination": [ "obj-87", 0 ],
                                     "hidden": 1,
-                                    "midpoints": [ 347.5, 310.0, 33.5, 310.0 ],
+                                    "midpoints": [ 347.5, 355.0, 33.5, 355.0 ],
                                     "source": [ "obj-45", 0 ]
                                 }
                             },
@@ -3208,12 +3088,6 @@
                         ]
                     },
                     "patching_rect": [ 1019.0, 532.0, 89.0, 22.0 ],
-                    "saved_object_attributes": {
-                        "description": "",
-                        "digest": "",
-                        "globalpatchername": "",
-                        "tags": ""
-                    },
                     "text": "p CurrentMode",
                     "varname": "only400__CurrentMode"
                 }
@@ -3227,42 +3101,15 @@
                     "patcher": {
                         "fileversion": 1,
                         "appversion": {
-                            "major": 8,
-                            "minor": 3,
+                            "major": 9,
+                            "minor": 2,
                             "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 0.0, 26.0, 1006.0, 775.0 ],
-                        "bglocked": 0,
-                        "openinpresentation": 0,
-                        "default_fontsize": 12.0,
-                        "default_fontface": 0,
-                        "default_fontname": "Arial",
-                        "gridonopen": 1,
-                        "gridsize": [ 15.0, 15.0 ],
-                        "gridsnaponopen": 1,
-                        "objectsnaponopen": 1,
-                        "statusbarvisible": 2,
-                        "toolbarvisible": 1,
-                        "lefttoolbarpinned": 0,
-                        "toptoolbarpinned": 0,
-                        "righttoolbarpinned": 0,
-                        "bottomtoolbarpinned": 0,
-                        "toolbars_unpinned_last_save": 0,
-                        "tallnewobj": 0,
-                        "boxanimatetime": 200,
-                        "enablehscroll": 1,
-                        "enablevscroll": 1,
-                        "devicewidth": 0.0,
-                        "description": "",
-                        "digest": "",
-                        "tags": "",
-                        "style": "",
-                        "subpatcher_template": "",
+                        "rect": [ 0.0, 26.0, 1019.0, 775.0 ],
                         "showontab": 2,
-                        "assistshowspatchername": 0,
                         "boxes": [
                             {
                                 "box": {
@@ -3306,42 +3153,15 @@
                                     "patcher": {
                                         "fileversion": 1,
                                         "appversion": {
-                                            "major": 8,
-                                            "minor": 3,
+                                            "major": 9,
+                                            "minor": 2,
                                             "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
                                         "classnamespace": "box",
                                         "rect": [ 156.0, 85.0, 783.0, 613.0 ],
-                                        "bglocked": 0,
-                                        "openinpresentation": 0,
-                                        "default_fontsize": 12.0,
-                                        "default_fontface": 0,
-                                        "default_fontname": "Arial",
-                                        "gridonopen": 1,
-                                        "gridsize": [ 15.0, 15.0 ],
-                                        "gridsnaponopen": 1,
-                                        "objectsnaponopen": 1,
-                                        "statusbarvisible": 2,
-                                        "toolbarvisible": 1,
-                                        "lefttoolbarpinned": 0,
-                                        "toptoolbarpinned": 0,
-                                        "righttoolbarpinned": 0,
-                                        "bottomtoolbarpinned": 0,
-                                        "toolbars_unpinned_last_save": 0,
-                                        "tallnewobj": 0,
-                                        "boxanimatetime": 200,
-                                        "enablehscroll": 1,
-                                        "enablevscroll": 1,
-                                        "devicewidth": 0.0,
-                                        "description": "",
-                                        "digest": "",
-                                        "tags": "",
-                                        "style": "",
-                                        "subpatcher_template": "",
                                         "showontab": 0,
-                                        "assistshowspatchername": 0,
                                         "boxes": [
                                             {
                                                 "box": {
@@ -3857,12 +3677,6 @@
                                         ]
                                     },
                                     "patching_rect": [ 754.0, 237.0, 100.0, 22.0 ],
-                                    "saved_object_attributes": {
-                                        "description": "",
-                                        "digest": "",
-                                        "globalpatchername": "",
-                                        "tags": ""
-                                    },
                                     "text": "p Stall_STEP400"
                                 }
                             },
@@ -3885,7 +3699,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 62.0, 654.0, 225.0, 34.0 ],
+                                    "patching_rect": [ 62.0, 654.0, 225.0, 33.0 ],
                                     "text": "Report the HiZ state automatically when it changes.",
                                     "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
@@ -3943,7 +3757,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 61.0, 574.0, 224.0, 34.0 ],
+                                    "patching_rect": [ 61.0, 574.0, 224.0, 33.0 ],
                                     "text": "Report the current motor status automatically when it changes.",
                                     "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
@@ -3956,7 +3770,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 61.5, 495.0, 223.0, 34.0 ],
+                                    "patching_rect": [ 61.5, 495.0, 223.0, 33.0 ],
                                     "text": "Report the BUSY state automatically when it changes.",
                                     "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
@@ -4166,7 +3980,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 34.0, 42.0, 127.5, 23.0 ],
+                                    "patching_rect": [ 34.0, 42.0, 127.5, 22.0 ],
                                     "text": "Alarms & Reports",
                                     "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
@@ -4298,7 +4112,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 252.66666666666652, 317.0, 195.0, 20.0 ],
+                                    "patching_rect": [ 252.66666666666652, 317.0, 215.0, 20.0 ],
                                     "text": "Set the overcurrent detection threshold"
                                 }
                             },
@@ -4366,7 +4180,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 62.0, 112.0, 192.0, 34.0 ],
+                                    "patching_rect": [ 62.0, 112.0, 192.0, 33.0 ],
                                     "text": "Report the UVLO state automatically when it changes."
                                 }
                             },
@@ -4933,12 +4747,6 @@
                         ]
                     },
                     "patching_rect": [ 1019.0, 643.0, 55.0, 22.0 ],
-                    "saved_object_attributes": {
-                        "description": "",
-                        "digest": "",
-                        "globalpatchername": "",
-                        "tags": ""
-                    },
                     "text": "p Alarms"
                 }
             },
@@ -4951,42 +4759,15 @@
                     "patcher": {
                         "fileversion": 1,
                         "appversion": {
-                            "major": 8,
-                            "minor": 3,
+                            "major": 9,
+                            "minor": 2,
                             "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
                         "rect": [ 20.0, 82.0, 1104.0, 835.0 ],
-                        "bglocked": 0,
-                        "openinpresentation": 0,
-                        "default_fontsize": 12.0,
-                        "default_fontface": 0,
-                        "default_fontname": "Arial",
-                        "gridonopen": 1,
-                        "gridsize": [ 15.0, 15.0 ],
-                        "gridsnaponopen": 1,
-                        "objectsnaponopen": 1,
-                        "statusbarvisible": 2,
-                        "toolbarvisible": 1,
-                        "lefttoolbarpinned": 0,
-                        "toptoolbarpinned": 0,
-                        "righttoolbarpinned": 0,
-                        "bottomtoolbarpinned": 0,
-                        "toolbars_unpinned_last_save": 0,
-                        "tallnewobj": 0,
-                        "boxanimatetime": 200,
-                        "enablehscroll": 1,
-                        "enablevscroll": 1,
-                        "devicewidth": 0.0,
-                        "description": "",
-                        "digest": "",
-                        "tags": "",
-                        "style": "",
-                        "subpatcher_template": "",
                         "showontab": 0,
-                        "assistshowspatchername": 0,
                         "boxes": [
                             {
                                 "box": {
@@ -5426,6 +5207,7 @@
                             {
                                 "box": {
                                     "id": "obj-49",
+                                    "linecount": 2,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
@@ -5584,7 +5366,7 @@
                             {
                                 "box": {
                                     "id": "obj-17",
-                                    "linecount": 3,
+                                    "linecount": 5,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
@@ -5818,12 +5600,6 @@
                         ]
                     },
                     "patching_rect": [ 1019.0, 401.0, 87.0, 22.0 ],
-                    "saved_object_attributes": {
-                        "description": "",
-                        "digest": "",
-                        "globalpatchername": "",
-                        "tags": ""
-                    },
                     "text": "p SpeedProfile"
                 }
             },
@@ -5836,42 +5612,15 @@
                     "patcher": {
                         "fileversion": 1,
                         "appversion": {
-                            "major": 8,
-                            "minor": 3,
+                            "major": 9,
+                            "minor": 2,
                             "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 0.0, 26.0, 1006.0, 775.0 ],
-                        "bglocked": 0,
-                        "openinpresentation": 0,
-                        "default_fontsize": 12.0,
-                        "default_fontface": 0,
-                        "default_fontname": "Arial",
-                        "gridonopen": 1,
-                        "gridsize": [ 15.0, 15.0 ],
-                        "gridsnaponopen": 1,
-                        "objectsnaponopen": 1,
-                        "statusbarvisible": 2,
-                        "toolbarvisible": 1,
-                        "lefttoolbarpinned": 0,
-                        "toptoolbarpinned": 0,
-                        "righttoolbarpinned": 0,
-                        "bottomtoolbarpinned": 0,
-                        "toolbars_unpinned_last_save": 0,
-                        "tallnewobj": 0,
-                        "boxanimatetime": 200,
-                        "enablehscroll": 1,
-                        "enablevscroll": 1,
-                        "devicewidth": 0.0,
-                        "description": "",
-                        "digest": "",
-                        "tags": "",
-                        "style": "",
-                        "subpatcher_template": "",
+                        "rect": [ 0.0, 26.0, 1019.0, 775.0 ],
                         "showontab": 2,
-                        "assistshowspatchername": 0,
                         "boxes": [
                             {
                                 "box": {
@@ -5880,7 +5629,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 712.0, 378.0, 210.0, 34.0 ],
+                                    "patching_rect": [ 712.0, 378.0, 210.0, 33.0 ],
                                     "text": "Set KVAL_HOLD or TVAL_HOLD high enough to hold a hanging load."
                                 }
                             },
@@ -5891,7 +5640,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 414.0, 540.0, 353.0, 48.0 ],
+                                    "patching_rect": [ 414.0, 540.0, 353.0, 47.0 ],
                                     "text": "Sets the transition duration when enabling/disabling the brake.\nYou don't need to adjust this value for most brakes designed for stepper motors."
                                 }
                             },
@@ -5912,7 +5661,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 414.0, 374.0, 277.0, 48.0 ],
+                                    "patching_rect": [ 414.0, 374.0, 277.0, 47.0 ],
                                     "text": "While the electromagnetic brake is enabled, the HiZ commands engage the brake, so a hanging load is held."
                                 }
                             },
@@ -5923,7 +5672,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 128.0, 631.0, 165.0, 34.0 ],
+                                    "patching_rect": [ 128.0, 631.0, 165.0, 33.0 ],
                                     "text": "Caution:\nA hanging load may fall!",
                                     "textcolor": [ 1.0, 0.0, 0.0, 1.0 ]
                                 }
@@ -5935,7 +5684,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 128.0, 582.0, 189.0, 48.0 ],
+                                    "patching_rect": [ 128.0, 582.0, 191.0, 47.0 ],
                                     "text": "Makes the motor shaft free.\n= Releases the motor excitation and keeps the EM brake released."
                                 }
                             },
@@ -5963,11 +5712,11 @@
                             {
                                 "box": {
                                     "id": "obj-75",
-                                    "linecount": 2,
+                                    "linecount": 4,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 152.0, 523.0, 236.0, 34.0 ],
+                                    "patching_rect": [ 152.0, 517.0, 253.0, 60.0 ],
                                     "text": "While the brake is engaged, motion commands are rejected (BrakeEngaged). After /free, a motion command excites the motor again."
                                 }
                             },
@@ -5978,17 +5727,18 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 77.75, 453.0, 259.0, 34.0 ],
+                                    "patching_rect": [ 77.75, 453.0, 259.0, 33.0 ],
                                     "text": "Switches motor excitation / HiZ.\nThe corresponding brake is controlled together."
                                 }
                             },
                             {
                                 "box": {
                                     "id": "obj-67",
+                                    "linecount": 3,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 44.0, 382.0, 267.0, 20.0 ],
+                                    "patching_rect": [ 50.25, 364.0, 314.0, 47.0 ],
                                     "text": "Enables / disables the electromagnetic brake mode.\nIt can be changed only in HiZ state. /activate and /free need the brake to be enabled."
                                 }
                             },
@@ -6289,7 +6039,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 21.0, 338.0, 928.0, 23.0 ],
+                                    "patching_rect": [ 21.0, 338.0, 928.0, 22.0 ],
                                     "text": "Electromagnetic brake (optional PCB)",
                                     "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
@@ -6303,7 +6053,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 21.0, 30.0, 193.0, 23.0 ],
+                                    "patching_rect": [ 21.0, 30.0, 193.0, 22.0 ],
                                     "text": "Stop and HiZ",
                                     "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
@@ -6518,7 +6268,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 738.0, 59.0, 225.0, 34.0 ],
+                                    "patching_rect": [ 738.0, 59.0, 225.0, 33.0 ],
                                     "text": "Report the HiZ state automatically when it changes."
                                 }
                             },
@@ -6562,7 +6312,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 21.0, 170.0, 117.0, 48.0 ],
+                                    "patching_rect": [ 21.0, 170.0, 117.0, 47.0 ],
                                     "text": "Stop: keep the bridges enabled (hold the motor)"
                                 }
                             },
@@ -6659,7 +6409,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 21.0, 114.0, 150.0, 34.0 ],
+                                    "patching_rect": [ 21.0, 114.0, 150.0, 33.0 ],
                                     "text": "HiZ: disable the bridges (no torque)"
                                 }
                             },
@@ -6969,12 +6719,6 @@
                         ]
                     },
                     "patching_rect": [ 1019.0, 497.0, 70.0, 22.0 ],
-                    "saved_object_attributes": {
-                        "description": "",
-                        "digest": "",
-                        "globalpatchername": "",
-                        "tags": ""
-                    },
                     "text": "p Stop&HiZ"
                 }
             },
@@ -6987,42 +6731,15 @@
                     "patcher": {
                         "fileversion": 1,
                         "appversion": {
-                            "major": 8,
-                            "minor": 3,
+                            "major": 9,
+                            "minor": 2,
                             "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 0.0, 26.0, 1006.0, 775.0 ],
-                        "bglocked": 0,
-                        "openinpresentation": 0,
-                        "default_fontsize": 12.0,
-                        "default_fontface": 0,
-                        "default_fontname": "Arial",
-                        "gridonopen": 1,
-                        "gridsize": [ 15.0, 15.0 ],
-                        "gridsnaponopen": 1,
-                        "objectsnaponopen": 1,
-                        "statusbarvisible": 2,
-                        "toolbarvisible": 1,
-                        "lefttoolbarpinned": 0,
-                        "toptoolbarpinned": 0,
-                        "righttoolbarpinned": 0,
-                        "bottomtoolbarpinned": 0,
-                        "toolbars_unpinned_last_save": 0,
-                        "tallnewobj": 0,
-                        "boxanimatetime": 200,
-                        "enablehscroll": 1,
-                        "enablevscroll": 1,
-                        "devicewidth": 0.0,
-                        "description": "",
-                        "digest": "",
-                        "tags": "",
-                        "style": "",
-                        "subpatcher_template": "",
+                        "rect": [ 0.0, 26.0, 1019.0, 775.0 ],
                         "showontab": 2,
-                        "assistshowspatchername": 0,
                         "boxes": [
                             {
                                 "box": {
@@ -7081,7 +6798,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 35.0, 30.0, 193.0, 23.0 ],
+                                    "patching_rect": [ 35.0, 30.0, 193.0, 22.0 ],
                                     "text": "Motion commands",
                                     "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
@@ -7127,7 +6844,7 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 148.0, 251.0, 50.0, 22.0 ],
+                                    "patching_rect": [ 176.0, 261.0, 50.0, 22.0 ],
                                     "varname": "arg__runRaw__1"
                                 }
                             },
@@ -7138,7 +6855,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 148.0, 284.0, 80.0, 22.0 ],
+                                    "patching_rect": [ 176.0, 294.0, 80.0, 22.0 ],
                                     "text": "/runRaw 1 $1"
                                 }
                             },
@@ -7149,7 +6866,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 70.0, 669.0, 224.0, 34.0 ],
+                                    "patching_rect": [ 70.0, 669.0, 224.0, 33.0 ],
                                     "text": "Report the current motor status automatically when it changes."
                                 }
                             },
@@ -7160,7 +6877,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 56.5, 589.0, 223.0, 34.0 ],
+                                    "patching_rect": [ 56.5, 589.0, 223.0, 33.0 ],
                                     "text": "Report the BUSY state automatically when it changes."
                                 }
                             },
@@ -7170,7 +6887,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 534.6666666666665, 129.0, 44.0, 20.0 ],
+                                    "patching_rect": [ 534.6666666666665, 150.0, 44.0, 20.0 ],
                                     "text": "BUSY:"
                                 }
                             },
@@ -7180,7 +6897,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 621.1666666666665, 157.0, 150.0, 20.0 ],
+                                    "patching_rect": [ 621.1666666666665, 178.0, 150.0, 20.0 ],
                                     "text": "current motor status:"
                                 }
                             },
@@ -7193,7 +6910,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 739.9999999999998, 157.0, 124.33333333333337, 22.0 ]
+                                    "patching_rect": [ 739.9999999999998, 178.0, 124.33333333333337, 22.0 ]
                                 }
                             },
                             {
@@ -7204,7 +6921,7 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 713.6666666666666, 128.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 713.6666666666666, 149.0, 50.0, 22.0 ]
                                 }
                             },
                             {
@@ -7215,7 +6932,7 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 659.6666666666666, 128.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 659.6666666666666, 149.0, 50.0, 22.0 ]
                                 }
                             },
                             {
@@ -7225,7 +6942,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "int", "int" ],
-                                    "patching_rect": [ 659.6666666666666, 100.0, 73.0, 22.0 ],
+                                    "patching_rect": [ 659.6666666666666, 121.0, 73.0, 22.0 ],
                                     "text": "unpack 0 0"
                                 }
                             },
@@ -7271,7 +6988,7 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 633.6666666666666, 128.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 633.6666666666666, 149.0, 24.0, 24.0 ]
                                 }
                             },
                             {
@@ -7282,7 +6999,7 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 579.6666666666666, 128.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 579.6666666666666, 149.0, 50.0, 22.0 ]
                                 }
                             },
                             {
@@ -7292,7 +7009,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "int", "int" ],
-                                    "patching_rect": [ 579.6666666666666, 100.0, 73.0, 22.0 ],
+                                    "patching_rect": [ 579.6666666666666, 121.0, 73.0, 22.0 ],
                                     "text": "unpack 0 0"
                                 }
                             },
@@ -7302,7 +7019,7 @@
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 30.0, 759.0, 79.0, 22.0 ],
+                                    "patching_rect": [ 30.0, 751.0, 79.0, 22.0 ],
                                     "text": "s toSTEP400"
                                 }
                             },
@@ -7499,7 +7216,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 452.6666666666665, 355.0, 461.0, 131.0 ],
+                                    "patching_rect": [ 452.6666666666665, 355.0, 461.0, 127.0 ],
                                     "text": "The /goTo command produces a motion to the target absolute position through the shortest path. Shortest path? The smallest (-2,097,152) and the largest (2,097,151) absolute positions are next to each other for the driver IC. So a motion from an extremely small position to an extremely large position could be unexpected (although this should not happen often).\n\nThe /goTo command keeps the BUSY flag low until the target position is reached.\nIf the motor is busy, the board holds the command and executes it when the driver can accept it."
                                 }
                             },
@@ -7585,18 +7302,18 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 30.0, 355.0, 415.0, 62.0 ],
+                                    "patching_rect": [ 30.0, 355.0, 415.0, 60.0 ],
                                     "text": "The /move command produces a motion of the specified number of steps.\nThis command keeps the BUSY flag low until the target number of steps is performed.\nThis command can be performed only when the motor is stopped."
                                 }
                             },
                             {
                                 "box": {
                                     "id": "obj-23",
-                                    "linecount": 4,
+                                    "linecount": 6,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 35.0, 90.0, 457.0, 62.0 ],
+                                    "patching_rect": [ 35.0, 90.0, 456.0, 87.0 ],
                                     "text": "The /run command produces a motion at a specified speed. The speed value should be lower than the max speed specified with the /setSpeedProfile command.\nThis command keeps the BUSY flag low until the target speed is reached.\nThis command can be given at any time and is executed immediately, except in the servo mode, while the brake is engaged, or toward a direction prohibited by a switch."
                                 }
                             },
@@ -7606,7 +7323,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 64.0, 156.0, 55.0, 20.0 ],
+                                    "patching_rect": [ 91.0, 179.0, 55.0, 20.0 ],
                                     "text": "motor ID"
                                 }
                             },
@@ -7616,7 +7333,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 137.0, 156.0, 41.0, 20.0 ],
+                                    "patching_rect": [ 175.0, 179.0, 41.0, 20.0 ],
                                     "text": "speed"
                                 }
                             },
@@ -7631,7 +7348,7 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 137.0, 178.0, 66.0, 22.0 ],
+                                    "patching_rect": [ 177.0, 201.0, 66.0, 22.0 ],
                                     "varname": "arg__run__1"
                                 }
                             },
@@ -7641,7 +7358,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 127.0, 222.0, 150.0, 20.0 ],
+                                    "patching_rect": [ 155.0, 232.0, 150.0, 20.0 ],
                                     "text": "/run [motorID] [speed]"
                                 }
                             },
@@ -7652,7 +7369,7 @@
                                     "numinlets": 3,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 53.0, 222.0, 75.0, 22.0 ],
+                                    "patching_rect": [ 81.0, 232.0, 75.0, 22.0 ],
                                     "text": "pak /run 1 0."
                                 }
                             },
@@ -7662,7 +7379,7 @@
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 53.0, 284.0, 79.0, 22.0 ],
+                                    "patching_rect": [ 81.0, 294.0, 79.0, 22.0 ],
                                     "text": "s toSTEP400"
                                 }
                             },
@@ -7672,7 +7389,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 584.0, 186.0, 55.0, 20.0 ],
+                                    "patching_rect": [ 584.0, 207.0, 55.0, 20.0 ],
                                     "text": "motor ID"
                                 }
                             },
@@ -7684,7 +7401,7 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 584.0, 208.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 584.0, 229.0, 50.0, 22.0 ]
                                 }
                             },
                             {
@@ -7696,7 +7413,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 64.0, 178.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 93.0, 201.0, 50.0, 22.0 ]
                                 }
                             },
                             {
@@ -7706,7 +7423,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 4,
                                     "outlettype": [ "int", "float", "float", "float" ],
-                                    "patching_rect": [ 515.0, 157.0, 97.0, 22.0 ],
+                                    "patching_rect": [ 515.0, 178.0, 97.0, 22.0 ],
                                     "text": "unpack 0 0. 0. 0."
                                 }
                             },
@@ -7717,7 +7434,7 @@
                                     "numinlets": 4,
                                     "numoutlets": 4,
                                     "outlettype": [ "", "", "", "" ],
-                                    "patching_rect": [ 515.0, 69.0, 213.0, 22.0 ],
+                                    "patching_rect": [ 515.0, 90.0, 213.0, 22.0 ],
                                     "text": "route /speedProfile /busy /motorStatus"
                                 }
                             },
@@ -7738,7 +7455,7 @@
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 515.0, 281.0, 79.0, 22.0 ],
+                                    "patching_rect": [ 515.0, 302.0, 79.0, 22.0 ],
                                     "text": "s toSTEP400"
                                 }
                             },
@@ -7748,7 +7465,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 710.5, 281.0, 115.0, 20.0 ],
+                                    "patching_rect": [ 710.5, 302.0, 115.0, 20.0 ],
                                     "text": "get a current setting"
                                 }
                             },
@@ -7759,7 +7476,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 601.5, 281.0, 107.0, 22.0 ],
+                                    "patching_rect": [ 601.5, 302.0, 107.0, 22.0 ],
                                     "text": "/getSpeedProfile 1"
                                 }
                             },
@@ -7769,7 +7486,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 536.75, 208.0, 35.0, 20.0 ],
+                                    "patching_rect": [ 536.75, 229.0, 35.0, 20.0 ],
                                     "text": "send"
                                 }
                             },
@@ -7781,7 +7498,7 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 514.75, 206.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 514.75, 227.0, 24.0, 24.0 ]
                                 }
                             },
                             {
@@ -7791,7 +7508,7 @@
                                     "numinlets": 5,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 515.0, 251.0, 295.0, 22.0 ],
+                                    "patching_rect": [ 515.0, 272.0, 295.0, 22.0 ],
                                     "text": "pack /setSpeedProfile 255 200. 200. 600."
                                 }
                             },
@@ -7801,7 +7518,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 791.0, 186.0, 74.0, 20.0 ],
+                                    "patching_rect": [ 791.0, 207.0, 74.0, 20.0 ],
                                     "text": "max speed"
                                 }
                             },
@@ -7811,7 +7528,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 802.5, 232.0, 57.0, 20.0 ],
+                                    "patching_rect": [ 802.5, 253.0, 57.0, 20.0 ],
                                     "text": "[step/s]"
                                 }
                             },
@@ -7821,7 +7538,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 722.0, 186.0, 74.0, 20.0 ],
+                                    "patching_rect": [ 722.0, 207.0, 74.0, 20.0 ],
                                     "text": "deceleration"
                                 }
                             },
@@ -7831,7 +7548,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 733.5, 232.0, 57.0, 20.0 ],
+                                    "patching_rect": [ 733.5, 253.0, 57.0, 20.0 ],
                                     "text": "[step/s/s]"
                                 }
                             },
@@ -7841,7 +7558,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 663.0, 232.0, 57.0, 20.0 ],
+                                    "patching_rect": [ 663.0, 253.0, 57.0, 20.0 ],
                                     "text": "[step/s/s]"
                                 }
                             },
@@ -7851,7 +7568,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 653.0, 186.0, 73.0, 20.0 ],
+                                    "patching_rect": [ 653.0, 207.0, 73.0, 20.0 ],
                                     "text": "acceleration"
                                 }
                             },
@@ -7866,7 +7583,7 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 791.0, 208.0, 52.0, 22.0 ],
+                                    "patching_rect": [ 791.0, 229.0, 52.0, 22.0 ],
                                     "varname": "arg__setSpeedProfile__3"
                                 }
                             },
@@ -7881,7 +7598,7 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 722.0, 208.0, 50.0, 22.0 ],
+                                    "patching_rect": [ 722.0, 229.0, 50.0, 22.0 ],
                                     "varname": "arg__setSpeedProfile__2"
                                 }
                             },
@@ -7896,17 +7613,18 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 653.0, 208.0, 50.0, 22.0 ],
+                                    "patching_rect": [ 653.0, 229.0, 50.0, 22.0 ],
                                     "varname": "arg__setSpeedProfile__1"
                                 }
                             },
                             {
                                 "box": {
                                     "id": "obj-17",
+                                    "linecount": 3,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 617.0, 37.0, 284.0, 20.0 ],
+                                    "patching_rect": [ 617.0, 37.0, 286.0, 47.0 ],
                                     "text": "The speed profile affects most motion commands.\nAcc and dec can be changed only while the motor is stopped (MotorNotStopped)."
                                 }
                             }
@@ -8173,12 +7891,6 @@
                         ]
                     },
                     "patching_rect": [ 1019.0, 463.0, 55.0, 22.0 ],
-                    "saved_object_attributes": {
-                        "description": "",
-                        "digest": "",
-                        "globalpatchername": "",
-                        "tags": ""
-                    },
                     "text": "p Motion"
                 }
             },
@@ -8191,42 +7903,15 @@
                     "patcher": {
                         "fileversion": 1,
                         "appversion": {
-                            "major": 8,
-                            "minor": 3,
+                            "major": 9,
+                            "minor": 2,
                             "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 0.0, 26.0, 1006.0, 775.0 ],
-                        "bglocked": 0,
-                        "openinpresentation": 0,
-                        "default_fontsize": 12.0,
-                        "default_fontface": 0,
-                        "default_fontname": "Arial",
-                        "gridonopen": 1,
-                        "gridsize": [ 15.0, 15.0 ],
-                        "gridsnaponopen": 1,
-                        "objectsnaponopen": 1,
-                        "statusbarvisible": 2,
-                        "toolbarvisible": 1,
-                        "lefttoolbarpinned": 0,
-                        "toptoolbarpinned": 0,
-                        "righttoolbarpinned": 0,
-                        "bottomtoolbarpinned": 0,
-                        "toolbars_unpinned_last_save": 0,
-                        "tallnewobj": 0,
-                        "boxanimatetime": 200,
-                        "enablehscroll": 1,
-                        "enablevscroll": 1,
-                        "devicewidth": 0.0,
-                        "description": "",
-                        "digest": "",
-                        "tags": "",
-                        "style": "",
-                        "subpatcher_template": "",
+                        "rect": [ 0.0, 26.0, 1019.0, 775.0 ],
                         "showontab": 2,
-                        "assistshowspatchername": 0,
                         "boxes": [
                             {
                                 "box": {
@@ -8365,7 +8050,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 35.25, 557.0, 393.0, 34.0 ],
+                                    "patching_rect": [ 35.25, 557.0, 393.0, 33.0 ],
                                     "text": "Above this threshold speed, the step mode is automatically switched to full-step (two-phase on)."
                                 }
                             },
@@ -8486,7 +8171,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 39.0, 30.0, 193.0, 23.0 ],
+                                    "patching_rect": [ 39.0, 30.0, 193.0, 22.0 ],
                                     "text": "Position and microstepping",
                                     "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
@@ -8570,7 +8255,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 465.0, 180.0, 150.0, 34.0 ],
+                                    "patching_rect": [ 465.0, 180.0, 150.0, 33.0 ],
                                     "text": "The range of ABS_POS:\n-2,097,152 to 2,097,151"
                                 }
                             },
@@ -8602,7 +8287,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 547.0, 283.0, 152.0, 48.0 ],
+                                    "patching_rect": [ 547.0, 283.0, 162.0, 47.0 ],
                                     "text": "Reset the ABS_POS register to zero. The zero position is also defined as HOME."
                                 }
                             },
@@ -8638,7 +8323,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 534.25, 113.0, 152.0, 62.0 ],
+                                    "patching_rect": [ 534.25, 113.0, 152.0, 60.0 ],
                                     "text": "Get the ABS_POS register, which is the current absolute position of the motor."
                                 }
                             },
@@ -8715,7 +8400,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 39.0, 244.0, 349.0, 34.0 ],
+                                    "patching_rect": [ 39.0, 244.0, 349.0, 33.0 ],
                                     "text": "This command sets the microstep size. In the 1/16 microstep mode, one revolution will be 200 x 16 = 3200 steps."
                                 }
                             },
@@ -8785,7 +8470,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 154.0, 370.0, 179.0, 38.0 ],
+                                    "patching_rect": [ 154.0, 370.0, 307.0, 37.0 ],
                                     "text": "The motor must be in HiZ state in advance. Otherwise, /error/command MotorNotHiZ is returned."
                                 }
                             },
@@ -8872,7 +8557,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 39.0, 61.5, 359.0, 48.0 ],
+                                    "patching_rect": [ 39.0, 61.5, 359.0, 47.0 ],
                                     "text": "By default, STEP400 divides 1 step into 128 microsteps. If you are using a motor with 200 steps per revolution, one revolution will be 200 x 128 = 25600 steps."
                                 }
                             },
@@ -9355,12 +9040,6 @@
                         ]
                     },
                     "patching_rect": [ 1019.0, 434.0, 61.0, 22.0 ],
-                    "saved_object_attributes": {
-                        "description": "",
-                        "digest": "",
-                        "globalpatchername": "",
-                        "tags": ""
-                    },
                     "text": "p Position"
                 }
             },
@@ -9373,42 +9052,15 @@
                     "patcher": {
                         "fileversion": 1,
                         "appversion": {
-                            "major": 8,
-                            "minor": 3,
+                            "major": 9,
+                            "minor": 2,
                             "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 0.0, 26.0, 1006.0, 775.0 ],
-                        "bglocked": 0,
-                        "openinpresentation": 0,
-                        "default_fontsize": 12.0,
-                        "default_fontface": 0,
-                        "default_fontname": "Arial",
-                        "gridonopen": 1,
-                        "gridsize": [ 15.0, 15.0 ],
-                        "gridsnaponopen": 1,
-                        "objectsnaponopen": 1,
-                        "statusbarvisible": 2,
-                        "toolbarvisible": 1,
-                        "lefttoolbarpinned": 0,
-                        "toptoolbarpinned": 0,
-                        "righttoolbarpinned": 0,
-                        "bottomtoolbarpinned": 0,
-                        "toolbars_unpinned_last_save": 0,
-                        "tallnewobj": 0,
-                        "boxanimatetime": 200,
-                        "enablehscroll": 1,
-                        "enablevscroll": 1,
-                        "devicewidth": 0.0,
-                        "description": "",
-                        "digest": "",
-                        "tags": "",
-                        "style": "",
-                        "subpatcher_template": "",
+                        "rect": [ 0.0, 26.0, 1019.0, 775.0 ],
                         "showontab": 2,
-                        "assistshowspatchername": 0,
                         "boxes": [
                             {
                                 "box": {
@@ -9417,7 +9069,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 443.25, 715.0, 272.0, 34.0 ],
+                                    "patching_rect": [ 443.25, 715.0, 276.0, 33.0 ],
                                     "text": "minSpeed defines the /releaseSw speed.\nNote: low-speed optimization should be turned off."
                                 }
                             },
@@ -9475,7 +9127,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 756.25, 340.0, 257.0, 62.0 ],
+                                    "patching_rect": [ 756.25, 340.0, 258.0, 60.0 ],
                                     "text": "Some commands are implemented in the PowerSTEP01 with a MARK register. But we are not sure what to do with it; maybe they are historical/obsolete commands."
                                 }
                             },
@@ -9486,7 +9138,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 759.75, 198.0, 159.0, 34.0 ],
+                                    "patching_rect": [ 759.75, 198.0, 159.0, 33.0 ],
                                     "text": "Get ABS_POS, which shows the current position"
                                 }
                             },
@@ -9934,8 +9586,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 373.75, 219.0, 231.0, 22.0 ],
-                                    "text": "CommandIgnored 1"
+                                    "patching_rect": [ 373.75, 219.0, 231.0, 22.0 ]
                                 }
                             },
                             {
@@ -10001,7 +9652,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 71.0, 66.0, 251.0, 34.0 ],
+                                    "patching_rect": [ 71.0, 66.0, 251.0, 33.0 ],
                                     "text": "Start a homing procedure with a predetermined direction and speed."
                                 }
                             },
@@ -10012,7 +9663,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 165.0, 27.0, 279.0, 34.0 ],
+                                    "patching_rect": [ 165.0, 27.0, 281.0, 33.0 ],
                                     "text": "To get the absolute position of the motor, you need a HOME switch and a homing procedure."
                                 }
                             },
@@ -10035,7 +9686,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 19.0, 27.0, 127.5, 23.0 ],
+                                    "patching_rect": [ 19.0, 27.0, 127.5, 22.0 ],
                                     "text": "Homing",
                                     "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
@@ -10389,7 +10040,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 39.0, 440.0, 527.0, 20.0 ],
+                                    "patching_rect": [ 39.0, 440.0, 547.0, 20.0 ],
                                     "text": "Makes the motor run at the constant target speed until the HOME switch input is closed (falling edge)."
                                 }
                             },
@@ -11021,12 +10672,6 @@
                         ]
                     },
                     "patching_rect": [ 1019.0, 582.0, 60.0, 22.0 ],
-                    "saved_object_attributes": {
-                        "description": "",
-                        "digest": "",
-                        "globalpatchername": "",
-                        "tags": ""
-                    },
                     "text": "p Homing"
                 }
             },
@@ -11039,42 +10684,15 @@
                     "patcher": {
                         "fileversion": 1,
                         "appversion": {
-                            "major": 8,
-                            "minor": 3,
+                            "major": 9,
+                            "minor": 2,
                             "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 0.0, 26.0, 1006.0, 775.0 ],
-                        "bglocked": 0,
-                        "openinpresentation": 0,
-                        "default_fontsize": 12.0,
-                        "default_fontface": 0,
-                        "default_fontname": "Arial",
-                        "gridonopen": 1,
-                        "gridsize": [ 15.0, 15.0 ],
-                        "gridsnaponopen": 1,
-                        "objectsnaponopen": 1,
-                        "statusbarvisible": 2,
-                        "toolbarvisible": 1,
-                        "lefttoolbarpinned": 0,
-                        "toptoolbarpinned": 0,
-                        "righttoolbarpinned": 0,
-                        "bottomtoolbarpinned": 0,
-                        "toolbars_unpinned_last_save": 0,
-                        "tallnewobj": 0,
-                        "boxanimatetime": 200,
-                        "enablehscroll": 1,
-                        "enablevscroll": 1,
-                        "devicewidth": 0.0,
-                        "description": "",
-                        "digest": "",
-                        "tags": "",
-                        "style": "",
-                        "subpatcher_template": "",
+                        "rect": [ 0.0, 26.0, 1019.0, 775.0 ],
                         "showontab": 2,
-                        "assistshowspatchername": 0,
                         "boxes": [
                             {
                                 "box": {
@@ -11110,41 +10728,14 @@
                                     "patcher": {
                                         "fileversion": 1,
                                         "appversion": {
-                                            "major": 8,
-                                            "minor": 3,
+                                            "major": 9,
+                                            "minor": 2,
                                             "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
                                         "classnamespace": "box",
                                         "rect": [ 0.0, 0.0, 640.0, 480.0 ],
-                                        "bglocked": 0,
-                                        "openinpresentation": 0,
-                                        "default_fontsize": 12.0,
-                                        "default_fontface": 0,
-                                        "default_fontname": "Arial",
-                                        "gridonopen": 1,
-                                        "gridsize": [ 15.0, 15.0 ],
-                                        "gridsnaponopen": 1,
-                                        "objectsnaponopen": 1,
-                                        "statusbarvisible": 2,
-                                        "toolbarvisible": 1,
-                                        "lefttoolbarpinned": 0,
-                                        "toptoolbarpinned": 0,
-                                        "righttoolbarpinned": 0,
-                                        "bottomtoolbarpinned": 0,
-                                        "toolbars_unpinned_last_save": 0,
-                                        "tallnewobj": 0,
-                                        "boxanimatetime": 200,
-                                        "enablehscroll": 1,
-                                        "enablevscroll": 1,
-                                        "devicewidth": 0.0,
-                                        "description": "",
-                                        "digest": "",
-                                        "tags": "",
-                                        "style": "",
-                                        "subpatcher_template": "",
-                                        "assistshowspatchername": 0,
                                         "boxes": [
                                             {
                                                 "box": {
@@ -11316,12 +10907,6 @@
                                         ]
                                     },
                                     "patching_rect": [ 482.5, 140.0, 91.0, 22.0 ],
-                                    "saved_object_attributes": {
-                                        "description": "",
-                                        "digest": "",
-                                        "globalpatchername": "",
-                                        "tags": ""
-                                    },
                                     "text": "p setRcvParam"
                                 }
                             },
@@ -11355,41 +10940,14 @@
                                     "patcher": {
                                         "fileversion": 1,
                                         "appversion": {
-                                            "major": 8,
-                                            "minor": 3,
+                                            "major": 9,
+                                            "minor": 2,
                                             "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
                                         "classnamespace": "box",
                                         "rect": [ 59.0, 107.0, 640.0, 480.0 ],
-                                        "bglocked": 0,
-                                        "openinpresentation": 0,
-                                        "default_fontsize": 12.0,
-                                        "default_fontface": 0,
-                                        "default_fontname": "Arial",
-                                        "gridonopen": 1,
-                                        "gridsize": [ 15.0, 15.0 ],
-                                        "gridsnaponopen": 1,
-                                        "objectsnaponopen": 1,
-                                        "statusbarvisible": 2,
-                                        "toolbarvisible": 1,
-                                        "lefttoolbarpinned": 0,
-                                        "toptoolbarpinned": 0,
-                                        "righttoolbarpinned": 0,
-                                        "bottomtoolbarpinned": 0,
-                                        "toolbars_unpinned_last_save": 0,
-                                        "tallnewobj": 0,
-                                        "boxanimatetime": 200,
-                                        "enablehscroll": 1,
-                                        "enablevscroll": 1,
-                                        "devicewidth": 0.0,
-                                        "description": "",
-                                        "digest": "",
-                                        "tags": "",
-                                        "style": "",
-                                        "subpatcher_template": "",
-                                        "assistshowspatchername": 0,
                                         "boxes": [
                                             {
                                                 "box": {
@@ -11596,12 +11154,6 @@
                                         ]
                                     },
                                     "patching_rect": [ 481.0, 496.0, 115.0, 22.0 ],
-                                    "saved_object_attributes": {
-                                        "description": "",
-                                        "digest": "",
-                                        "globalpatchername": "",
-                                        "tags": ""
-                                    },
                                     "text": "p sinusoidal_motion"
                                 }
                             },
@@ -11612,7 +11164,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 360.5, 377.0, 404.0, 62.0 ],
+                                    "patching_rect": [ 360.5, 377.0, 426.0, 60.0 ],
                                     "text": "But there are several possible values depending on the requirements, such as:\n- settling time\n- smoothness\n- faster response"
                                 }
                             },
@@ -11620,11 +11172,11 @@
                                 "box": {
                                     "bgcolor": [ 0.847058823529412, 0.847058823529412, 0.847058823529412, 1.0 ],
                                     "id": "obj-82",
-                                    "linecount": 2,
+                                    "linecount": 3,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 384.5, 178.5, 382.0, 34.0 ],
+                                    "patching_rect": [ 325.0, 164.0, 449.0, 47.0 ],
                                     "text": "Basically, the servo parameters depend on the speed profile,\nand the speed profile depends on the motor specifications and its load.\nAcc and dec can be changed only while the motor is stopped (MotorNotStopped).",
                                     "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
@@ -11901,7 +11453,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 94.5, 257.5, 263.0, 34.0 ],
+                                    "patching_rect": [ 94.5, 257.5, 263.0, 33.0 ],
                                     "text": "<- No other motion commands are allowed in this mode."
                                 }
                             },
@@ -11922,7 +11474,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 155.5, 21.5, 179.0, 34.0 ],
+                                    "patching_rect": [ 155.5, 21.5, 197.0, 33.0 ],
                                     "text": "In the servo mode, the motor follows a stream of target positions."
                                 }
                             },
@@ -11935,7 +11487,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 19.0, 27.0, 127.5, 23.0 ],
+                                    "patching_rect": [ 19.0, 27.0, 127.5, 22.0 ],
                                     "text": "Servo mode",
                                     "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
@@ -12103,7 +11655,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 37.5, 138.5, 301.0, 89.0 ],
+                                    "patching_rect": [ 37.5, 138.5, 301.0, 87.0 ],
                                     "text": "When the servo mode is enabled, the following reports are disabled automatically, because they cause a massive amount of messages:\n- busy report\n- motor status report\n- direction report"
                                 }
                             },
@@ -12201,6 +11753,7 @@
                                             "parameter_longname": "live.dial",
                                             "parameter_mmax": 1.0,
                                             "parameter_mmin": -1.0,
+                                            "parameter_modmode": 0,
                                             "parameter_shortname": "live.dial",
                                             "parameter_type": 0,
                                             "parameter_unitstyle": 1
@@ -12934,12 +12487,6 @@
                         ]
                     },
                     "patching_rect": [ 1019.0, 557.0, 50.0, 22.0 ],
-                    "saved_object_attributes": {
-                        "description": "",
-                        "digest": "",
-                        "globalpatchername": "",
-                        "tags": ""
-                    },
                     "text": "p Servo"
                 }
             },
@@ -12951,7 +12498,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 833.5, 203.0, 150.0, 38.0 ],
+                    "patching_rect": [ 833.5, 203.0, 158.0, 37.0 ],
                     "text": "255 is a special motor ID that means all motors."
                 }
             },
@@ -13027,7 +12574,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 698.25, 83.0, 251.0, 34.0 ],
+                    "patching_rect": [ 748.75, 79.0, 251.0, 33.0 ],
                     "text": "The motor ID corresponds to the number printed on STEP400 (1 to 4)."
                 }
             },
@@ -13059,7 +12606,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 540.0, 442.0, 306.5, 48.0 ],
+                    "patching_rect": [ 540.0, 442.0, 308.5, 47.0 ],
                     "text": "By default, STEP400 divides 1 step into 128 microsteps. If you are using a motor with 200 steps per revolution, one revolution will be 200 x 128 = 25600 steps."
                 }
             },
@@ -13093,7 +12640,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 690.25, 54.0, 160.0, 20.0 ],
+                    "patching_rect": [ 747.75, 57.0, 160.0, 20.0 ],
                     "text": "motor ID",
                     "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                 }
@@ -13137,7 +12684,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 160.75, 415.0, 153.0, 34.0 ],
+                    "patching_rect": [ 160.75, 415.0, 155.0, 33.0 ],
                     "text": "Stop the motor and disable the bridges (no torque)"
                 }
             },
@@ -13148,7 +12695,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 495.0, 234.0, 150.0, 48.0 ],
+                    "patching_rect": [ 571.0, 195.5, 154.0, 47.0 ],
                     "text": "You should get a response here. If not, check the network settings."
                 }
             },
@@ -13160,7 +12707,7 @@
                     "numoutlets": 1,
                     "outlettype": [ "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 370.0, 260.0, 24.0, 24.0 ]
+                    "patching_rect": [ 461.0, 259.0, 24.0, 24.0 ]
                 }
             },
             {
@@ -13171,8 +12718,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 396.0, 260.0, 97.0, 22.0 ],
-                    "text": "10 0 0 61 1"
+                    "patching_rect": [ 487.0, 259.0, 97.0, 22.0 ]
                 }
             },
             {
@@ -13182,7 +12728,7 @@
                     "numinlets": 2,
                     "numoutlets": 2,
                     "outlettype": [ "", "" ],
-                    "patching_rect": [ 370.0, 226.0, 75.0, 22.0 ],
+                    "patching_rect": [ 461.0, 225.0, 75.0, 22.0 ],
                     "text": "route /destIp"
                 }
             },
@@ -13193,7 +12739,7 @@
                     "numinlets": 0,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 370.0, 198.0, 91.0, 22.0 ],
+                    "patching_rect": [ 461.0, 197.0, 91.0, 22.0 ],
                     "text": "r fromSTEP400"
                 }
             },
@@ -13203,7 +12749,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 775.5, 655.0, 115.0, 20.0 ],
+                    "patching_rect": [ 774.25, 679.0, 127.0, 20.0 ],
                     "text": "Get the current setting"
                 }
             },
@@ -13214,7 +12760,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 775.5, 674.0, 107.0, 22.0 ],
+                    "patching_rect": [ 774.25, 698.0, 107.0, 22.0 ],
                     "text": "/getSpeedProfile 1"
                 }
             },
@@ -13225,7 +12771,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 162.5, 293.0, 302.0, 117.0 ],
+                    "patching_rect": [ 162.5, 293.0, 304.0, 114.0 ],
                     "text": "The /run command generates a constant-speed motion.\n\n<- Try some values. This command rotates the motor connected to motor output #1 of STEP400.\n\nIf the motor is not turning or is making noise, some more adjustments are required.\nWrong motor wire connection is also a possible reason."
                 }
             },
@@ -13238,42 +12784,15 @@
                     "patcher": {
                         "fileversion": 1,
                         "appversion": {
-                            "major": 8,
-                            "minor": 3,
+                            "major": 9,
+                            "minor": 2,
                             "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 552.0, 238.0, 1006.0, 775.0 ],
-                        "bglocked": 0,
-                        "openinpresentation": 0,
-                        "default_fontsize": 12.0,
-                        "default_fontface": 0,
-                        "default_fontname": "Arial",
-                        "gridonopen": 1,
-                        "gridsize": [ 15.0, 15.0 ],
-                        "gridsnaponopen": 1,
-                        "objectsnaponopen": 1,
-                        "statusbarvisible": 2,
-                        "toolbarvisible": 1,
-                        "lefttoolbarpinned": 0,
-                        "toptoolbarpinned": 0,
-                        "righttoolbarpinned": 0,
-                        "bottomtoolbarpinned": 0,
-                        "toolbars_unpinned_last_save": 0,
-                        "tallnewobj": 0,
-                        "boxanimatetime": 200,
-                        "enablehscroll": 1,
-                        "enablevscroll": 1,
-                        "devicewidth": 0.0,
-                        "description": "",
-                        "digest": "",
-                        "tags": "",
-                        "style": "",
-                        "subpatcher_template": "",
+                        "rect": [ 0.0, 26.0, 1019.0, 775.0 ],
                         "showontab": 2,
-                        "assistshowspatchername": 0,
                         "boxes": [
                             {
                                 "box": {
@@ -13284,41 +12803,14 @@
                                     "patcher": {
                                         "fileversion": 1,
                                         "appversion": {
-                                            "major": 8,
-                                            "minor": 3,
+                                            "major": 9,
+                                            "minor": 2,
                                             "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
                                         "classnamespace": "box",
                                         "rect": [ 145.0, 1188.0, 1118.0, 529.0 ],
-                                        "bglocked": 0,
-                                        "openinpresentation": 0,
-                                        "default_fontsize": 12.0,
-                                        "default_fontface": 0,
-                                        "default_fontname": "Arial",
-                                        "gridonopen": 1,
-                                        "gridsize": [ 15.0, 15.0 ],
-                                        "gridsnaponopen": 1,
-                                        "objectsnaponopen": 1,
-                                        "statusbarvisible": 2,
-                                        "toolbarvisible": 1,
-                                        "lefttoolbarpinned": 0,
-                                        "toptoolbarpinned": 0,
-                                        "righttoolbarpinned": 0,
-                                        "bottomtoolbarpinned": 0,
-                                        "toolbars_unpinned_last_save": 0,
-                                        "tallnewobj": 0,
-                                        "boxanimatetime": 200,
-                                        "enablehscroll": 1,
-                                        "enablevscroll": 1,
-                                        "devicewidth": 0.0,
-                                        "description": "",
-                                        "digest": "",
-                                        "tags": "",
-                                        "style": "",
-                                        "subpatcher_template": "",
-                                        "assistshowspatchername": 0,
                                         "boxes": [
                                             {
                                                 "box": {
@@ -13623,6 +13115,7 @@
                                             {
                                                 "box": {
                                                     "id": "obj-11",
+                                                    "linecount": 2,
                                                     "maxclass": "message",
                                                     "numinlets": 2,
                                                     "numoutlets": 1,
@@ -13701,6 +13194,7 @@
                                             {
                                                 "box": {
                                                     "id": "obj-91",
+                                                    "linecount": 2,
                                                     "maxclass": "comment",
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
@@ -14099,12 +13593,6 @@
                                         ]
                                     },
                                     "patching_rect": [ 717.0, 635.0, 86.0, 22.0 ],
-                                    "saved_object_attributes": {
-                                        "description": "",
-                                        "digest": "",
-                                        "globalpatchername": "",
-                                        "tags": ""
-                                    },
                                     "text": "p BEMFparam"
                                 }
                             },
@@ -14115,7 +13603,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 649.5, 101.0, 331.0, 62.0 ],
+                                    "patching_rect": [ 649.5, 101.0, 331.0, 60.0 ],
                                     "text": "Note:\nKVAL registers are used only in the voltage mode. In the current mode, use the TVAL registers instead. See the \"CurrentMode\" tab.",
                                     "varname": "only400__kval_current_mode_note"
                                 }
@@ -14161,7 +13649,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 407.79999999999995, 494.0, 396.0, 48.0 ],
+                                    "patching_rect": [ 407.79999999999995, 494.0, 396.0, 47.0 ],
                                     "text": "These values can be important for smooth motion at both low and high speeds. They can be calculated with the tool from STMicroelectronics. See the STEP400 documentation for details."
                                 }
                             },
@@ -14171,7 +13659,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 481.4000000000001, 690.0, 355.0, 20.0 ],
+                                    "patching_rect": [ 481.4000000000001, 690.0, 388.0, 20.0 ],
                                     "text": "The motor has to be in HiZ state to send the /setBemfParam command."
                                 }
                             },
@@ -14356,7 +13844,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 46.0, 29.0, 182.0, 23.0 ],
+                                    "patching_rect": [ 46.0, 29.0, 182.0, 22.0 ],
                                     "text": "KVAL",
                                     "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
@@ -15098,7 +14586,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 46.0, 54.0, 358.0, 34.0 ],
+                                    "patching_rect": [ 46.0, 54.0, 358.0, 33.0 ],
                                     "text": "The motor supply voltage is multiplied by a coefficient, KVAL.\nDifferent KVAL values can be programmed for each motor state."
                                 }
                             },
@@ -15478,12 +14966,6 @@
                         ]
                     },
                     "patching_rect": [ 1019.0, 365.0, 48.0, 22.0 ],
-                    "saved_object_attributes": {
-                        "description": "",
-                        "digest": "",
-                        "globalpatchername": "",
-                        "tags": ""
-                    },
                     "text": "p KVAL"
                 }
             },
@@ -15504,7 +14986,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 354.75, 57.0, 110.0, 20.0 ],
+                    "patching_rect": [ 354.75, 57.0, 111.0, 20.0 ],
                     "text": "Print received OSC"
                 }
             },
@@ -15594,7 +15076,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 565.75, 623.0, 35.0, 20.0 ],
+                    "patching_rect": [ 565.25, 647.0, 35.0, 20.0 ],
                     "text": "send"
                 }
             },
@@ -15606,7 +15088,7 @@
                     "numoutlets": 1,
                     "outlettype": [ "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 543.75, 621.0, 24.0, 24.0 ]
+                    "patching_rect": [ 543.25, 645.0, 24.0, 24.0 ]
                 }
             },
             {
@@ -15616,7 +15098,7 @@
                     "numinlets": 5,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 543.75, 654.0, 229.0, 22.0 ],
+                    "patching_rect": [ 543.25, 678.0, 229.0, 22.0 ],
                     "text": "pack /setSpeedProfile 255 200. 200. 600."
                 }
             },
@@ -15626,7 +15108,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 678.75, 621.0, 74.0, 20.0 ],
+                    "patching_rect": [ 678.25, 645.0, 74.0, 20.0 ],
                     "text": "max speed"
                 }
             },
@@ -15636,7 +15118,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 804.75, 621.0, 57.0, 20.0 ],
+                    "patching_rect": [ 804.25, 645.0, 57.0, 20.0 ],
                     "text": "[step/s]"
                 }
             },
@@ -15646,7 +15128,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 627.75, 593.0, 74.0, 20.0 ],
+                    "patching_rect": [ 627.25, 616.0, 74.0, 20.0 ],
                     "text": "deceleration"
                 }
             },
@@ -15656,7 +15138,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 753.75, 594.0, 57.0, 20.0 ],
+                    "patching_rect": [ 753.25, 617.0, 57.0, 20.0 ],
                     "text": "[step/s/s]"
                 }
             },
@@ -15666,7 +15148,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 702.75, 566.0, 57.0, 20.0 ],
+                    "patching_rect": [ 702.25, 589.0, 57.0, 20.0 ],
                     "text": "[step/s/s]"
                 }
             },
@@ -15676,7 +15158,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 574.75, 566.0, 73.0, 20.0 ],
+                    "patching_rect": [ 574.25, 589.0, 73.0, 20.0 ],
                     "text": "acceleration"
                 }
             },
@@ -15691,7 +15173,7 @@
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 753.75, 620.0, 52.0, 22.0 ],
+                    "patching_rect": [ 753.25, 644.0, 52.0, 22.0 ],
                     "varname": "arg__setSpeedProfile__3"
                 }
             },
@@ -15706,7 +15188,7 @@
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 700.75, 593.0, 55.0, 22.0 ],
+                    "patching_rect": [ 701.25, 616.0, 55.0, 22.0 ],
                     "varname": "arg__setSpeedProfile__2"
                 }
             },
@@ -15721,19 +15203,19 @@
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 648.75, 565.0, 55.0, 22.0 ],
+                    "patching_rect": [ 648.25, 588.0, 55.0, 22.0 ],
                     "varname": "arg__setSpeedProfile__1"
                 }
             },
             {
                 "box": {
                     "id": "obj-17",
-                    "linecount": 2,
+                    "linecount": 4,
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 539.75, 516.0, 404.0, 34.0 ],
-                    "text": "This defines the acceleration, deceleration, and maximum speed for motions. Values that are too high cause step loss.\nAcc and dec can be changed only while the motor is stopped (MotorNotStopped)."
+                    "patching_rect": [ 539.75, 516.0, 475.0, 60.0 ],
+                    "text": "This defines the acceleration, deceleration, and maximum speed for motions. Values that are too high cause step loss.\n/setSpeedProfile, /setAcc and /setDec are accepted only while the motor is stopped (MotorNotStopped). /setMaxSpeed works at any time."
                 }
             },
             {
@@ -15753,7 +15235,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 138.25, 502.0, 343.0, 62.0 ],
+                    "patching_rect": [ 138.25, 502.0, 343.0, 60.0 ],
                     "text": "Set KVAL. KVAL defines the driving voltage for the motor. This value depends heavily on the supply voltage, the motor specifications, and the load. For safety, start with a small value. See the \"KVAL\" tab above for details."
                 }
             },
@@ -15800,7 +15282,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 122.0, 207.0, 233.0, 75.0 ],
+                    "patching_rect": [ 122.0, 207.0, 323.0, 74.0 ],
                     "text": "Set the destination IP address, where STEP400 sends its replies. Send this message before starting to communicate with STEP400. Otherwise, no replies come.\nThe reply may take a few seconds (on Wi-Fi). If it does not come, send /setDestIp again."
                 }
             },
@@ -15810,7 +15292,7 @@
                     "maxclass": "newobj",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 543.75, 682.0, 79.0, 22.0 ],
+                    "patching_rect": [ 543.25, 706.0, 79.0, 22.0 ],
                     "text": "s toSTEP400"
                 }
             },
@@ -15831,7 +15313,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 174.0, 38.0, 112.0, 20.0 ],
+                    "patching_rect": [ 174.0, 38.0, 131.0, 20.0 ],
                     "text": "<- Set the STEP400 ID"
                 }
             },
@@ -15845,41 +15327,14 @@
                     "patcher": {
                         "fileversion": 1,
                         "appversion": {
-                            "major": 8,
-                            "minor": 3,
+                            "major": 9,
+                            "minor": 2,
                             "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
                         "rect": [ 59.0, 107.0, 445.0, 425.0 ],
-                        "bglocked": 0,
-                        "openinpresentation": 0,
-                        "default_fontsize": 12.0,
-                        "default_fontface": 0,
-                        "default_fontname": "Arial",
-                        "gridonopen": 1,
-                        "gridsize": [ 15.0, 15.0 ],
-                        "gridsnaponopen": 1,
-                        "objectsnaponopen": 1,
-                        "statusbarvisible": 2,
-                        "toolbarvisible": 1,
-                        "lefttoolbarpinned": 0,
-                        "toptoolbarpinned": 0,
-                        "righttoolbarpinned": 0,
-                        "bottomtoolbarpinned": 0,
-                        "toolbars_unpinned_last_save": 0,
-                        "tallnewobj": 0,
-                        "boxanimatetime": 200,
-                        "enablehscroll": 1,
-                        "enablevscroll": 1,
-                        "devicewidth": 0.0,
-                        "description": "",
-                        "digest": "",
-                        "tags": "",
-                        "style": "",
-                        "subpatcher_template": "",
-                        "assistshowspatchername": 0,
                         "boxes": [
                             {
                                 "box": {
@@ -16076,12 +15531,6 @@
                         ]
                     },
                     "patching_rect": [ 122.0, 69.0, 91.0, 22.0 ],
-                    "saved_object_attributes": {
-                        "description": "",
-                        "digest": "",
-                        "globalpatchername": "",
-                        "tags": ""
-                    },
                     "text": "p set_host_port"
                 }
             },
@@ -16159,6 +15608,9 @@
                     "numoutlets": 1,
                     "outlettype": [ "" ],
                     "patching_rect": [ 420.75, 79.0, 104.0, 22.0 ],
+                    "saved_object_attributes": {
+                        "port": 50101
+                    },
                     "text": "udpreceive 50101"
                 }
             },
@@ -16181,42 +15633,15 @@
                     "patcher": {
                         "fileversion": 1,
                         "appversion": {
-                            "major": 8,
-                            "minor": 3,
+                            "major": 9,
+                            "minor": 2,
                             "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 0.0, 26.0, 1006.0, 775.0 ],
-                        "bglocked": 0,
-                        "openinpresentation": 0,
-                        "default_fontsize": 12.0,
-                        "default_fontface": 0,
-                        "default_fontname": "Arial",
-                        "gridonopen": 1,
-                        "gridsize": [ 15.0, 15.0 ],
-                        "gridsnaponopen": 1,
-                        "objectsnaponopen": 1,
-                        "statusbarvisible": 2,
-                        "toolbarvisible": 1,
-                        "lefttoolbarpinned": 0,
-                        "toptoolbarpinned": 0,
-                        "righttoolbarpinned": 0,
-                        "bottomtoolbarpinned": 0,
-                        "toolbars_unpinned_last_save": 0,
-                        "tallnewobj": 0,
-                        "boxanimatetime": 200,
-                        "enablehscroll": 1,
-                        "enablevscroll": 1,
-                        "devicewidth": 0.0,
-                        "description": "",
-                        "digest": "",
-                        "tags": "",
-                        "style": "",
-                        "subpatcher_template": "",
+                        "rect": [ 0.0, 26.0, 1019.0, 775.0 ],
                         "showontab": 1,
-                        "assistshowspatchername": 0,
                         "boxes": [
                             {
                                 "box": {
@@ -16225,7 +15650,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 742.0, 412.0, 220.0, 48.0 ],
+                                    "patching_rect": [ 742.0, 412.0, 190.0, 47.0 ],
                                     "text": "Reset the entire device.\nSame as pushing the reset button."
                                 }
                             },
@@ -16272,41 +15697,14 @@
                                     "patcher": {
                                         "fileversion": 1,
                                         "appversion": {
-                                            "major": 8,
-                                            "minor": 3,
+                                            "major": 9,
+                                            "minor": 2,
                                             "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
                                         "classnamespace": "box",
                                         "rect": [ 1329.0, 335.0, 910.0, 442.0 ],
-                                        "bglocked": 0,
-                                        "openinpresentation": 0,
-                                        "default_fontsize": 12.0,
-                                        "default_fontface": 0,
-                                        "default_fontname": "Arial",
-                                        "gridonopen": 1,
-                                        "gridsize": [ 15.0, 15.0 ],
-                                        "gridsnaponopen": 1,
-                                        "objectsnaponopen": 1,
-                                        "statusbarvisible": 2,
-                                        "toolbarvisible": 1,
-                                        "lefttoolbarpinned": 0,
-                                        "toptoolbarpinned": 0,
-                                        "righttoolbarpinned": 0,
-                                        "bottomtoolbarpinned": 0,
-                                        "toolbars_unpinned_last_save": 0,
-                                        "tallnewobj": 0,
-                                        "boxanimatetime": 200,
-                                        "enablehscroll": 1,
-                                        "enablevscroll": 1,
-                                        "devicewidth": 0.0,
-                                        "description": "",
-                                        "digest": "",
-                                        "tags": "",
-                                        "style": "",
-                                        "subpatcher_template": "",
-                                        "assistshowspatchername": 0,
                                         "boxes": [
                                             {
                                                 "box": {
@@ -16614,12 +16012,6 @@
                                         ]
                                     },
                                     "patching_rect": [ 843.75, 644.0, 65.0, 22.0 ],
-                                    "saved_object_attributes": {
-                                        "description": "",
-                                        "digest": "",
-                                        "globalpatchername": "",
-                                        "tags": ""
-                                    },
                                     "text": "p EL_POS"
                                 }
                             },
@@ -16701,8 +16093,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 360.0, 595.0, 175.0, 22.0 ],
-                                    "text": "CommandIgnored 1"
+                                    "patching_rect": [ 360.0, 595.0, 175.0, 22.0 ]
                                 }
                             },
                             {
@@ -16744,7 +16135,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 390.0, 366.0, 180.0, 20.0 ],
+                                    "patching_rect": [ 390.0, 366.0, 197.0, 20.0 ],
                                     "text": "Enable error reports. On by default."
                                 }
                             },
@@ -16800,7 +16191,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 616.0, 668.0, 286.0, 20.0 ],
+                                    "patching_rect": [ 616.0, 668.0, 301.0, 20.0 ],
                                     "text": "Double-click to see the STATUS and CONFIG registers"
                                 }
                             },
@@ -16822,7 +16213,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 742.0, 355.0, 220.0, 34.0 ],
+                                    "patching_rect": [ 742.0, 355.0, 220.0, 33.0 ],
                                     "text": "Acquires the ADC_OUT register value from the PowerSTEP01.",
                                     "varname": "only400__adcval__3"
                                 }
@@ -16848,8 +16239,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 384.0, 32.0, 238.0, 22.0 ],
-                                    "text": "/error/command CommandIgnored 1"
+                                    "patching_rect": [ 384.0, 32.0, 238.0, 22.0 ]
                                 }
                             },
                             {
@@ -16895,7 +16285,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 683.0, 197.0, 325.0, 48.0 ],
+                                    "patching_rect": [ 683.0, 197.0, 337.0, 47.0 ],
                                     "text": "This message is sent automatically when STEP400 has (re)started. By watching it, you can detect a reset of STEP400 for any reason. The second argument is the reset cause."
                                 }
                             },
@@ -16992,7 +16382,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 461.0, 225.0, 161.0, 20.0 ],
+                                    "patching_rect": [ 461.0, 225.0, 166.0, 20.0 ],
                                     "text": "A valid microSD card inserted"
                                 }
                             },
@@ -17081,8 +16471,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 310.5, 105.0, 97.0, 22.0 ],
-                                    "text": "10 0 0 61 1"
+                                    "patching_rect": [ 310.5, 105.0, 97.0, 22.0 ]
                                 }
                             },
                             {
@@ -17126,7 +16515,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 34.0, 42.0, 127.5, 23.0 ],
+                                    "patching_rect": [ 34.0, 42.0, 127.5, 22.0 ],
                                     "text": "Config",
                                     "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
@@ -17150,7 +16539,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 390.0, 704.0, 117.0, 22.0 ],
+                                    "patching_rect": [ 399.0, 689.0, 117.0, 22.0 ],
                                     "text": "/run 2 Strange_Data"
                                 }
                             },
@@ -17171,7 +16560,7 @@
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 319.0, 741.0, 79.0, 22.0 ],
+                                    "patching_rect": [ 328.5, 733.0, 79.0, 22.0 ],
                                     "text": "s toSTEP400"
                                 }
                             },
@@ -17182,7 +16571,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 390.0, 630.0, 66.0, 22.0 ],
+                                    "patching_rect": [ 399.5, 622.0, 66.0, 22.0 ],
                                     "text": "/run 9 200."
                                 }
                             },
@@ -17218,7 +16607,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 390.0, 665.0, 100.0, 22.0 ],
+                                    "patching_rect": [ 399.5, 657.0, 100.0, 22.0 ],
                                     "text": "/wrongCommand"
                                 }
                             },
@@ -17231,41 +16620,14 @@
                                     "patcher": {
                                         "fileversion": 1,
                                         "appversion": {
-                                            "major": 8,
-                                            "minor": 3,
+                                            "major": 9,
+                                            "minor": 2,
                                             "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
                                         "classnamespace": "box",
                                         "rect": [ 224.0, 187.0, 910.0, 442.0 ],
-                                        "bglocked": 0,
-                                        "openinpresentation": 0,
-                                        "default_fontsize": 12.0,
-                                        "default_fontface": 0,
-                                        "default_fontname": "Arial",
-                                        "gridonopen": 1,
-                                        "gridsize": [ 15.0, 15.0 ],
-                                        "gridsnaponopen": 1,
-                                        "objectsnaponopen": 1,
-                                        "statusbarvisible": 2,
-                                        "toolbarvisible": 1,
-                                        "lefttoolbarpinned": 0,
-                                        "toptoolbarpinned": 0,
-                                        "righttoolbarpinned": 0,
-                                        "bottomtoolbarpinned": 0,
-                                        "toolbars_unpinned_last_save": 0,
-                                        "tallnewobj": 0,
-                                        "boxanimatetime": 200,
-                                        "enablehscroll": 1,
-                                        "enablevscroll": 1,
-                                        "devicewidth": 0.0,
-                                        "description": "",
-                                        "digest": "",
-                                        "tags": "",
-                                        "style": "",
-                                        "subpatcher_template": "",
-                                        "assistshowspatchername": 0,
                                         "boxes": [
                                             {
                                                 "box": {
@@ -17322,7 +16684,7 @@
                                                     "maxclass": "comment",
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
-                                                    "patching_rect": [ 787.0, 381.0, 100.0, 34.0 ],
+                                                    "patching_rect": [ 787.0, 381.0, 224.0, 33.0 ],
                                                     "text": "should be 5 (and EXT_CLK should be 1)\nfor STEP400"
                                                 }
                                             },
@@ -18021,12 +17383,6 @@
                                         ]
                                     },
                                     "patching_rect": [ 728.75, 644.0, 109.0, 22.0 ],
-                                    "saved_object_attributes": {
-                                        "description": "",
-                                        "digest": "",
-                                        "globalpatchername": "",
-                                        "tags": ""
-                                    },
                                     "text": "p config_STEP400",
                                     "varname": "swap__config"
                                 }
@@ -18051,41 +17407,14 @@
                                     "patcher": {
                                         "fileversion": 1,
                                         "appversion": {
-                                            "major": 8,
-                                            "minor": 3,
+                                            "major": 9,
+                                            "minor": 2,
                                             "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
                                         "classnamespace": "box",
                                         "rect": [ 192.0, 991.0, 929.0, 440.0 ],
-                                        "bglocked": 0,
-                                        "openinpresentation": 0,
-                                        "default_fontsize": 12.0,
-                                        "default_fontface": 0,
-                                        "default_fontname": "Arial",
-                                        "gridonopen": 1,
-                                        "gridsize": [ 15.0, 15.0 ],
-                                        "gridsnaponopen": 1,
-                                        "objectsnaponopen": 1,
-                                        "statusbarvisible": 2,
-                                        "toolbarvisible": 1,
-                                        "lefttoolbarpinned": 0,
-                                        "toptoolbarpinned": 0,
-                                        "righttoolbarpinned": 0,
-                                        "bottomtoolbarpinned": 0,
-                                        "toolbars_unpinned_last_save": 0,
-                                        "tallnewobj": 0,
-                                        "boxanimatetime": 200,
-                                        "enablehscroll": 1,
-                                        "enablevscroll": 1,
-                                        "devicewidth": 0.0,
-                                        "description": "",
-                                        "digest": "",
-                                        "tags": "",
-                                        "style": "",
-                                        "subpatcher_template": "",
-                                        "assistshowspatchername": 0,
                                         "boxes": [
                                             {
                                                 "box": {
@@ -19233,12 +18562,6 @@
                                         ]
                                     },
                                     "patching_rect": [ 616.0, 644.0, 109.0, 22.0 ],
-                                    "saved_object_attributes": {
-                                        "description": "",
-                                        "digest": "",
-                                        "globalpatchername": "",
-                                        "tags": ""
-                                    },
                                     "text": "p status_STEP400",
                                     "varname": "swap__status"
                                 }
@@ -19307,7 +18630,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 88.5, 359.0, 247.0, 34.0 ],
+                                    "patching_rect": [ 88.5, 359.0, 247.0, 33.0 ],
                                     "text": "Reset the driver IC and write the current settings of the board to it again."
                                 }
                             },
@@ -19318,7 +18641,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 105.0, 142.0, 430.0, 20.0 ],
+                                    "patching_rect": [ 105.0, 142.0, 465.0, 20.0 ],
                                     "text": "Get the version text, which consists of a project name, version, compile date and time.",
                                     "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
                                 }
@@ -19692,12 +19015,6 @@
                         ]
                     },
                     "patching_rect": [ 1019.0, 713.0, 53.0, 22.0 ],
-                    "saved_object_attributes": {
-                        "description": "",
-                        "digest": "",
-                        "globalpatchername": "",
-                        "tags": ""
-                    },
                     "text": "p Config"
                 }
             },
@@ -20007,10 +19324,8 @@
         ],
         "parameters": {
             "obj-97::obj-57": [ "live.dial", "live.dial", 0 ],
-            "parameterbanks": {  },
             "inherited_shortname": 1
         },
-        "dependency_cache": [  ],
         "autosave": 0
     }
 }
