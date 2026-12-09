@@ -93,7 +93,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 734.5, 378.0, 150.0, 34.0 ],
-                                    "text": "There are same functions on limit inputs."
+                                    "text": "The same functions exist for the LIMIT inputs."
                                 }
                             },
                             {
@@ -160,7 +160,7 @@
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
                                                     "patching_rect": [ 435.0, 374.0, 301.0, 34.0 ],
-                                                    "text": "Prohibits any motion commands towards the counter homing direction when Limit sensor is detected."
+                                                    "text": "Prohibits any motion command in the direction opposite to the homing direction when the LIMIT switch is detected."
                                                 }
                                             },
                                             {
@@ -197,7 +197,7 @@
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
                                                     "patching_rect": [ 34.0, 42.0, 159.0, 23.0 ],
-                                                    "text": "Limit sensor functions"
+                                                    "text": "LIMIT switch functions"
                                                 }
                                             },
                                             {
@@ -369,7 +369,7 @@
                                             {
                                                 "box": {
                                                     "id": "obj-9",
-                                                    "items": [ "HardStop", "interrupt", ",", "User", "disaposal" ],
+                                                    "items": [ "HardStop", "interrupt", ",", "User", "disposal" ],
                                                     "maxclass": "umenu",
                                                     "numinlets": 1,
                                                     "numoutlets": 3,
@@ -408,7 +408,7 @@
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
                                                     "patching_rect": [ 167.5, 135.0, 150.0, 34.0 ],
-                                                    "text": "get the current state of LIMIT switch input"
+                                                    "text": "Get the current state of the LIMIT switch input"
                                                 }
                                             },
                                             {
@@ -773,7 +773,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 93.5, 438.0, 544.0, 20.0 ],
-                                    "text": "Prohibits any motion commands towards the homing direction when Home sensor is detected."
+                                    "text": "Prohibits any motion command toward the homing direction when the HOME switch is detected."
                                 }
                             },
                             {
@@ -845,7 +845,7 @@
                             {
                                 "box": {
                                     "id": "obj-39",
-                                    "items": [ "HardStop", "interrupt", ",", "User", "disaposal" ],
+                                    "items": [ "HardStop", "interrupt", ",", "User", "disposal" ],
                                     "maxclass": "umenu",
                                     "numinlets": 1,
                                     "numoutlets": 3,
@@ -974,7 +974,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 531.5, 82.0, 244.0, 20.0 ],
-                                    "text": "Reaction for a sensor input falling edge"
+                                    "text": "Reaction to a falling edge on the sensor input"
                                 }
                             },
                             {
@@ -1007,7 +1007,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 93.5, 247.0, 290.0, 48.0 ],
-                                    "text": "This look like above one but this command is implemented inside the motor driver chip. So polling period is much faster. Only detecs a falling edge."
+                                    "text": "This looks like the one above, but this command is implemented inside the driver IC, so the polling period is much faster. It only detects a falling edge."
                                 }
                             },
                             {
@@ -1017,7 +1017,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 93.5, 191.0, 263.0, 20.0 ],
-                                    "text": "Report the home sensor/sw input state changes"
+                                    "text": "Report changes of the HOME switch input state"
                                 }
                             },
                             {
@@ -1154,7 +1154,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 531.5, 264.0, 165.0, 34.0 ],
-                                    "text": "homeSwMode can change only the motor in HiZ state."
+                                    "text": "homeSwMode can be changed only while the motor is in HiZ state (otherwise MotorNotHiZ is returned)."
                                 }
                             },
                             {
@@ -1182,7 +1182,7 @@
                             {
                                 "box": {
                                     "id": "obj-66",
-                                    "items": [ "HardStop", "interrupt", ",", "User", "disaposal" ],
+                                    "items": [ "HardStop", "interrupt", ",", "User", "disposal" ],
                                     "maxclass": "umenu",
                                     "numinlets": 1,
                                     "numoutlets": 3,
@@ -1221,7 +1221,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 135.5, 148.0, 150.0, 34.0 ],
-                                    "text": "get the current state of HOME switch input"
+                                    "text": "Get the current state of the HOME switch input"
                                 }
                             },
                             {
@@ -1610,7 +1610,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 696.5, 319.0, 99.0, 20.0 ],
-                    "text": "absolute position"
+                    "text": "Absolute position"
                 }
             },
             {
@@ -1620,7 +1620,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 540.0, 319.0, 92.0, 20.0 ],
-                    "text": "relative position"
+                    "text": "Relative position"
                 }
             },
             {
@@ -1630,7 +1630,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 696.5, 338.0, 150.0, 20.0 ],
-                    "text": "/goTo [motorID] [postion]"
+                    "text": "/goTo [motorID] [position]"
                 }
             },
             {
@@ -1664,7 +1664,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 530.0, 297.0, 216.0, 20.0 ],
-                    "text": "Positioning motion command"
+                    "text": "Positioning commands"
                 }
             },
             {
@@ -1689,7 +1689,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 225.25, 57.0, 121.0, 20.0 ],
-                    "text": "print transmited OSC"
+                    "text": "Print transmitted OSC"
                 }
             },
             {
@@ -1778,7 +1778,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 30.0, 293.0, 128.0, 20.0 ],
-                    "text": "Get the motor runing"
+                    "text": "Get the motor running"
                 }
             },
             {
@@ -1801,7 +1801,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 495.0, 140.0, 185.0, 48.0 ],
-                    "text": "Connect your PC and STEP400 with Ethernet, and set the static IP address 10.0.0.10 to your PC."
+                    "text": "Connect your PC and STEP400 with Ethernet, and set the static IP address of your PC to 10.0.0.10."
                 }
             },
             {
@@ -1935,7 +1935,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 479.0, 572.0, 330.0, 34.0 ],
-                                    "text": "These commands are for current mode driving parameters.\nSee the datasheet of PowerSTEP01 for details. "
+                                    "text": "These commands set the driving parameters of the current mode.<br>See the PowerSTEP01 datasheet for details.<br>/setDecayModeParam can be changed only while the motor is in HiZ state."
                                 }
                             },
                             {
@@ -1954,7 +1954,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 40.0, 324.0, 274.0, 20.0 ],
-                                    "text": "Check the difference of rotating speed capabilities"
+                                    "text": "Check the difference in the rotation speed capability"
                                 }
                             },
                             {
@@ -1987,7 +1987,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 19.0, 27.0, 230.0, 23.0 ],
-                                    "text": "Voltage Mode and Current Mode"
+                                    "text": "Voltage mode and current mode"
                                 }
                             },
                             {
@@ -2212,7 +2212,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 40.0, 258.0, 407.0, 48.0 ],
-                                    "text": "When the motor is switched to the current mode:\n- The output is changed to HiZ state.\n- 1/32, 1/64, 1/128 microstep mode are force to change to 1/16."
+                                    "text": "The motor must be in HiZ state before switching (send /hardHiZ first).<br>When the motor is switched to the current mode, the 1/32, 1/64 and 1/128 microstep modes are changed to 1/16."
                                 }
                             },
                             {
@@ -2223,7 +2223,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 34.0, 524.0, 228.0, 34.0 ],
-                                    "text": "The microstep mode is limited to 1/16 microstep in the current mode."
+                                    "text": "In the current mode, the microstep mode is limited to 1/16 microstep."
                                 }
                             },
                             {
@@ -2264,7 +2264,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 40.0, 52.0, 277.0, 20.0 ],
-                                    "text": "The initial state of STEP400 is in the voltage mode"
+                                    "text": "STEP400 starts in the voltage mode.<br>The motor must be in HiZ state to switch the mode (otherwise MotorNotHiZ is returned)."
                                 }
                             },
                             {
@@ -2274,7 +2274,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 734.0, 459.0, 150.0, 20.0 ],
-                                    "text": "get TVAL in [mA]"
+                                    "text": "Get TVAL in [mA]"
                                 }
                             },
                             {
@@ -2284,7 +2284,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 493.0, 363.0, 316.0, 20.0 ],
-                                    "text": "For safety reasons, TVALs are limited to 128 in STEP400."
+                                    "text": "For safety reasons, TVALs are limited to 64 (about 5 A) in STEP400."
                                 }
                             },
                             {
@@ -2306,7 +2306,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 487.0, 495.0, 427.0, 48.0 ],
-                                    "text": "Although KVAL and TVAL are the same registers inside PowerSTEP01, STEP400 stores these values individually and writes the corresponding values in to the PowerSTEP01 when switching the voltage/current modes."
+                                    "text": "Although KVAL and TVAL are the same registers inside the PowerSTEP01, STEP400 stores these values separately and writes the corresponding values into the PowerSTEP01 when switching between the voltage and current modes."
                                 }
                             },
                             {
@@ -2638,7 +2638,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 714.0, 384.0, 150.0, 34.0 ],
-                                    "text": "get a current setting for the motor ID #1"
+                                    "text": "Get the current setting for motor ID #1"
                                 }
                             },
                             {
@@ -2806,7 +2806,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 707.3, 189.0, 150.0, 34.0 ],
-                                    "text": "get a current setting for the motor ID #1"
+                                    "text": "Get the current setting for motor ID #1"
                                 }
                             },
                             {
@@ -3354,7 +3354,7 @@
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
                                                     "patching_rect": [ 147.0, 213.0, 294.0, 34.0 ],
-                                                    "text": "Set a stall detection threshold current. This value has to be slightly bigger than the operating current."
+                                                    "text": "Set the stall detection threshold current. This value has to be slightly higher than the operating current."
                                                 }
                                             },
                                             {
@@ -3374,7 +3374,7 @@
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
                                                     "patching_rect": [ 54.5, 104.0, 290.0, 20.0 ],
-                                                    "text": "Stall detection will work only in the voltage mode."
+                                                    "text": "Stall detection works only in the voltage mode."
                                                 }
                                             },
                                             {
@@ -3832,7 +3832,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 62.0, 654.0, 225.0, 34.0 ],
-                                    "text": "Report HiZ state automatically when the state changed."
+                                    "text": "Report the HiZ state automatically when it changes."
                                 }
                             },
                             {
@@ -3888,7 +3888,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 61.0, 574.0, 224.0, 34.0 ],
-                                    "text": "Report the current motor state automatically when the state changed."
+                                    "text": "Report the current motor status automatically when it changes."
                                 }
                             },
                             {
@@ -3900,7 +3900,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 61.5, 495.0, 223.0, 34.0 ],
-                                    "text": "Report BUSY state automatically when the state changed."
+                                    "text": "Report the BUSY state automatically when it changes."
                                 }
                             },
                             {
@@ -4094,7 +4094,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 253.0, 220.0, 150.0, 20.0 ],
-                                    "text": "get the current state"
+                                    "text": "Get the current state"
                                 }
                             },
                             {
@@ -4163,7 +4163,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 74.66666666666606, 445.0, 79.0, 20.0 ],
-                                    "text": "Over current:"
+                                    "text": "Overcurrent:"
                                 }
                             },
                             {
@@ -4206,7 +4206,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 484.6666666666665, 477.0, 156.0, 20.0 ],
-                                    "text": "Over current threshold:"
+                                    "text": "Overcurrent threshold:"
                                 }
                             },
                             {
@@ -4238,7 +4238,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 252.66666666666652, 317.0, 195.0, 20.0 ],
-                                    "text": "Set overcurrent detection threshold"
+                                    "text": "Set the overcurrent detection threshold"
                                 }
                             },
                             {
@@ -4276,7 +4276,7 @@
                             {
                                 "box": {
                                     "id": "obj-45",
-                                    "items": [ "No", "thermal", "warning", ",", "thermal", "waring", ",", "thermal", "shutdown" ],
+                                    "items": [ "Normal", ",", "Warning", ",", "Bridge", "shutdown", ",", "Device", "shutdown" ],
                                     "maxclass": "umenu",
                                     "numinlets": 1,
                                     "numoutlets": 3,
@@ -4304,7 +4304,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 62.0, 112.0, 192.0, 34.0 ],
-                                    "text": "Report UVLO state automatically when the state changed."
+                                    "text": "Report the UVLO state automatically when it changes."
                                 }
                             },
                             {
@@ -4314,7 +4314,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 253.0, 130.0, 150.0, 20.0 ],
-                                    "text": "get the current state"
+                                    "text": "Get the current state"
                                 }
                             },
                             {
@@ -4455,7 +4455,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 326.6666666666665, 455.0, 156.0, 20.0 ],
-                                    "text": "Over current threshold [mA]"
+                                    "text": "Overcurrent threshold [mA]"
                                 }
                             },
                             {
@@ -5071,7 +5071,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 455.0, 248.0, 227.0, 20.0 ],
-                                    "text": "Set 3 values in one messeage"
+                                    "text": "Set 3 values in one message"
                                 }
                             },
                             {
@@ -5158,7 +5158,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 158.0, 293.0, 150.0, 20.0 ],
-                                    "text": "14.55 - 59590 [step/s/s]"
+                                    "text": "14.55 - 59575 [step/s/s]"
                                 }
                             },
                             {
@@ -5354,7 +5354,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 386.0, 300.0, 115.0, 20.0 ],
-                                    "text": "get a current setting"
+                                    "text": "Get the current setting"
                                 }
                             },
                             {
@@ -5510,7 +5510,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 46.0, 58.0, 306.0, 48.0 ],
-                                    "text": "The speed profile defines acceleration, deceleration, and maximum speed for motions. These values afftects all motions."
+                                    "text": "The speed profile defines the acceleration, deceleration, and maximum speed for motions. These values affect all motions.<br>Acc and dec can be changed only while the motor is stopped (MotorNotStopped)."
                                 }
                             },
                             {
@@ -5802,7 +5802,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 712.0, 378.0, 210.0, 34.0 ],
-                                    "text": "Give enough value HoldKval or HoldTval to keep a hanged load."
+                                    "text": "Set KVAL_HOLD or TVAL_HOLD high enough to hold a hanging load."
                                 }
                             },
                             {
@@ -5813,7 +5813,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 414.0, 540.0, 353.0, 48.0 ],
-                                    "text": "Sets the transitional duration during enabling/disabling the brake.\nYou don't need to adjust this value for most of brakes which designed for stepper motors."
+                                    "text": "Sets the transition duration when enabling/disabling the brake.<br>You don't need to adjust this value for most brakes designed for stepper motors."
                                 }
                             },
                             {
@@ -5834,7 +5834,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 414.0, 374.0, 277.0, 48.0 ],
-                                    "text": "During the electrmagnetic brake mode, HiZ commands will cause brake engaging. So the hanged load will be hold."
+                                    "text": "While the electromagnetic brake is enabled, the HiZ commands engage the brake, so a hanging load is held."
                                 }
                             },
                             {
@@ -5845,7 +5845,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 128.0, 631.0, 165.0, 34.0 ],
-                                    "text": "Caution :\nA hanged load may fall down!",
+                                    "text": "Caution:<br>A hanging load may fall!",
                                     "textcolor": [ 1.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
@@ -5857,7 +5857,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 128.0, 582.0, 189.0, 48.0 ],
-                                    "text": "Make the motor shaft free.\n= Releases motor excitation and keep EM brake in release state."
+                                    "text": "Makes the motor shaft free.<br>= Releases the motor excitation and keeps the EM brake released."
                                 }
                             },
                             {
@@ -5889,7 +5889,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 152.0, 523.0, 236.0, 34.0 ],
-                                    "text": "You cannot send motor motion commands when the motor is not excited."
+                                    "text": "While the brake is engaged, motion commands are rejected (BrakeEngaged). After /free, a motion command excites the motor again."
                                 }
                             },
                             {
@@ -5910,7 +5910,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 44.0, 382.0, 267.0, 20.0 ],
-                                    "text": "Enables / disables electromagnetic brake mode. "
+                                    "text": "Enables / disables the electromagnetic brake mode.<br>It can be changed only in HiZ state. /activate and /free need the brake to be enabled."
                                 }
                             },
                             {
@@ -6204,7 +6204,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 21.0, 338.0, 928.0, 23.0 ],
-                                    "text": "Electromagnet Brake (option PCB)"
+                                    "text": "Electromagnetic brake (optional PCB)"
                                 }
                             },
                             {
@@ -6420,7 +6420,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 250.0, 247.0, 248.0, 20.0 ],
-                                    "text": "These commands disable servo mode."
+                                    "text": "These commands disable the servo mode."
                                 }
                             },
                             {
@@ -6431,7 +6431,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 738.0, 59.0, 225.0, 34.0 ],
-                                    "text": "Report HiZ state automatically when the state changed."
+                                    "text": "Report the HiZ state automatically when it changes."
                                 }
                             },
                             {
@@ -6474,7 +6474,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 21.0, 170.0, 117.0, 48.0 ],
-                                    "text": "Stop: Keep bridges enable (hold the motor)"
+                                    "text": "Stop: keep the bridges enabled (hold the motor)"
                                 }
                             },
                             {
@@ -6517,7 +6517,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 335.0, 82.0, 164.0, 20.0 ],
-                                    "text": "soft: decelerate the motor."
+                                    "text": "Soft: decelerate the motor."
                                 }
                             },
                             {
@@ -6527,7 +6527,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 147.0, 82.0, 164.0, 20.0 ],
-                                    "text": "hard: immediate motor stop."
+                                    "text": "Hard: immediate motor stop."
                                 }
                             },
                             {
@@ -6571,7 +6571,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 21.0, 114.0, 150.0, 34.0 ],
-                                    "text": "HiZ: Then disabled bridges (no torque)"
+                                    "text": "HiZ: disable the bridges (no torque)"
                                 }
                             },
                             {
@@ -6944,7 +6944,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 30.0, 567.0, 244.0, 20.0 ],
-                                    "text": "Reports (See also \"Alarm\" tab)"
+                                    "text": "Reports (see also the \"Alarms\" tab)"
                                 }
                             },
                             {
@@ -7056,7 +7056,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 70.0, 669.0, 224.0, 34.0 ],
-                                    "text": "Report the current motor state automatically when the state changed."
+                                    "text": "Report the current motor status automatically when it changes."
                                 }
                             },
                             {
@@ -7067,7 +7067,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 56.5, 589.0, 223.0, 34.0 ],
-                                    "text": "Report BUSY state automatically when the state changed."
+                                    "text": "Report the BUSY state automatically when it changes."
                                 }
                             },
                             {
@@ -7229,7 +7229,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 219.0, 524.0, 150.0, 20.0 ],
-                                    "text": "STOP all motions"
+                                    "text": "Stop all motions"
                                 }
                             },
                             {
@@ -7250,7 +7250,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 452.6666666666665, 583.0, 279.0, 20.0 ],
-                                    "text": "/goToDir command can(must) specify the direction."
+                                    "text": "With /goToDir, you must specify the direction."
                                 }
                             },
                             {
@@ -7378,7 +7378,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 536.6666666666665, 544.0, 150.0, 20.0 ],
-                                    "text": "/goTo [motorID] [postion]"
+                                    "text": "/goTo [motorID] [position]"
                                 }
                             },
                             {
@@ -7400,7 +7400,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 452.6666666666665, 355.0, 461.0, 131.0 ],
-                                    "text": "/goTo command produces a motion to the target absolute position through the shortest path. Shortest path? The smallest(-2,097,152) and the largest(2,097,151) absolute positions are next door for the driver chip. So the motion which from the extremely small postion to the exteremely large position could be unexpected motion (I don't think that happen often, though.)\n\nThe GoTo command keeps the BUSY flag low until the target position is reached.\nThis command can be given only when the previous motion command has been completed (BUSY flag released)."
+                                    "text": "The /goTo command produces a motion to the target absolute position through the shortest path. Shortest path? The smallest (-2,097,152) and the largest (2,097,151) absolute positions are next to each other for the driver IC. So a motion from an extremely small position to an extremely large position could be unexpected (although this should not happen often).<br><br>The /goTo command keeps the BUSY flag low until the target position is reached.<br>If the motor is busy, the board holds the command and executes it when the driver can accept it."
                                 }
                             },
                             {
@@ -7485,7 +7485,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 30.0, 355.0, 415.0, 62.0 ],
-                                    "text": "/move command produce a motion of specified steps.\nThis command keeps the BUSY flag low until the target number of steps is performed. \nThis command can only be performed when the motor is stopped."
+                                    "text": "The /move command produces a motion of the specified number of steps.<br>This command keeps the BUSY flag low until the target number of steps is performed.<br>This command can be performed only when the motor is stopped."
                                 }
                             },
                             {
@@ -7496,7 +7496,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 35.0, 90.0, 457.0, 62.0 ],
-                                    "text": "/run produces a motion at a specified speed. The speed value shoud be lower than the max speed which specified in /setSpeedProfile command.\nThis command keeps the BUSY flag low until the target speed is reached.\nThis command can be given anytime and is immediately executed."
+                                    "text": "The /run command produces a motion at a specified speed. The speed value should be lower than the max speed specified with the /setSpeedProfile command.<br>This command keeps the BUSY flag low until the target speed is reached.<br>This command can be given at any time and is executed immediately, except in the servo mode, while the brake is engaged, or toward a direction prohibited by a switch."
                                 }
                             },
                             {
@@ -7800,7 +7800,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 617.0, 37.0, 284.0, 20.0 ],
-                                    "text": "A speed profile will affect most motion commands."
+                                    "text": "The speed profile affects most motion commands."
                                 }
                             }
                         ],
@@ -8259,7 +8259,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 35.25, 557.0, 393.0, 34.0 ],
-                                    "text": "This threshold speed value over which the step mode is automatically switched to full-step two-phase on."
+                                    "text": "Above this threshold speed, the step mode is automatically switched to full-step (two-phase on)."
                                 }
                             },
                             {
@@ -8467,7 +8467,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 556.75, 250.0, 152.0, 20.0 ],
-                                    "text": "Set the ASB_POS register."
+                                    "text": "Set the ABS_POS register."
                                 }
                             },
                             {
@@ -8489,7 +8489,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 547.0, 283.0, 152.0, 48.0 ],
-                                    "text": "Reset ABS_POS register to zero. The zero position is also defined as HOME."
+                                    "text": "Reset the ABS_POS register to zero. The zero position is also defined as HOME."
                                 }
                             },
                             {
@@ -8522,7 +8522,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 534.25, 113.0, 152.0, 62.0 ],
-                                    "text": "Get the ABS_POS register, meaning to get the current motor absolute position."
+                                    "text": "Get the ABS_POS register, which is the current absolute position of the motor."
                                 }
                             },
                             {
@@ -8599,7 +8599,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 39.0, 244.0, 349.0, 34.0 ],
-                                    "text": "This command can specify the size of microstep. If we use 1/16 microstep mode, one revolution will be 200x16=3200steps."
+                                    "text": "This command sets the microstep size. In the 1/16 microstep mode, one revolution will be 200 x 16 = 3200 steps."
                                 }
                             },
                             {
@@ -8666,7 +8666,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 154.0, 370.0, 179.0, 38.0 ],
-                                    "text": "We should make the motor HiZ state in advance."
+                                    "text": "The motor must be in HiZ state in advance. Otherwise, /error/command MotorNotHiZ is returned."
                                 }
                             },
                             {
@@ -8753,7 +8753,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 39.0, 61.5, 359.0, 48.0 ],
-                                    "text": "By default STEP400 divides 1step into 128 microsteps. If you are using a motor with 200 steps per revolution, one revolution will be 200x128=25600 steps."
+                                    "text": "By default, STEP400 divides 1 step into 128 microsteps. If you are using a motor with 200 steps per revolution, one revolution will be 200 x 128 = 25600 steps."
                                 }
                             },
                             {
@@ -9298,7 +9298,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 443.25, 715.0, 272.0, 34.0 ],
-                                    "text": "minSpeed defines releaseSw speed.\nnote: low speed optimization should be turned off"
+                                    "text": "minSpeed defines the /releaseSw speed.<br>Note: low-speed optimization should be turned off."
                                 }
                             },
                             {
@@ -9344,7 +9344,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 507.25, 41.0, 150.0, 20.0 ],
-                                    "text": "See also \"Sensor\" tab"
+                                    "text": "See also the \"Sensor\" tab"
                                 }
                             },
                             {
@@ -9355,7 +9355,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 756.25, 340.0, 257.0, 62.0 ],
-                                    "text": "Some commands are implemented to PowerSTEP01 with a MARK register. Bit not sure what we can do with it, maybe historical/obsolute commands."
+                                    "text": "Some commands are implemented in the PowerSTEP01 with a MARK register. But we are not sure what to do with it; maybe they are historical/obsolete commands."
                                 }
                             },
                             {
@@ -9366,7 +9366,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 759.75, 198.0, 159.0, 34.0 ],
-                                    "text": "get ABS_POS which shows the current position"
+                                    "text": "Get ABS_POS, which shows the current position"
                                 }
                             },
                             {
@@ -9376,7 +9376,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 731.25, 178.0, 150.0, 20.0 ],
-                                    "text": "same as \"/goTo 1 0\""
+                                    "text": "Same as \"/goTo 1 0\""
                                 }
                             },
                             {
@@ -9528,7 +9528,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 574.75, 610.0, 320.0, 20.0 ],
-                                    "text": "Set & Get the time-out duration for /releseSw"
+                                    "text": "Set & get the timeout duration for /releaseSw"
                                 }
                             },
                             {
@@ -9548,7 +9548,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 560.0, 467.0, 320.0, 20.0 ],
-                                    "text": "Set & Get the time-out duration for /goUntil"
+                                    "text": "Set & get the timeout duration for /goUntil"
                                 }
                             },
                             {
@@ -9636,7 +9636,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 19.0, 390.0, 497.0, 20.0 ],
-                                    "text": "\"/homing\" = \"/goUnitl\" + \"/releaseSw\". Let's see insides of these commands."
+                                    "text": "\"/homing\" = \"/goUntil\" + \"/releaseSw\". Let's look inside these commands."
                                 }
                             },
                             {
@@ -9871,7 +9871,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 71.0, 66.0, 251.0, 34.0 ],
-                                    "text": "Start a homing prcedure with pre-detamined direction and speed."
+                                    "text": "Start a homing procedure with a predetermined direction and speed."
                                 }
                             },
                             {
@@ -9882,7 +9882,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 165.0, 27.0, 279.0, 34.0 ],
-                                    "text": "To get an absolute position of the motor, we need a home sensor and a homing procedure."
+                                    "text": "To get the absolute position of the motor, you need a HOME switch and a homing procedure."
                                 }
                             },
                             {
@@ -10222,7 +10222,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 268.5, 636.0, 223.0, 20.0 ],
-                                    "text": "Then, specified action will be performed."
+                                    "text": "Then, the specified action is performed."
                                 }
                             },
                             {
@@ -10242,7 +10242,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 271.5, 467.0, 223.0, 20.0 ],
-                                    "text": "Then, specified action will be performed."
+                                    "text": "Then, the specified action is performed."
                                 }
                             },
                             {
@@ -10252,7 +10252,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 39.0, 440.0, 527.0, 20.0 ],
-                                    "text": "Makes the motor run at the constant target speed until HOME switch input is closed (falling edge)."
+                                    "text": "Makes the motor run at the constant target speed until the HOME switch input is closed (falling edge)."
                                 }
                             },
                             {
@@ -10410,7 +10410,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 237.0, 517.0, 150.0, 20.0 ],
-                                    "text": "speed, could be negative."
+                                    "text": "speed (can be negative)"
                                 }
                             },
                             {
@@ -11467,7 +11467,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 360.5, 377.0, 404.0, 62.0 ],
-                                    "text": "But there are several possbile values based on a requirements, like:\n- settling time\n- smoothness\n- faster response"
+                                    "text": "But there are several possible values depending on the requirements, such as:<br>- settling time<br>- smoothness<br>- faster response"
                                 }
                             },
                             {
@@ -11479,7 +11479,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 384.5, 178.5, 382.0, 34.0 ],
-                                    "text": "Basically servo parameters depend on the speed profile.\nAnd the speed profile depends on the motor specification and it's load."
+                                    "text": "Basically, the servo parameters depend on the speed profile,<br>and the speed profile depends on the motor specifications and its load.<br>Acc and dec can be changed only while the motor is stopped (MotorNotStopped)."
                                 }
                             },
                             {
@@ -11689,7 +11689,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 146.5, 313.0, 154.0, 20.0 ],
-                                    "text": "Send a new target position "
+                                    "text": "Send a new target position"
                                 }
                             },
                             {
@@ -11734,7 +11734,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 94.5, 257.5, 263.0, 34.0 ],
-                                    "text": "<- Any other motion commands are not allowed during this mode."
+                                    "text": "<- No other motion commands are allowed in this mode."
                                 }
                             },
                             {
@@ -11755,7 +11755,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 155.5, 21.5, 179.0, 34.0 ],
-                                    "text": "In servo mode, motor will follow the stream of target positions."
+                                    "text": "In the servo mode, the motor follows a stream of target positions."
                                 }
                             },
                             {
@@ -11935,7 +11935,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 37.5, 138.5, 301.0, 89.0 ],
-                                    "text": "When the servo mode is enabled, \n- busy report\n- motor status report\n- direction report \nwill be disabled automatically, because these settings cause a massive amount of report messages."
+                                    "text": "When the servo mode is enabled, the following reports are disabled automatically, because they cause a massive amount of messages:<br>- busy report<br>- motor status report<br>- direction report"
                                 }
                             },
                             {
@@ -12773,7 +12773,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 833.5, 203.0, 150.0, 38.0 ],
-                    "text": "255 is a special motor ID, meaning all motors!"
+                    "text": "255 is a special motor ID that means all motors."
                 }
             },
             {
@@ -12849,7 +12849,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 698.25, 83.0, 251.0, 34.0 ],
-                    "text": "The motor ID corresponds with the number printed on STEP400, from 1 to 4."
+                    "text": "The motor ID corresponds to the number printed on STEP400 (1 to 4)."
                 }
             },
             {
@@ -12881,7 +12881,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 540.0, 442.0, 306.5, 48.0 ],
-                    "text": "By default STEP400 divides 1step into 128 microsteps. If you are using a motor with 200 steps per revolution, one revolution will be 200x128=25600 steps."
+                    "text": "By default, STEP400 divides 1 step into 128 microsteps. If you are using a motor with 200 steps per revolution, one revolution will be 200 x 128 = 25600 steps."
                 }
             },
             {
@@ -12958,7 +12958,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 160.75, 415.0, 153.0, 34.0 ],
-                    "text": "stop the motor and disable bridges (no torque)"
+                    "text": "Stop the motor and disable the bridges (no torque)"
                 }
             },
             {
@@ -12969,7 +12969,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 495.0, 234.0, 150.0, 48.0 ],
-                    "text": "You should get a response here. If not, check a network setting."
+                    "text": "You should get a response here. If not, check the network settings."
                 }
             },
             {
@@ -13024,7 +13024,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 775.5, 655.0, 115.0, 20.0 ],
-                    "text": "get a current setting"
+                    "text": "Get the current setting"
                 }
             },
             {
@@ -13046,7 +13046,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 162.5, 293.0, 302.0, 117.0 ],
-                    "text": "/run command generates a stable speed motion. \n\n<- Try some values. This command will rotate the motor connected to the #1 outlet of STEP400.\n\nIf the motor is not turning or is making noises, some more adjustments is requred.\nWrong motor wire connection is also a possbile reason."
+                    "text": "The /run command generates a constant-speed motion.<br><br><- Try some values. This command rotates the motor connected to motor output #1 of STEP400.<br><br>If the motor is not turning or is making noise, some more adjustments are required.<br>Wrong motor wire connection is also a possible reason."
                 }
             },
             {
@@ -13522,7 +13522,7 @@
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
                                                     "patching_rect": [ 119.70000000000005, 314.0, 355.0, 20.0 ],
-                                                    "text": "The motor has to be HiZ state to send /setBemfParam command."
+                                                    "text": "The motor has to be in HiZ state to send the /setBemfParam command."
                                                 }
                                             },
                                             {
@@ -13928,7 +13928,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 649.5, 101.0, 331.0, 62.0 ],
-                                    "text": "Note :\nActually KVAL registers are only for a voltage drive mode, and in a current drive mode, use TVAL register instead of KVAL. See \"CurrentMode\" tab."
+                                    "text": "Note:<br>KVAL registers are used only in the voltage mode. In the current mode, use the TVAL registers instead. See the \"CurrentMode\" tab."
                                 }
                             },
                             {
@@ -13973,7 +13973,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 407.79999999999995, 494.0, 396.0, 48.0 ],
-                                    "text": "These values could be important to acquire the smooth motion in both low and high speed. These values can calculate with the tool from STMicroelectronics. See STEP400 documents for details. "
+                                    "text": "These values can be important for smooth motion at both low and high speeds. They can be calculated with the tool from STMicroelectronics. See the STEP400 documentation for details."
                                 }
                             },
                             {
@@ -13983,7 +13983,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 481.4000000000001, 690.0, 355.0, 20.0 ],
-                                    "text": "The motor has to be HiZ state to send /setBemfParam command."
+                                    "text": "The motor has to be in HiZ state to send the /setBemfParam command."
                                 }
                             },
                             {
@@ -14450,7 +14450,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 407.79999999999995, 345.0, 150.0, 20.0 ],
-                                    "text": "get a current setting"
+                                    "text": "Get the current setting"
                                 }
                             },
                             {
@@ -14506,7 +14506,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 407.5999999999999, 198.0, 244.0, 20.0 ],
-                                    "text": "Setup four KVAL values in one messeage"
+                                    "text": "Set four KVAL values in one message"
                                 }
                             },
                             {
@@ -14537,7 +14537,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 46.0, 462.0, 197.0, 20.0 ],
-                                    "text": "Kval for during deceleration."
+                                    "text": "KVAL during deceleration."
                                 }
                             },
                             {
@@ -14614,7 +14614,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 46.0, 363.0, 197.0, 20.0 ],
-                                    "text": "Kval for during acceleration."
+                                    "text": "KVAL during acceleration."
                                 }
                             },
                             {
@@ -14691,7 +14691,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 46.0, 259.0, 292.0, 20.0 ],
-                                    "text": "Kval for when the motor is running at constant speed."
+                                    "text": "KVAL when the motor is running at constant speed."
                                 }
                             },
                             {
@@ -14768,7 +14768,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 46.0, 154.0, 197.0, 20.0 ],
-                                    "text": "Kval for when the motor is stopped."
+                                    "text": "KVAL when the motor is stopped."
                                 }
                             },
                             {
@@ -14846,7 +14846,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 680.7, 39.0, 150.0, 20.0 ],
-                                    "text": "Power source voltage"
+                                    "text": "Power supply voltage"
                                 }
                             },
                             {
@@ -14891,7 +14891,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 46.0, 54.0, 358.0, 34.0 ],
-                                    "text": "The motor supply voltage is multiplied by a coefficient Kval.\nDifferent Kval values can be programmed for each motor status."
+                                    "text": "The motor supply voltage is multiplied by a coefficient, KVAL.<br>Different KVAL values can be programmed for each motor state."
                                 }
                             },
                             {
@@ -15296,7 +15296,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 354.75, 57.0, 110.0, 20.0 ],
-                    "text": "print received OSC"
+                    "text": "Print received OSC"
                 }
             },
             {
@@ -15362,7 +15362,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 289.0, 574.0, 150.0, 20.0 ],
-                    "text": "get a current setting"
+                    "text": "Get the current setting"
                 }
             },
             {
@@ -15518,7 +15518,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 539.75, 516.0, 404.0, 34.0 ],
-                    "text": "This defines acceleration, deceleration, and maximum speed for motions. Too high values cause a step loss. "
+                    "text": "This defines the acceleration, deceleration, and maximum speed for motions. Values that are too high cause step loss.<br>Acc and dec can be changed only while the motor is stopped (MotorNotStopped)."
                 }
             },
             {
@@ -15539,7 +15539,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 138.25, 502.0, 343.0, 62.0 ],
-                    "text": "Set KVAL. KVAL defines a driving voltage for the motor. This value quite depends on supplying voltage, specs of  the motor, and the load. We can start from a small value for safety. See the \"KVAL\" tab above for details."
+                    "text": "Set KVAL. KVAL defines the driving voltage for the motor. This value depends heavily on the supply voltage, the motor specifications, and the load. For safety, start with a small value. See the \"KVAL\" tab above for details."
                 }
             },
             {
@@ -15585,7 +15585,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 122.0, 207.0, 233.0, 75.0 ],
-                    "text": "Set the destination IP, where STEP400 answers have to be sent. We have to send this message before starting to communicate with STEP400. Otherwise no responses from it."
+                    "text": "Set the destination IP address, where STEP400 sends its replies. Send this message before starting to communicate with STEP400. Otherwise, no replies come.<br>The reply may take a few seconds (on Wi-Fi). If it does not come, send /setDestIp again."
                 }
             },
             {
@@ -15616,7 +15616,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 174.0, 38.0, 112.0, 20.0 ],
-                    "text": "<- set STEP400 ID "
+                    "text": "<- Set the STEP400 ID"
                 }
             },
             {
@@ -16010,7 +16010,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 742.0, 412.0, 220.0, 48.0 ],
-                                    "text": "Reset the entire device.\nSame as physically push the reset button."
+                                    "text": "Reset the entire device.<br>Same as pushing the reset button."
                                 }
                             },
                             {
@@ -16522,7 +16522,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 390.0, 366.0, 180.0, 20.0 ],
-                                    "text": "Enable report errors. Default on."
+                                    "text": "Enable error reports. On by default."
                                 }
                             },
                             {
@@ -16576,7 +16576,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 616.0, 668.0, 286.0, 20.0 ],
-                                    "text": "Double-click for STATUS and CONFIG register "
+                                    "text": "Double-click to see the STATUS and CONFIG registers"
                                 }
                             },
                             {
@@ -16598,7 +16598,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 742.0, 355.0, 220.0, 34.0 ],
-                                    "text": "Acqires ADC_OUT register values from the PowerSTEP01 chip."
+                                    "text": "Acquires the ADC_OUT register value from the PowerSTEP01."
                                 }
                             },
                             {
@@ -16667,7 +16667,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 683.0, 197.0, 325.0, 48.0 ],
-                                    "text": "This message is automatically sent out when the STEP400 has (re)started. By watching the message, you can detect reset event of the STEP400 triggered by some reason."
+                                    "text": "This message is sent automatically when STEP400 has (re)started. By watching it, you can detect a reset of STEP400 for any reason. The second argument is the reset cause."
                                 }
                             },
                             {
@@ -16721,7 +16721,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 461.0, 286.0, 161.0, 20.0 ],
-                                    "text": "Json parse succeeded"
+                                    "text": "JSON parse succeeded"
                                 }
                             },
                             {
@@ -16742,7 +16742,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 461.0, 255.0, 161.0, 20.0 ],
-                                    "text": "config.txt loaded"
+                                    "text": "Config file opened"
                                 }
                             },
                             {
@@ -16763,7 +16763,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 461.0, 225.0, 161.0, 20.0 ],
-                                    "text": "a valid microSD card inseted"
+                                    "text": "A valid microSD card inserted"
                                 }
                             },
                             {
@@ -16806,7 +16806,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 141.0, 197.0, 470.0, 20.0 ],
-                                    "text": "Returns the name of the configuration file read from the micro SD card on system boot."
+                                    "text": "Returns the name of the configuration file read from the microSD card on system boot."
                                 }
                             },
                             {
@@ -17089,7 +17089,7 @@
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
                                                     "patching_rect": [ 787.0, 381.0, 100.0, 34.0 ],
-                                                    "text": "should be 5\nfor STEP400"
+                                                    "text": "should be 5 (and EXT_CLK should be 1)<br>for STEP400"
                                                 }
                                             },
                                             {
@@ -17993,7 +17993,7 @@
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
                                                     "patching_rect": [ 787.0, 381.0, 100.0, 20.0 ],
-                                                    "text": "High : Hiz"
+                                                    "text": "High: HiZ"
                                                 }
                                             },
                                             {
@@ -19035,7 +19035,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 91.0, 550.0, 150.0, 20.0 ],
-                                    "text": "0.0 -976.3 [step/s]"
+                                    "text": "0.0 - 976.3 [step/s]"
                                 }
                             },
                             {
@@ -19071,7 +19071,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 88.5, 359.0, 247.0, 34.0 ],
-                                    "text": "Reset the motor driver chip and set it up again with STEP400 default values."
+                                    "text": "Reset the driver IC and write the current settings of the board to it again."
                                 }
                             },
                             {
@@ -19082,7 +19082,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 105.0, 142.0, 430.0, 20.0 ],
-                                    "text": "Get the version text, which consist of a project name, compile date and time."
+                                    "text": "Get the version text, which consists of a project name, version, compile date and time."
                                 }
                             },
                             {

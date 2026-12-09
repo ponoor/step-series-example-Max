@@ -1,6 +1,15 @@
 """Export every comment of a patch as a table. Never writes the patch.
 
     python dev/comments.py export STEP400.maxpat
+
+and write the changed texts back, from a table of edits (YAML, a list of rows with
+``path``, ``id``, ``kind`` (comment | umenu_items), ``old`` and ``new``)::
+
+    python dev/comments.py import STEP400.maxpat claude_docs/e1b/comment_edits_STEP400.yaml
+
+``import`` changes only the text of comments and the items of umenus. It refuses to
+run when a row's ``old`` is not what the box holds now (a row whose ``new`` is already
+in the box is skipped).
 """
 import argparse
 import json
@@ -56,14 +65,51 @@ def export(patch):
     return rows
 
 
+def apply_edits(patch, rows):
+    """Write the ``new`` of each row into the patch. Returns (changed, skipped)."""
+    changed = skipped = 0
+    seen = set()
+    for row in rows:
+        key = (row["path"], row["id"])
+        if key in seen:
+            raise SystemExit("two rows for {} {}".format(*key))
+        seen.add(key)
+        patcher = patch.patchers.get(row["path"])
+        box = patcher.boxes.get(row["id"]) if patcher else None
+        if box is None:
+            raise SystemExit("no box {} {}".format(*key))
+        field = {"comment": "text", "umenu_items": "items"}[row["kind"]]
+        wanted = {"comment": "comment", "umenu_items": "umenu"}[row["kind"]]
+        if box.maxclass != wanted:
+            raise SystemExit("{} {} is a {}, not a {}".format(*key, box.maxclass, wanted))
+        current = box.raw.get(field)
+        if current == row["new"]:
+            skipped += 1
+            continue
+        if current != row["old"]:
+            raise SystemExit("{} {}: the box does not hold the old {} of the table".format(
+                *key, field))
+        box.raw[field] = row["new"]
+        changed += 1
+    return changed, skipped
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    parser.add_argument("action", choices=["export"])
+    parser.add_argument("action", choices=["export", "import"])
     parser.add_argument("patch")
+    parser.add_argument("table", nargs="?", help="YAML table of edits (import)")
     parser.add_argument("--out", default=str(REPO / "claude_docs" / "e1a"))
     options = parser.parse_args()
 
     patch = maxpat.load(options.patch)  # raises on a duplicate id in one patcher
+    if options.action == "import":
+        import yaml
+        rows = yaml.safe_load(Path(options.table).read_text(encoding="utf-8"))
+        changed, skipped = apply_edits(patch, rows)
+        maxpat.write(options.patch, patch)
+        print("{}: {} changed, {} already new".format(options.patch, changed, skipped))
+        return
     rows = export(patch)
     for row in rows:  # (path, id) must lead back to exactly this box
         box = patch.patchers[row["path"]].boxes[row["id"]]
