@@ -1,6 +1,7 @@
 """Generate STEP800.maxpat from the STEP400 master (first version, E1-c 2.5).
 
     python dev/gen_step800.py [--master STEP400.maxpat] [--out dev/out/STEP800.maxpat]
+                              (--out STEP800.maxpat replaces the shipped patch)
                               [--yaml PATH] [--table dev/board_text.yaml]
                               [--parts dev/parts/STEP800_parts.maxpat]
 

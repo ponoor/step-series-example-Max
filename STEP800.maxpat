@@ -3,24 +3,44 @@
         "fileversion": 1,
         "appversion": {
             "major": 9,
-            "minor": 1,
-            "revision": 4,
+            "minor": 2,
+            "revision": 2,
             "architecture": "x64",
             "modernui": 1
         },
         "classnamespace": "box",
-        "rect": [ 224.0, 189.0, 1013.0, 827.0 ],
+        "rect": [ 168.0, 144.0, 1019.0, 801.0 ],
         "showontab": 1,
         "boxes": [
             {
                 "box": {
+                    "hidden": 1,
                     "id": "obj-37",
+                    "linecount": 4,
                     "maxclass": "message",
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 70.0, 149.0, 91.0, 22.0 ],
-                    "text": "host 10.0.1.109"
+                    "patching_rect": [ 534.0, 57.0, 191.0, 62.0 ],
+                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/",
+                    "varname": "link__top_url"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-20",
+                    "maxclass": "textbutton",
+                    "numinlets": 1,
+                    "numoutlets": 3,
+                    "outlettype": [ "", "", "int" ],
+                    "parameter_enable": 0,
+                    "patching_rect": [ 886.5, 4.5, 113.25, 29.0 ],
+                    "text": "Open Reference",
+                    "texton": "Open Reference",
+                    "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
+                    "underline": 1,
+                    "usetextovercolor": 1,
+                    "varname": "link__top"
                 }
             },
             {
@@ -33,507 +53,15 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 4,
+                            "minor": 2,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 0.0, 26.0, 1013.0, 801.0 ],
+                        "rect": [ 0.0, 26.0, 1019.0, 775.0 ],
                         "showontab": 1,
                         "boxes": [
-                            {
-                                "box": {
-                                    "id": "obj-88",
-                                    "linecount": 2,
-                                    "maxclass": "comment",
-                                    "numinlets": 1,
-                                    "numoutlets": 0,
-                                    "patching_rect": [ 734.5, 378.0, 150.0, 33.0 ],
-                                    "text": "There are same functions on limit inputs."
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-86",
-                                    "maxclass": "button",
-                                    "numinlets": 1,
-                                    "numoutlets": 1,
-                                    "outlettype": [ "bang" ],
-                                    "parameter_enable": 0,
-                                    "patching_rect": [ 708.5, 383.0, 24.0, 24.0 ]
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-84",
-                                    "maxclass": "newobj",
-                                    "numinlets": 1,
-                                    "numoutlets": 0,
-                                    "patcher": {
-                                        "fileversion": 1,
-                                        "appversion": {
-                                            "major": 9,
-                                            "minor": 1,
-                                            "revision": 4,
-                                            "architecture": "x64",
-                                            "modernui": 1
-                                        },
-                                        "classnamespace": "box",
-                                        "rect": [ -2166.0, 310.0, 980.0, 783.0 ],
-                                        "boxes": [
-                                            {
-                                                "box": {
-                                                    "id": "obj-57",
-                                                    "linecount": 2,
-                                                    "maxclass": "comment",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 0,
-                                                    "patching_rect": [ 435.0, 374.0, 301.0, 34.0 ],
-                                                    "text": "Prohibits any motion commands towards the counter homing direction when Limit sensor is detected."
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-5",
-                                                    "maxclass": "newobj",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 2,
-                                                    "outlettype": [ "", "" ],
-                                                    "patching_rect": [ 680.0, 238.0, 67.0, 22.0 ],
-                                                    "save": [ "#N", "thispatcher", ";", "#Q", "end", ";" ],
-                                                    "text": "thispatcher"
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "comment": "",
-                                                    "id": "obj-2",
-                                                    "index": 1,
-                                                    "maxclass": "inlet",
-                                                    "numinlets": 0,
-                                                    "numoutlets": 1,
-                                                    "outlettype": [ "bang" ],
-                                                    "patching_rect": [ 680.0, 166.0, 30.0, 30.0 ]
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
-                                                    "fontface": 1,
-                                                    "fontsize": 14.0,
-                                                    "id": "obj-112",
-                                                    "maxclass": "comment",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 0,
-                                                    "patching_rect": [ 34.0, 42.0, 159.0, 23.0 ],
-                                                    "text": "Limit sensor functions"
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-1",
-                                                    "maxclass": "newobj",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 0,
-                                                    "patching_rect": [ 53.0, 553.0, 79.0, 22.0 ],
-                                                    "text": "s toSTEP800"
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-83",
-                                                    "maxclass": "newobj",
-                                                    "numinlets": 0,
-                                                    "numoutlets": 1,
-                                                    "outlettype": [ "" ],
-                                                    "patching_rect": [ 340.0, 102.0, 91.0, 22.0 ],
-                                                    "text": "r fromSTEP800"
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-134",
-                                                    "items": [ 1, ",", 2, ",", 3, ",", 4, ",", 5, ",", 6, ",", 7, ",", 8, ",", 255 ],
-                                                    "maxclass": "umenu",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 3,
-                                                    "outlettype": [ "int", "", "" ],
-                                                    "parameter_enable": 0,
-                                                    "patching_rect": [ 143.0, 483.0, 50.0, 22.0 ]
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-129",
-                                                    "items": [ 1, ",", 2, ",", 3, ",", 4, ",", 5, ",", 6, ",", 7, ",", 8, ",", 255 ],
-                                                    "maxclass": "umenu",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 3,
-                                                    "outlettype": [ "int", "", "" ],
-                                                    "parameter_enable": 0,
-                                                    "patching_rect": [ 79.0, 109.0, 50.0, 22.0 ]
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-3",
-                                                    "items": [ 1, ",", 2, ",", 3, ",", 4, ",", 5, ",", 6, ",", 7, ",", 8, ",", 255 ],
-                                                    "maxclass": "umenu",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 3,
-                                                    "outlettype": [ "int", "", "" ],
-                                                    "parameter_enable": 0,
-                                                    "patching_rect": [ 402.5, 465.0, 50.0, 22.0 ]
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-87",
-                                                    "maxclass": "message",
-                                                    "numinlets": 2,
-                                                    "numoutlets": 1,
-                                                    "outlettype": [ "" ],
-                                                    "patching_rect": [ 402.75, 498.0, 180.0, 22.0 ],
-                                                    "text": "/getProhibitMotionOnLimitSw $1"
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-93",
-                                                    "maxclass": "toggle",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 1,
-                                                    "outlettype": [ "int" ],
-                                                    "parameter_enable": 0,
-                                                    "patching_rect": [ 409.0, 379.0, 24.0, 24.0 ]
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-95",
-                                                    "maxclass": "message",
-                                                    "numinlets": 2,
-                                                    "numoutlets": 1,
-                                                    "outlettype": [ "" ],
-                                                    "patching_rect": [ 409.0, 417.0, 189.0, 22.0 ],
-                                                    "text": "/setProhibitMotionOnLimitSw 1 $1"
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-47",
-                                                    "maxclass": "newobj",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 0,
-                                                    "patching_rect": [ 363.75, 530.0, 79.0, 22.0 ],
-                                                    "text": "s toSTEP800"
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-36",
-                                                    "items": [ "Reverse", ",", "Forward" ],
-                                                    "maxclass": "umenu",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 3,
-                                                    "outlettype": [ "int", "", "" ],
-                                                    "parameter_enable": 0,
-                                                    "patching_rect": [ 419.0, 206.0, 75.0, 22.0 ]
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-38",
-                                                    "maxclass": "comment",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 0,
-                                                    "patching_rect": [ 340.0, 226.0, 133.0, 20.0 ],
-                                                    "text": "limitSw state direction"
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-43",
-                                                    "maxclass": "toggle",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 1,
-                                                    "outlettype": [ "int" ],
-                                                    "parameter_enable": 0,
-                                                    "patching_rect": [ 388.0, 206.0, 24.0, 24.0 ]
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-45",
-                                                    "maxclass": "number",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 2,
-                                                    "outlettype": [ "", "bang" ],
-                                                    "parameter_enable": 0,
-                                                    "patching_rect": [ 340.0, 206.0, 39.0, 22.0 ]
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-46",
-                                                    "maxclass": "newobj",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 3,
-                                                    "outlettype": [ "int", "int", "int" ],
-                                                    "patching_rect": [ 340.0, 178.0, 98.0, 22.0 ],
-                                                    "text": "unpack 0 0 0"
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-6",
-                                                    "maxclass": "number",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 2,
-                                                    "outlettype": [ "", "bang" ],
-                                                    "parameter_enable": 0,
-                                                    "patching_rect": [ 143.0, 396.0, 27.0, 22.0 ]
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-9",
-                                                    "items": [ "HardStop", "interrupt", ",", "User", "disaposal" ],
-                                                    "maxclass": "umenu",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 3,
-                                                    "outlettype": [ "int", "", "" ],
-                                                    "parameter_enable": 0,
-                                                    "patching_rect": [ 143.0, 370.0, 146.0, 22.0 ]
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-10",
-                                                    "maxclass": "message",
-                                                    "numinlets": 2,
-                                                    "numoutlets": 1,
-                                                    "outlettype": [ "" ],
-                                                    "patching_rect": [ 143.0, 420.0, 127.0, 22.0 ],
-                                                    "text": "/setLimitSwMode 1 $1"
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-12",
-                                                    "maxclass": "message",
-                                                    "numinlets": 2,
-                                                    "numoutlets": 1,
-                                                    "outlettype": [ "" ],
-                                                    "patching_rect": [ 143.0, 512.0, 117.0, 22.0 ],
-                                                    "text": "/getLimitSwMode $1"
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-16",
-                                                    "linecount": 2,
-                                                    "maxclass": "comment",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 0,
-                                                    "patching_rect": [ 167.5, 135.0, 150.0, 34.0 ],
-                                                    "text": "get the current state of LIMIT switch input"
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-18",
-                                                    "maxclass": "toggle",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 1,
-                                                    "outlettype": [ "int" ],
-                                                    "parameter_enable": 0,
-                                                    "patching_rect": [ 132.0, 169.0, 24.0, 24.0 ]
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-20",
-                                                    "maxclass": "message",
-                                                    "numinlets": 2,
-                                                    "numoutlets": 1,
-                                                    "outlettype": [ "" ],
-                                                    "patching_rect": [ 132.0, 197.0, 166.0, 22.0 ],
-                                                    "text": "/enableLimitSwReport 255 $1"
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-22",
-                                                    "maxclass": "message",
-                                                    "numinlets": 2,
-                                                    "numoutlets": 1,
-                                                    "outlettype": [ "" ],
-                                                    "patching_rect": [ 79.0, 140.0, 87.0, 22.0 ],
-                                                    "text": "/getLimitSw $1"
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-33",
-                                                    "maxclass": "newobj",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 0,
-                                                    "patching_rect": [ 79.0, 285.0, 79.0, 22.0 ],
-                                                    "text": "s toSTEP800"
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-15",
-                                                    "maxclass": "newobj",
-                                                    "numinlets": 2,
-                                                    "numoutlets": 2,
-                                                    "outlettype": [ "", "" ],
-                                                    "patching_rect": [ 340.0, 135.0, 81.0, 22.0 ],
-                                                    "text": "route /limitSw"
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-7",
-                                                    "maxclass": "message",
-                                                    "numinlets": 2,
-                                                    "numoutlets": 1,
-                                                    "outlettype": [ "" ],
-                                                    "patching_rect": [ 680.0, 208.0, 33.0, 22.0 ],
-                                                    "text": "front"
-                                                }
-                                            }
-                                        ],
-                                        "lines": [
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-1", 0 ],
-                                                    "source": [ "obj-10", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-1", 0 ],
-                                                    "source": [ "obj-12", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-22", 0 ],
-                                                    "source": [ "obj-129", 1 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-12", 0 ],
-                                                    "source": [ "obj-134", 1 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-46", 0 ],
-                                                    "source": [ "obj-15", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-20", 0 ],
-                                                    "source": [ "obj-18", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-7", 0 ],
-                                                    "source": [ "obj-2", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-33", 0 ],
-                                                    "source": [ "obj-20", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-33", 0 ],
-                                                    "source": [ "obj-22", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-87", 0 ],
-                                                    "source": [ "obj-3", 1 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-36", 0 ],
-                                                    "source": [ "obj-46", 2 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-43", 0 ],
-                                                    "source": [ "obj-46", 1 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-45", 0 ],
-                                                    "source": [ "obj-46", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-10", 0 ],
-                                                    "source": [ "obj-6", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-5", 0 ],
-                                                    "source": [ "obj-7", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-15", 0 ],
-                                                    "source": [ "obj-83", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-47", 0 ],
-                                                    "source": [ "obj-87", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-6", 0 ],
-                                                    "source": [ "obj-9", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-95", 0 ],
-                                                    "source": [ "obj-93", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-47", 0 ],
-                                                    "source": [ "obj-95", 0 ]
-                                                }
-                                            }
-                                        ]
-                                    },
-                                    "patching_rect": [ 708.5, 416.0, 78.0, 22.0 ],
-                                    "text": "p limitSensor"
-                                }
-                            },
                             {
                                 "box": {
                                     "id": "obj-82",
@@ -624,13 +152,14 @@
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 0.870588235294118, 0.870588235294118, 0.870588235294118, 1.0 ],
+                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-167",
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 531.5, 525.0, 101.0, 20.0 ],
-                                    "text": "Homing Direction"
+                                    "text": "Homing Direction",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -696,7 +225,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 93.5, 438.0, 544.0, 20.0 ],
-                                    "text": "Prohibits any motion commands towards the homing direction when Home sensor is detected."
+                                    "text": "Prohibits any motion command toward the homing direction when the HOME switch is detected."
                                 }
                             },
                             {
@@ -741,7 +270,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 38.0, 394.0, 467.0, 20.0 ],
-                                    "text": "Motion prohibition on a sensor"
+                                    "text": "Motion prohibition on a sensor",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -768,7 +298,7 @@
                             {
                                 "box": {
                                     "id": "obj-39",
-                                    "items": [ "HardStop", "interrupt", ",", "User", "disaposal" ],
+                                    "items": [ "HardStop", "interrupt", ",", "User", "disposal" ],
                                     "maxclass": "umenu",
                                     "numinlets": 1,
                                     "numoutlets": 3,
@@ -896,8 +426,9 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 531.5, 82.0, 244.0, 20.0 ],
-                                    "text": "Reaction for a sensor input falling edge"
+                                    "patching_rect": [ 531.5, 82.0, 269.0, 20.0 ],
+                                    "text": "Reaction to a falling edge on the sensor input",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -909,7 +440,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 34.0, 83.0, 467.0, 20.0 ],
-                                    "text": "Get the sensor/switch input state"
+                                    "text": "Get the sensor/switch input state",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -930,7 +462,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 93.5, 247.0, 290.0, 47.0 ],
-                                    "text": "This look like above one but this command is implemented inside the motor driver chip. So polling period is much faster. Only detecs a falling edge."
+                                    "text": "This looks like the one above, but this command is implemented inside the driver IC, so the polling period is much faster. It only detects a falling edge."
                                 }
                             },
                             {
@@ -940,7 +472,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 93.5, 191.0, 263.0, 20.0 ],
-                                    "text": "Report the home sensor/sw input state changes"
+                                    "text": "Report changes of the HOME switch input state"
                                 }
                             },
                             {
@@ -953,7 +485,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 34.0, 42.0, 127.5, 22.0 ],
-                                    "text": "Sensor / Switch"
+                                    "text": "Sensor / Switch",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -988,7 +521,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 67.5, 189.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 67.5, 189.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableHomeSwReport__1"
                                 }
                             },
                             {
@@ -1033,7 +567,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 67.5, 259.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 67.5, 259.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableSwEventReport__1"
                                 }
                             },
                             {
@@ -1055,7 +590,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 63.0, 500.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 63.0, 500.0, 24.0, 24.0 ],
+                                    "varname": "arg__setProhibitMotionOnHomeSw__1"
                                 }
                             },
                             {
@@ -1076,8 +612,8 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 531.5, 264.0, 165.0, 33.0 ],
-                                    "text": "homeSwMode can change only the motor in HiZ state."
+                                    "patching_rect": [ 531.5, 264.0, 287.0, 33.0 ],
+                                    "text": "homeSwMode can be changed only while the motor is in HiZ state (otherwise MotorNotHiZ is returned)."
                                 }
                             },
                             {
@@ -1095,17 +631,20 @@
                                 "box": {
                                     "id": "obj-68",
                                     "maxclass": "number",
+                                    "maximum": 1,
+                                    "minimum": 0,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 531.5, 138.0, 27.0, 22.0 ]
+                                    "patching_rect": [ 531.5, 138.0, 27.0, 22.0 ],
+                                    "varname": "arg__setHomeSwMode__1"
                                 }
                             },
                             {
                                 "box": {
                                     "id": "obj-66",
-                                    "items": [ "HardStop", "interrupt", ",", "User", "disaposal" ],
+                                    "items": [ "HardStop", "interrupt", ",", "User", "disposal" ],
                                     "maxclass": "umenu",
                                     "numinlets": 1,
                                     "numoutlets": 3,
@@ -1144,7 +683,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 135.5, 148.0, 150.0, 33.0 ],
-                                    "text": "get the current state of HOME switch input"
+                                    "text": "Get the current state of the HOME switch input"
                                 }
                             },
                             {
@@ -1177,6 +716,37 @@
                                     "outlettype": [ "" ],
                                     "patching_rect": [ 728.0, 112.0, 91.0, 22.0 ],
                                     "text": "r fromSTEP800"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-168",
+                                    "maxclass": "textbutton",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "", "", "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 886.5, 4.5, 113.25, 29.0 ],
+                                    "text": "Open Guide",
+                                    "texton": "Open Guide",
+                                    "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
+                                    "underline": 1,
+                                    "usetextovercolor": 1,
+                                    "varname": "link__Sensor"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "hidden": 1,
+                                    "id": "obj-169",
+                                    "linecount": 4,
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 812.0, 48.0, 193.0, 62.0 ],
+                                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/guides/homing-and-position/",
+                                    "varname": "link__Sensor_url"
                                 }
                             }
                         ],
@@ -1221,6 +791,13 @@
                                 "patchline": {
                                     "destination": [ "obj-165", 0 ],
                                     "source": [ "obj-161", 1 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-169", 0 ],
+                                    "hidden": 1,
+                                    "source": [ "obj-168", 0 ]
                                 }
                             },
                             {
@@ -1428,12 +1005,6 @@
                                     "destination": [ "obj-52", 0 ],
                                     "source": [ "obj-82", 0 ]
                                 }
-                            },
-                            {
-                                "patchline": {
-                                    "destination": [ "obj-84", 0 ],
-                                    "source": [ "obj-86", 0 ]
-                                }
                             }
                         ]
                     },
@@ -1447,7 +1018,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 543.75, 708.0, 361.0, 20.0 ],
+                    "patching_rect": [ 543.25, 732.0, 361.0, 20.0 ],
                     "text": "/setSpeedProfile (int)motorID (float)acc (float)dec (float)maxSpeed"
                 }
             },
@@ -1487,7 +1058,7 @@
                     "maxclass": "live.line",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 676.5, 14.5, 6.795045047998428, 274.84234234690666 ]
+                    "patching_rect": [ 734.0, 14.5, 6.795045047998428, 274.84234234690666 ]
                 }
             },
             {
@@ -1505,7 +1076,7 @@
                     "maxclass": "live.line",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 23.0, 190.0, 656.0, 7.0 ]
+                    "patching_rect": [ 23.0, 189.0, 709.0, 8.0 ]
                 }
             },
             {
@@ -1517,7 +1088,8 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 530.0, 494.0, 128.0, 20.0 ],
-                    "text": "Speed profile"
+                    "text": "Speed profile",
+                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                 }
             },
             {
@@ -1526,8 +1098,8 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 696.5, 319.0, 99.0, 20.0 ],
-                    "text": "absolute position"
+                    "patching_rect": [ 696.5, 319.0, 100.0, 20.0 ],
+                    "text": "Absolute position"
                 }
             },
             {
@@ -1536,8 +1108,8 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 540.0, 319.0, 92.0, 20.0 ],
-                    "text": "relative position"
+                    "patching_rect": [ 540.0, 319.0, 97.0, 20.0 ],
+                    "text": "Relative position"
                 }
             },
             {
@@ -1547,7 +1119,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 696.5, 338.0, 150.0, 20.0 ],
-                    "text": "/goTo [motorID] [postion]"
+                    "text": "/goTo [motorID] [position]"
                 }
             },
             {
@@ -1581,7 +1153,8 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 530.0, 297.0, 216.0, 20.0 ],
-                    "text": "Positioning motion command"
+                    "text": "Positioning commands",
+                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                 }
             },
             {
@@ -1605,8 +1178,8 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 225.25, 57.0, 121.0, 20.0 ],
-                    "text": "print transmited OSC"
+                    "patching_rect": [ 225.25, 57.0, 125.0, 20.0 ],
+                    "text": "Print transmitted OSC"
                 }
             },
             {
@@ -1659,7 +1232,8 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 30.0, 476.0, 128.0, 20.0 ],
-                    "text": "KVAL settings"
+                    "text": "KVAL settings",
+                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                 }
             },
             {
@@ -1694,8 +1268,9 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 30.0, 293.0, 128.0, 20.0 ],
-                    "text": "Get the motor runing"
+                    "patching_rect": [ 30.0, 293.0, 135.0, 20.0 ],
+                    "text": "Get the motor running",
+                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                 }
             },
             {
@@ -1707,7 +1282,8 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 30.0, 13.5, 127.0, 20.0 ],
-                    "text": "Network settings"
+                    "text": "Network settings",
+                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                 }
             },
             {
@@ -1717,8 +1293,8 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 495.0, 140.0, 185.0, 47.0 ],
-                    "text": "Connect your PC and STEP800 with Ethernet, and set the static IP address 10.0.0.10 to your PC."
+                    "patching_rect": [ 495.0, 140.0, 194.0, 47.0 ],
+                    "text": "Connect your PC and STEP800 with Ethernet, and set the static IP address of your PC to 10.0.0.10."
                 }
             },
             {
@@ -1771,13 +1347,13 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 4,
+                            "minor": 2,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 0.0, 26.0, 1013.0, 801.0 ],
+                        "rect": [ 0.0, 26.0, 1019.0, 775.0 ],
                         "showontab": 2,
                         "boxes": [
                             {
@@ -1788,7 +1364,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 754.0, 183.0, 84.0, 20.0 ],
-                                    "text": "Stall detection"
+                                    "text": "Stall detection",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -1822,13 +1399,13 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 1,
-                                            "revision": 4,
+                                            "minor": 2,
+                                            "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
                                         "classnamespace": "box",
-                                        "rect": [ 749.0, 1084.0, 783.0, 613.0 ],
+                                        "rect": [ 156.0, 85.0, 783.0, 613.0 ],
                                         "showontab": 0,
                                         "boxes": [
                                             {
@@ -1876,7 +1453,8 @@
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
                                                     "patching_rect": [ 34.0, 42.0, 127.5, 23.0 ],
-                                                    "text": "Stall detection"
+                                                    "text": "Stall detection",
+                                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                                 }
                                             },
                                             {
@@ -1887,7 +1465,7 @@
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
                                                     "patching_rect": [ 147.0, 213.0, 294.0, 34.0 ],
-                                                    "text": "Set a stall detection threshold current. This value has to be slightly bigger than the operating current."
+                                                    "text": "Set the stall detection threshold current. This value has to be slightly higher than the operating current."
                                                 }
                                             },
                                             {
@@ -1898,16 +1476,6 @@
                                                     "numoutlets": 0,
                                                     "patching_rect": [ 677.0, 213.0, 33.0, 20.0 ],
                                                     "text": "[mA]"
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-8",
-                                                    "maxclass": "comment",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 0,
-                                                    "patching_rect": [ 54.5, 104.0, 290.0, 20.0 ],
-                                                    "text": "Stall detection will work only in the voltage mode."
                                                 }
                                             },
                                             {
@@ -1930,7 +1498,8 @@
                                                     "numoutlets": 1,
                                                     "outlettype": [ "int" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 54.5, 136.0, 24.0, 24.0 ]
+                                                    "patching_rect": [ 54.5, 136.0, 24.0, 24.0 ],
+                                                    "varname": "arg__enableStallReport__1"
                                                 }
                                             },
                                             {
@@ -1951,7 +1520,8 @@
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
                                                     "patching_rect": [ 204.0, 255.0, 39.0, 20.0 ],
-                                                    "text": "0-127"
+                                                    "text": "0-127",
+                                                    "varname": "swap__stall_range"
                                                 }
                                             },
                                             {
@@ -1985,7 +1555,8 @@
                                                     "numoutlets": 1,
                                                     "outlettype": [ "float" ],
                                                     "patching_rect": [ 192.0, 361.0, 47.0, 22.0 ],
-                                                    "text": "* 31.25"
+                                                    "text": "* 31.25",
+                                                    "varname": "swap__stall_calc"
                                                 }
                                             },
                                             {
@@ -2009,7 +1580,8 @@
                                                     "numoutlets": 2,
                                                     "outlettype": [ "", "bang" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 152.0, 255.0, 50.0, 22.0 ]
+                                                    "patching_rect": [ 152.0, 255.0, 50.0, 22.0 ],
+                                                    "varname": "arg__setStallThreshold__1"
                                                 }
                                             },
                                             {
@@ -2093,12 +1665,12 @@
                                             {
                                                 "box": {
                                                     "id": "obj-17",
-                                                    "maxclass": "number",
+                                                    "maxclass": "button",
                                                     "numinlets": 1,
-                                                    "numoutlets": 2,
-                                                    "outlettype": [ "", "bang" ],
+                                                    "numoutlets": 1,
+                                                    "outlettype": [ "bang" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 528.0, 213.0, 50.0, 22.0 ]
+                                                    "patching_rect": [ 528.0, 212.0, 24.0, 24.0 ]
                                                 }
                                             },
                                             {
@@ -2115,12 +1687,13 @@
                                             {
                                                 "box": {
                                                     "id": "obj-14",
+                                                    "linecount": 2,
                                                     "maxclass": "newobj",
                                                     "numinlets": 1,
-                                                    "numoutlets": 2,
-                                                    "outlettype": [ "int", "int" ],
+                                                    "numoutlets": 1,
+                                                    "outlettype": [ "int" ],
                                                     "patching_rect": [ 500.0, 169.0, 47.0, 22.0 ],
-                                                    "text": "unpack"
+                                                    "text": "unpack 0"
                                                 }
                                             },
                                             {
@@ -2161,11 +1734,14 @@
                                                     "format": 6,
                                                     "id": "obj-4",
                                                     "maxclass": "flonum",
+                                                    "maximum": 15625.0,
+                                                    "minimum": -15625.0,
                                                     "numinlets": 1,
                                                     "numoutlets": 2,
                                                     "outlettype": [ "", "bang" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 253.0, 456.0, 50.0, 22.0 ]
+                                                    "patching_rect": [ 253.0, 456.0, 50.0, 22.0 ],
+                                                    "varname": "arg__run__1"
                                                 }
                                             },
                                             {
@@ -2220,13 +1796,15 @@
                                             {
                                                 "patchline": {
                                                     "destination": [ "obj-16", 0 ],
+                                                    "order": 1,
                                                     "source": [ "obj-14", 0 ]
                                                 }
                                             },
                                             {
                                                 "patchline": {
                                                     "destination": [ "obj-17", 0 ],
-                                                    "source": [ "obj-14", 1 ]
+                                                    "order": 0,
+                                                    "source": [ "obj-14", 0 ]
                                                 }
                                             },
                                             {
@@ -2352,14 +1930,13 @@
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-65",
                                     "linecount": 2,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 62.0, 654.0, 225.0, 33.0 ],
-                                    "text": "Report HiZ state automatically when the state changed."
+                                    "text": "Report the HiZ state automatically when it changes."
                                 }
                             },
                             {
@@ -2370,7 +1947,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 36.0, 654.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 36.0, 654.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableHizReport__1"
                                 }
                             },
                             {
@@ -2408,26 +1986,24 @@
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-70",
                                     "linecount": 2,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 61.0, 574.0, 224.0, 33.0 ],
-                                    "text": "Report the current motor state automatically when the state changed."
+                                    "text": "Report the current motor status automatically when it changes."
                                 }
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-71",
                                     "linecount": 2,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 61.5, 495.0, 223.0, 33.0 ],
-                                    "text": "Report BUSY state automatically when the state changed."
+                                    "text": "Report the BUSY state automatically when it changes."
                                 }
                             },
                             {
@@ -2438,7 +2014,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 35.0, 574.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 35.0, 574.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableMotorStatusReport__1"
                                 }
                             },
                             {
@@ -2481,7 +2058,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 35.0, 495.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 35.0, 495.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableBusyReport__1"
                                 }
                             },
                             {
@@ -2621,7 +2199,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 253.0, 220.0, 150.0, 20.0 ],
-                                    "text": "get the current state"
+                                    "text": "Get the current state"
                                 }
                             },
                             {
@@ -2634,7 +2212,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 34.0, 42.0, 127.5, 22.0 ],
-                                    "text": "Alarms & Reports"
+                                    "text": "Alarms & Reports",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -2690,16 +2269,16 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 74.66666666666606, 445.0, 79.0, 20.0 ],
-                                    "text": "Over current:"
+                                    "text": "Overcurrent:"
                                 }
                             },
                             {
                                 "box": {
                                     "id": "obj-60",
-                                    "maxclass": "toggle",
+                                    "maxclass": "button",
                                     "numinlets": 1,
                                     "numoutlets": 1,
-                                    "outlettype": [ "int" ],
+                                    "outlettype": [ "bang" ],
                                     "parameter_enable": 0,
                                     "patching_rect": [ 205.66666666666652, 444.0, 24.0, 24.0 ]
                                 }
@@ -2720,10 +2299,10 @@
                                     "id": "obj-62",
                                     "maxclass": "newobj",
                                     "numinlets": 1,
-                                    "numoutlets": 2,
-                                    "outlettype": [ "int", "int" ],
+                                    "numoutlets": 1,
+                                    "outlettype": [ "int" ],
                                     "patching_rect": [ 151.66666666666652, 411.0, 73.0, 22.0 ],
-                                    "text": "unpack 0 0"
+                                    "text": "unpack 0"
                                 }
                             },
                             {
@@ -2733,7 +2312,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 484.6666666666665, 477.0, 156.0, 20.0 ],
-                                    "text": "Over current threshold:"
+                                    "text": "Overcurrent threshold:"
                                 }
                             },
                             {
@@ -2764,8 +2343,8 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 252.66666666666652, 317.0, 195.0, 20.0 ],
-                                    "text": "Set overcurrent detection threshold"
+                                    "patching_rect": [ 252.66666666666652, 317.0, 215.0, 20.0 ],
+                                    "text": "Set the overcurrent detection threshold"
                                 }
                             },
                             {
@@ -2803,13 +2382,14 @@
                             {
                                 "box": {
                                     "id": "obj-45",
-                                    "items": [ "No", "thermal", "warning", ",", "thermal", "waring", ",", "thermal", "shutdown" ],
+                                    "items": [ "Normal", ",", "Warning", ",", "Bridge", "shutdown" ],
                                     "maxclass": "umenu",
                                     "numinlets": 1,
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 511.0000000000001, 262.0, 145.0, 22.0 ]
+                                    "patching_rect": [ 511.0000000000001, 262.0, 145.0, 22.0 ],
+                                    "varname": "swap__thermal_status"
                                 }
                             },
                             {
@@ -2820,7 +2400,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 35.0, 90.0, 665.0, 20.0 ],
-                                    "text": "UVLO (Undervoltage Lockout)"
+                                    "text": "UVLO (Undervoltage Lockout)",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -2831,7 +2412,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 62.0, 112.0, 192.0, 33.0 ],
-                                    "text": "Report UVLO state automatically when the state changed."
+                                    "text": "Report the UVLO state automatically when it changes."
                                 }
                             },
                             {
@@ -2841,7 +2422,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 253.0, 130.0, 150.0, 20.0 ],
-                                    "text": "get the current state"
+                                    "text": "Get the current state"
                                 }
                             },
                             {
@@ -2917,7 +2498,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 35.0, 117.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 35.0, 117.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableUvloReport__1"
                                 }
                             },
                             {
@@ -2939,7 +2521,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 34.666666666666515, 293.0, 665.0, 20.0 ],
-                                    "text": "Overcurrent detection"
+                                    "text": "Overcurrent detection",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -2950,7 +2533,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 35.0, 189.0, 665.0, 20.0 ],
-                                    "text": "Thermal warning and thermal shutdown"
+                                    "text": "Thermal warning and thermal shutdown",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -2982,7 +2566,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 326.6666666666665, 455.0, 156.0, 20.0 ],
-                                    "text": "Over current threshold [mA]"
+                                    "text": "Overcurrent threshold [mA]"
                                 }
                             },
                             {
@@ -2992,8 +2576,9 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "float" ],
-                                    "patching_rect": [ 274.6666666666665, 426.0, 40.0, 22.0 ],
-                                    "text": "* 375."
+                                    "patching_rect": [ 274.6666666666665, 426.0, 47.0, 22.0 ],
+                                    "text": "* 375.",
+                                    "varname": "swap__overcurrent_calc"
                                 }
                             },
                             {
@@ -3003,7 +2588,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 302.6666666666665, 339.0, 33.0, 20.0 ],
-                                    "text": "0-15"
+                                    "text": "0-15",
+                                    "varname": "swap__overcurrent_range"
                                 }
                             },
                             {
@@ -3016,7 +2602,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 252.66666666666652, 339.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 252.66666666666652, 339.0, 50.0, 22.0 ],
+                                    "varname": "arg__setOverCurrentThreshold__1"
                                 }
                             },
                             {
@@ -3038,7 +2625,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 34.666666666666515, 315.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 34.666666666666515, 315.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableOverCurrentReport__1"
                                 }
                             },
                             {
@@ -3060,7 +2648,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 35.0, 211.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 35.0, 211.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableThermalStatusReport__1"
                                 }
                             },
                             {
@@ -3105,9 +2694,47 @@
                                     "patching_rect": [ 34.666666666666515, 410.0, 79.0, 22.0 ],
                                     "text": "s toSTEP800"
                                 }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-113",
+                                    "maxclass": "textbutton",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "", "", "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 886.5, 4.5, 113.25, 29.0 ],
+                                    "text": "Open Guide",
+                                    "texton": "Open Guide",
+                                    "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
+                                    "underline": 1,
+                                    "usetextovercolor": 1,
+                                    "varname": "link__Alarms"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "hidden": 1,
+                                    "id": "obj-114",
+                                    "linecount": 4,
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 806.75, 48.0, 193.0, 62.0 ],
+                                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/guides/alarms-and-protection/",
+                                    "varname": "link__Alarms_url"
+                                }
                             }
                         ],
                         "lines": [
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-114", 0 ],
+                                    "hidden": 1,
+                                    "source": [ "obj-113", 0 ]
+                                }
+                            },
                             {
                                 "patchline": {
                                     "destination": [ "obj-36", 0 ],
@@ -3281,12 +2908,14 @@
                             {
                                 "patchline": {
                                     "destination": [ "obj-60", 0 ],
-                                    "source": [ "obj-62", 1 ]
+                                    "order": 0,
+                                    "source": [ "obj-62", 0 ]
                                 }
                             },
                             {
                                 "patchline": {
                                     "destination": [ "obj-61", 0 ],
+                                    "order": 1,
                                     "source": [ "obj-62", 0 ]
                                 }
                             },
@@ -3312,6 +2941,12 @@
                                 "patchline": {
                                     "destination": [ "obj-67", 0 ],
                                     "source": [ "obj-66", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-80", 0 ],
+                                    "source": [ "obj-67", 0 ]
                                 }
                             },
                             {
@@ -3402,8 +3037,8 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 4,
+                            "minor": 2,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -3431,7 +3066,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 46.0, 29.0, 182.0, 23.0 ],
-                                    "text": "Speed Profile"
+                                    "text": "Speed Profile",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -3565,7 +3201,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 455.0, 248.0, 227.0, 20.0 ],
-                                    "text": "Set 3 values in one messeage"
+                                    "text": "Set 3 values in one message",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -3575,7 +3212,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 158.0, 411.0, 150.0, 20.0 ],
-                                    "text": "14.55 - 59590 [step/s/s]"
+                                    "text": "14.55 - 59575 [step/s/s]",
+                                    "varname": "text__dec_range"
                                 }
                             },
                             {
@@ -3593,13 +3231,14 @@
                                     "format": 6,
                                     "id": "obj-37",
                                     "maxclass": "flonum",
-                                    "maximum": 59590.0,
+                                    "maximum": 59575.0,
                                     "minimum": 14.55,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 158.0, 431.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 158.0, 431.0, 50.0, 22.0 ],
+                                    "varname": "arg__setDec__1"
                                 }
                             },
                             {
@@ -3652,7 +3291,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 158.0, 293.0, 150.0, 20.0 ],
-                                    "text": "14.55 - 59590 [step/s/s]"
+                                    "text": "14.55 - 59575 [step/s/s]"
                                 }
                             },
                             {
@@ -3670,13 +3309,14 @@
                                     "format": 6,
                                     "id": "obj-24",
                                     "maxclass": "flonum",
-                                    "maximum": 59590.0,
+                                    "maximum": 59575.0,
                                     "minimum": 14.55,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 158.0, 313.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 158.0, 313.0, 50.0, 22.0 ],
+                                    "varname": "arg__setAcc__1"
                                 }
                             },
                             {
@@ -3763,7 +3403,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 160.0, 200.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 160.0, 200.0, 50.0, 22.0 ],
+                                    "varname": "arg__setMaxSpeed__1"
                                 }
                             },
                             {
@@ -3844,11 +3485,12 @@
                             {
                                 "box": {
                                     "id": "obj-49",
+                                    "linecount": 2,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 386.0, 300.0, 115.0, 20.0 ],
-                                    "text": "get a current setting"
+                                    "text": "Get the current setting"
                                 }
                             },
                             {
@@ -3965,7 +3607,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 734.0, 329.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 734.0, 329.0, 50.0, 22.0 ],
+                                    "varname": "arg__setSpeedProfile__3"
                                 }
                             },
                             {
@@ -3973,13 +3616,14 @@
                                     "format": 6,
                                     "id": "obj-21",
                                     "maxclass": "flonum",
-                                    "maximum": 59590.0,
+                                    "maximum": 59575.0,
                                     "minimum": 14.55,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 707.0, 298.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 707.0, 298.0, 50.0, 22.0 ],
+                                    "varname": "arg__setSpeedProfile__2"
                                 }
                             },
                             {
@@ -3987,24 +3631,25 @@
                                     "format": 6,
                                     "id": "obj-19",
                                     "maxclass": "flonum",
-                                    "maximum": 59590.0,
+                                    "maximum": 59575.0,
                                     "minimum": 14.55,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 685.0, 270.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 685.0, 270.0, 50.0, 22.0 ],
+                                    "varname": "arg__setSpeedProfile__1"
                                 }
                             },
                             {
                                 "box": {
                                     "id": "obj-17",
-                                    "linecount": 3,
+                                    "linecount": 5,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 46.0, 58.0, 306.0, 48.0 ],
-                                    "text": "The speed profile defines acceleration, deceleration, and maximum speed for motions. These values afftects all motions."
+                                    "text": "The speed profile defines the acceleration, deceleration, and maximum speed for motions. These values affect all motions.\nAcc and dec can be changed only while the motor is stopped (MotorNotStopped)."
                                 }
                             },
                             {
@@ -4246,13 +3891,13 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 4,
+                            "minor": 2,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 0.0, 26.0, 1013.0, 801.0 ],
+                        "rect": [ 0.0, 26.0, 1019.0, 775.0 ],
                         "showontab": 2,
                         "boxes": [
                             {
@@ -4263,7 +3908,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 712.0, 378.0, 210.0, 33.0 ],
-                                    "text": "Give enough value HoldKval or HoldTval to keep a hanged load."
+                                    "text": "Set KVAL_HOLD high enough to hold a hanging load.",
+                                    "varname": "text__hold_hint"
                                 }
                             },
                             {
@@ -4274,7 +3920,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 414.0, 540.0, 353.0, 47.0 ],
-                                    "text": "Sets the transitional duration during enabling/disabling the brake.\nYou don't need to adjust this value for most of brakes which designed for stepper motors."
+                                    "text": "Sets the transition duration when enabling/disabling the brake.\nYou don't need to adjust this value for most brakes designed for stepper motors."
                                 }
                             },
                             {
@@ -4295,7 +3941,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 414.0, 374.0, 277.0, 47.0 ],
-                                    "text": "During the electrmagnetic brake mode, HiZ commands will cause brake engaging. So the hanged load will be hold."
+                                    "text": "While the electromagnetic brake is enabled, the HiZ commands engage the brake, so a hanging load is held."
                                 }
                             },
                             {
@@ -4306,7 +3952,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 128.0, 631.0, 165.0, 33.0 ],
-                                    "text": "Caution :\nA hanged load may fall down!",
+                                    "text": "Caution:\nA hanging load may fall!",
                                     "textcolor": [ 1.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
@@ -4317,8 +3963,8 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 128.0, 582.0, 189.0, 47.0 ],
-                                    "text": "Make the motor shaft free.\n= Releases motor excitation and keep EM brake in release state."
+                                    "patching_rect": [ 128.0, 582.0, 191.0, 47.0 ],
+                                    "text": "Makes the motor shaft free.\n= Releases the motor excitation and keeps the EM brake released."
                                 }
                             },
                             {
@@ -4345,12 +3991,12 @@
                             {
                                 "box": {
                                     "id": "obj-75",
-                                    "linecount": 2,
+                                    "linecount": 4,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 152.0, 523.0, 236.0, 33.0 ],
-                                    "text": "You cannot send motor motion commands when the motor is not excited."
+                                    "patching_rect": [ 152.0, 517.0, 253.0, 60.0 ],
+                                    "text": "While the brake is engaged, motion commands are rejected (BrakeEngaged). After /free, a motion command excites the motor again."
                                 }
                             },
                             {
@@ -4367,11 +4013,12 @@
                             {
                                 "box": {
                                     "id": "obj-67",
+                                    "linecount": 3,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 44.0, 382.0, 267.0, 20.0 ],
-                                    "text": "Enables / disables electromagnetic brake mode. "
+                                    "patching_rect": [ 50.25, 364.0, 314.0, 47.0 ],
+                                    "text": "Enables / disables the electromagnetic brake mode.\nIt can be changed only in HiZ state. /activate and /free need the brake to be enabled."
                                 }
                             },
                             {
@@ -4391,13 +4038,14 @@
                                     "format": 6,
                                     "id": "obj-33",
                                     "maxclass": "flonum",
-                                    "maximum": 10000.0,
+                                    "maximum": 65535.0,
                                     "minimum": 0.0,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 418.0, 590.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 418.0, 590.0, 50.0, 22.0 ],
+                                    "varname": "arg__setBrakeTransitionDuration__1"
                                 }
                             },
                             {
@@ -4438,11 +4086,14 @@
                                     "format": 6,
                                     "id": "obj-39",
                                     "maxclass": "flonum",
+                                    "maximum": 15625.0,
+                                    "minimum": -15625.0,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 637.0, 425.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 637.0, 425.0, 50.0, 22.0 ],
+                                    "varname": "arg__run__1"
                                 }
                             },
                             {
@@ -4587,7 +4238,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 838.0, 427.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 838.0, 427.0, 50.0, 22.0 ],
+                                    "varname": "arg__setHoldKval__1"
                                 }
                             },
                             {
@@ -4609,7 +4261,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 21.0, 380.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 21.0, 380.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableElectromagnetBrake__1"
                                 }
                             },
                             {
@@ -4631,7 +4284,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 51.75, 458.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 51.75, 458.0, 24.0, 24.0 ],
+                                    "varname": "arg__activate__1"
                                 }
                             },
                             {
@@ -4665,7 +4319,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 21.0, 338.0, 928.0, 22.0 ],
-                                    "text": "Electromagnet Brake (option PCB)"
+                                    "text": "Electromagnetic brake (optional PCB)",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -4678,7 +4333,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 21.0, 30.0, 193.0, 22.0 ],
-                                    "text": "Stop and HiZ"
+                                    "text": "Stop and HiZ",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -4881,7 +4537,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 250.0, 247.0, 248.0, 20.0 ],
-                                    "text": "These commands disable servo mode."
+                                    "text": "These commands disable the servo mode."
                                 }
                             },
                             {
@@ -4892,7 +4548,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 738.0, 59.0, 225.0, 33.0 ],
-                                    "text": "Report HiZ state automatically when the state changed."
+                                    "text": "Report the HiZ state automatically when it changes."
                                 }
                             },
                             {
@@ -4913,7 +4569,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 712.0, 59.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 712.0, 59.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableHizReport__1"
                                 }
                             },
                             {
@@ -4935,7 +4592,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 21.0, 170.0, 117.0, 47.0 ],
-                                    "text": "Stop: Keep bridges enable (hold the motor)"
+                                    "text": "Stop: keep the bridges enabled (hold the motor)"
                                 }
                             },
                             {
@@ -4978,7 +4635,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 335.0, 82.0, 164.0, 20.0 ],
-                                    "text": "soft: decelerate the motor."
+                                    "text": "Soft: decelerate the motor."
                                 }
                             },
                             {
@@ -4988,7 +4645,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 147.0, 82.0, 164.0, 20.0 ],
-                                    "text": "hard: immediate motor stop."
+                                    "text": "Hard: immediate motor stop."
                                 }
                             },
                             {
@@ -5032,7 +4689,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 21.0, 114.0, 150.0, 33.0 ],
-                                    "text": "HiZ: Then disabled bridges (no torque)"
+                                    "text": "HiZ: disable the bridges (no torque)"
                                 }
                             },
                             {
@@ -5077,6 +4734,68 @@
                                     "patching_rect": [ 593.5, 70.0, 91.0, 22.0 ],
                                     "text": "r fromSTEP800"
                                 }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-105",
+                                    "maxclass": "textbutton",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "", "", "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 886.5, 4.5, 113.25, 29.0 ],
+                                    "text": "Motion Guide",
+                                    "texton": "Motion Guide",
+                                    "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
+                                    "underline": 1,
+                                    "usetextovercolor": 1,
+                                    "varname": "link__StopHiZ_motion"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "hidden": 1,
+                                    "id": "obj-106",
+                                    "linecount": 2,
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 313.0, 10.0, 507.0, 35.0 ],
+                                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/guides/speed-profile-and-motions/",
+                                    "varname": "link__StopHiZ_motion_url"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-107",
+                                    "maxclass": "textbutton",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "", "", "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 769.25, 4.5, 113.25, 29.0 ],
+                                    "text": "Brake Guide",
+                                    "texton": "Brake Guide",
+                                    "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
+                                    "underline": 1,
+                                    "usetextovercolor": 1,
+                                    "varname": "link__StopHiZ_brake"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "hidden": 1,
+                                    "id": "obj-108",
+                                    "linecount": 2,
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 323.5, 23.5, 486.0, 35.0 ],
+                                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/guides/electromagnetic-brake/",
+                                    "varname": "link__StopHiZ_brake_url"
+                                }
                             }
                         ],
                         "lines": [
@@ -5096,6 +4815,20 @@
                                 "patchline": {
                                     "destination": [ "obj-14", 0 ],
                                     "source": [ "obj-10", 1 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-106", 0 ],
+                                    "hidden": 1,
+                                    "source": [ "obj-105", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-108", 0 ],
+                                    "hidden": 1,
+                                    "source": [ "obj-107", 0 ]
                                 }
                             },
                             {
@@ -5354,13 +5087,13 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 4,
+                            "minor": 2,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 0.0, 26.0, 1013.0, 801.0 ],
+                        "rect": [ 0.0, 26.0, 1019.0, 775.0 ],
                         "showontab": 2,
                         "boxes": [
                             {
@@ -5372,7 +5105,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 30.0, 567.0, 244.0, 20.0 ],
-                                    "text": "Reports (See also \"Alarm\" tab)"
+                                    "text": "Reports (see also the \"Alarms\" tab)",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -5393,7 +5127,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 30.0, 330.0, 883.6666666666665, 20.0 ],
-                                    "text": "Positioning commands"
+                                    "text": "Positioning commands",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -5405,7 +5140,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 35.0, 69.0, 244.0, 20.0 ],
-                                    "text": "Constant speed commands"
+                                    "text": "Constant speed commands",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -5418,7 +5154,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 35.0, 30.0, 193.0, 22.0 ],
-                                    "text": "Motion commands"
+                                    "text": "Motion commands",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -5462,7 +5199,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 148.0, 251.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 176.0, 261.0, 50.0, 22.0 ],
+                                    "varname": "arg__runRaw__1"
                                 }
                             },
                             {
@@ -5472,7 +5210,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 148.0, 284.0, 80.0, 22.0 ],
+                                    "patching_rect": [ 176.0, 294.0, 80.0, 22.0 ],
                                     "text": "/runRaw 1 $1"
                                 }
                             },
@@ -5484,7 +5222,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 70.0, 669.0, 224.0, 33.0 ],
-                                    "text": "Report the current motor state automatically when the state changed."
+                                    "text": "Report the current motor status automatically when it changes."
                                 }
                             },
                             {
@@ -5495,7 +5233,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 56.5, 589.0, 223.0, 33.0 ],
-                                    "text": "Report BUSY state automatically when the state changed."
+                                    "text": "Report the BUSY state automatically when it changes."
                                 }
                             },
                             {
@@ -5504,7 +5242,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 534.6666666666665, 129.0, 44.0, 20.0 ],
+                                    "patching_rect": [ 534.6666666666665, 150.0, 44.0, 20.0 ],
                                     "text": "BUSY:"
                                 }
                             },
@@ -5514,7 +5252,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 621.1666666666665, 157.0, 150.0, 20.0 ],
+                                    "patching_rect": [ 621.1666666666665, 178.0, 150.0, 20.0 ],
                                     "text": "current motor status:"
                                 }
                             },
@@ -5527,7 +5265,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 739.9999999999998, 157.0, 124.33333333333337, 22.0 ]
+                                    "patching_rect": [ 739.9999999999998, 178.0, 124.33333333333337, 22.0 ]
                                 }
                             },
                             {
@@ -5538,7 +5276,7 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 713.6666666666666, 128.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 713.6666666666666, 149.0, 50.0, 22.0 ]
                                 }
                             },
                             {
@@ -5549,7 +5287,7 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 659.6666666666666, 128.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 659.6666666666666, 149.0, 50.0, 22.0 ]
                                 }
                             },
                             {
@@ -5559,7 +5297,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "int", "int" ],
-                                    "patching_rect": [ 659.6666666666666, 100.0, 73.0, 22.0 ],
+                                    "patching_rect": [ 659.6666666666666, 121.0, 73.0, 22.0 ],
                                     "text": "unpack 0 0"
                                 }
                             },
@@ -5571,7 +5309,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 44.0, 669.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 44.0, 669.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableMotorStatusReport__1"
                                 }
                             },
                             {
@@ -5604,7 +5343,7 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 633.6666666666666, 128.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 633.6666666666666, 149.0, 24.0, 24.0 ]
                                 }
                             },
                             {
@@ -5615,7 +5354,7 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 579.6666666666666, 128.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 579.6666666666666, 149.0, 50.0, 22.0 ]
                                 }
                             },
                             {
@@ -5625,7 +5364,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "int", "int" ],
-                                    "patching_rect": [ 579.6666666666666, 100.0, 73.0, 22.0 ],
+                                    "patching_rect": [ 579.6666666666666, 121.0, 73.0, 22.0 ],
                                     "text": "unpack 0 0"
                                 }
                             },
@@ -5635,7 +5374,7 @@
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 30.0, 759.0, 79.0, 22.0 ],
+                                    "patching_rect": [ 30.0, 751.0, 79.0, 22.0 ],
                                     "text": "s toSTEP800"
                                 }
                             },
@@ -5647,7 +5386,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 30.0, 589.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 30.0, 589.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableBusyReport__1"
                                 }
                             },
                             {
@@ -5657,7 +5397,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 219.0, 524.0, 150.0, 20.0 ],
-                                    "text": "STOP all motions"
+                                    "text": "Stop all motions"
                                 }
                             },
                             {
@@ -5678,7 +5418,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 452.6666666666665, 583.0, 279.0, 20.0 ],
-                                    "text": "/goToDir command can(must) specify the direction."
+                                    "text": "With /goToDir, you must specify the direction."
                                 }
                             },
                             {
@@ -5718,11 +5458,14 @@
                                 "box": {
                                     "id": "obj-59",
                                     "maxclass": "number",
+                                    "maximum": 2097151,
+                                    "minimum": -2097152,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 632.5, 625.0, 71.0, 22.0 ]
+                                    "patching_rect": [ 632.5, 625.0, 71.0, 22.0 ],
+                                    "varname": "arg__goToDir__2"
                                 }
                             },
                             {
@@ -5775,7 +5518,8 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 550.1666666666665, 625.0, 75.0, 22.0 ]
+                                    "patching_rect": [ 550.1666666666665, 625.0, 75.0, 22.0 ],
+                                    "varname": "arg__goToDir__1"
                                 }
                             },
                             {
@@ -5806,7 +5550,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 536.6666666666665, 544.0, 150.0, 20.0 ],
-                                    "text": "/goTo [motorID] [postion]"
+                                    "text": "/goTo [motorID] [position]"
                                 }
                             },
                             {
@@ -5828,7 +5572,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 452.6666666666665, 355.0, 461.0, 127.0 ],
-                                    "text": "/goTo command produces a motion to the target absolute position through the shortest path. Shortest path? The smallest(-2,097,152) and the largest(2,097,151) absolute positions are next door for the driver chip. So the motion which from the extremely small postion to the exteremely large position could be unexpected motion (I don't think that happen often, though.)\n\nThe GoTo command keeps the BUSY flag low until the target position is reached.\nThis command can be given only when the previous motion command has been completed (BUSY flag released)."
+                                    "text": "The /goTo command produces a motion to the target absolute position through the shortest path. Shortest path? The smallest (-2,097,152) and the largest (2,097,151) absolute positions are next to each other for the driver IC. So a motion from an extremely small position to an extremely large position could be unexpected (although this should not happen often).\n\nThe /goTo command keeps the BUSY flag low until the target position is reached.\nIf the motor is busy, the board holds the command and executes it when the driver can accept it."
                                 }
                             },
                             {
@@ -5839,7 +5583,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 139.0, 448.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 139.0, 448.0, 50.0, 22.0 ],
+                                    "varname": "arg__move__1"
                                 }
                             },
                             {
@@ -5913,18 +5658,18 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 30.0, 355.0, 415.0, 60.0 ],
-                                    "text": "/move command produce a motion of specified steps.\nThis command keeps the BUSY flag low until the target number of steps is performed. \nThis command can only be performed when the motor is stopped."
+                                    "text": "The /move command produces a motion of the specified number of steps.\nThis command keeps the BUSY flag low until the target number of steps is performed.\nThis command can be performed only when the motor is stopped."
                                 }
                             },
                             {
                                 "box": {
                                     "id": "obj-23",
-                                    "linecount": 4,
+                                    "linecount": 5,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 35.0, 90.0, 457.0, 60.0 ],
-                                    "text": "/run produces a motion at a specified speed. The speed value shoud be lower than the max speed which specified in /setSpeedProfile command.\nThis command keeps the BUSY flag low until the target speed is reached.\nThis command can be given anytime and is immediately executed."
+                                    "patching_rect": [ 35.0, 90.0, 459.0, 74.0 ],
+                                    "text": "The /run command produces a motion at a specified speed. The speed value should be lower than the max speed specified with the /setSpeedProfile command.\nThis command keeps the BUSY flag low until the target speed is reached.\nThis command can be given at any time and is executed immediately, except in the servo mode, while the brake is engaged, or toward a direction prohibited by a switch."
                                 }
                             },
                             {
@@ -5933,7 +5678,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 64.0, 156.0, 55.0, 20.0 ],
+                                    "patching_rect": [ 91.0, 179.0, 55.0, 20.0 ],
                                     "text": "motor ID"
                                 }
                             },
@@ -5943,7 +5688,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 137.0, 156.0, 41.0, 20.0 ],
+                                    "patching_rect": [ 175.0, 179.0, 41.0, 20.0 ],
                                     "text": "speed"
                                 }
                             },
@@ -5952,11 +5697,14 @@
                                     "format": 6,
                                     "id": "obj-15",
                                     "maxclass": "flonum",
+                                    "maximum": 15625.0,
+                                    "minimum": -15625.0,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 137.0, 178.0, 66.0, 22.0 ]
+                                    "patching_rect": [ 177.0, 201.0, 66.0, 22.0 ],
+                                    "varname": "arg__run__1"
                                 }
                             },
                             {
@@ -5965,7 +5713,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 127.0, 222.0, 150.0, 20.0 ],
+                                    "patching_rect": [ 155.0, 232.0, 150.0, 20.0 ],
                                     "text": "/run [motorID] [speed]"
                                 }
                             },
@@ -5976,7 +5724,7 @@
                                     "numinlets": 3,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 53.0, 222.0, 75.0, 22.0 ],
+                                    "patching_rect": [ 81.0, 232.0, 75.0, 22.0 ],
                                     "text": "pak /run 1 0."
                                 }
                             },
@@ -5986,7 +5734,7 @@
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 53.0, 284.0, 79.0, 22.0 ],
+                                    "patching_rect": [ 81.0, 294.0, 79.0, 22.0 ],
                                     "text": "s toSTEP800"
                                 }
                             },
@@ -5996,7 +5744,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 584.0, 186.0, 55.0, 20.0 ],
+                                    "patching_rect": [ 584.0, 207.0, 55.0, 20.0 ],
                                     "text": "motor ID"
                                 }
                             },
@@ -6008,7 +5756,7 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 584.0, 208.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 584.0, 229.0, 50.0, 22.0 ]
                                 }
                             },
                             {
@@ -6020,7 +5768,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 64.0, 178.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 93.0, 201.0, 50.0, 22.0 ]
                                 }
                             },
                             {
@@ -6030,7 +5778,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 4,
                                     "outlettype": [ "int", "float", "float", "float" ],
-                                    "patching_rect": [ 515.0, 157.0, 97.0, 22.0 ],
+                                    "patching_rect": [ 515.0, 178.0, 97.0, 22.0 ],
                                     "text": "unpack 0 0. 0. 0."
                                 }
                             },
@@ -6041,7 +5789,7 @@
                                     "numinlets": 4,
                                     "numoutlets": 4,
                                     "outlettype": [ "", "", "", "" ],
-                                    "patching_rect": [ 515.0, 69.0, 213.0, 22.0 ],
+                                    "patching_rect": [ 515.0, 90.0, 213.0, 22.0 ],
                                     "text": "route /speedProfile /busy /motorStatus"
                                 }
                             },
@@ -6062,7 +5810,7 @@
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 515.0, 281.0, 79.0, 22.0 ],
+                                    "patching_rect": [ 515.0, 302.0, 79.0, 22.0 ],
                                     "text": "s toSTEP800"
                                 }
                             },
@@ -6072,7 +5820,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 710.5, 281.0, 115.0, 20.0 ],
+                                    "patching_rect": [ 710.5, 302.0, 115.0, 20.0 ],
                                     "text": "get a current setting"
                                 }
                             },
@@ -6083,7 +5831,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 601.5, 281.0, 107.0, 22.0 ],
+                                    "patching_rect": [ 601.5, 302.0, 107.0, 22.0 ],
                                     "text": "/getSpeedProfile 1"
                                 }
                             },
@@ -6093,7 +5841,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 536.75, 208.0, 35.0, 20.0 ],
+                                    "patching_rect": [ 536.75, 229.0, 35.0, 20.0 ],
                                     "text": "send"
                                 }
                             },
@@ -6105,7 +5853,7 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 514.75, 206.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 514.75, 227.0, 24.0, 24.0 ]
                                 }
                             },
                             {
@@ -6115,7 +5863,7 @@
                                     "numinlets": 5,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 515.0, 251.0, 295.0, 22.0 ],
+                                    "patching_rect": [ 515.0, 272.0, 295.0, 22.0 ],
                                     "text": "pack /setSpeedProfile 255 200. 200. 600."
                                 }
                             },
@@ -6125,7 +5873,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 791.0, 186.0, 74.0, 20.0 ],
+                                    "patching_rect": [ 791.0, 207.0, 74.0, 20.0 ],
                                     "text": "max speed"
                                 }
                             },
@@ -6135,7 +5883,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 802.5, 232.0, 57.0, 20.0 ],
+                                    "patching_rect": [ 802.5, 253.0, 57.0, 20.0 ],
                                     "text": "[step/s]"
                                 }
                             },
@@ -6145,7 +5893,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 722.0, 186.0, 74.0, 20.0 ],
+                                    "patching_rect": [ 722.0, 207.0, 74.0, 20.0 ],
                                     "text": "deceleration"
                                 }
                             },
@@ -6155,7 +5903,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 733.5, 232.0, 57.0, 20.0 ],
+                                    "patching_rect": [ 733.5, 253.0, 57.0, 20.0 ],
                                     "text": "[step/s/s]"
                                 }
                             },
@@ -6165,7 +5913,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 663.0, 232.0, 57.0, 20.0 ],
+                                    "patching_rect": [ 663.0, 253.0, 57.0, 20.0 ],
                                     "text": "[step/s/s]"
                                 }
                             },
@@ -6175,7 +5923,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 653.0, 186.0, 73.0, 20.0 ],
+                                    "patching_rect": [ 653.0, 207.0, 73.0, 20.0 ],
                                     "text": "acceleration"
                                 }
                             },
@@ -6190,7 +5938,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 791.0, 208.0, 52.0, 22.0 ]
+                                    "patching_rect": [ 791.0, 229.0, 52.0, 22.0 ],
+                                    "varname": "arg__setSpeedProfile__3"
                                 }
                             },
                             {
@@ -6198,13 +5947,14 @@
                                     "format": 6,
                                     "id": "obj-21",
                                     "maxclass": "flonum",
-                                    "maximum": 59590.0,
+                                    "maximum": 59575.0,
                                     "minimum": 14.55,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 722.0, 208.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 722.0, 229.0, 50.0, 22.0 ],
+                                    "varname": "arg__setSpeedProfile__2"
                                 }
                             },
                             {
@@ -6212,23 +5962,56 @@
                                     "format": 6,
                                     "id": "obj-19",
                                     "maxclass": "flonum",
-                                    "maximum": 59590.0,
+                                    "maximum": 59575.0,
                                     "minimum": 14.55,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 653.0, 208.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 653.0, 229.0, 50.0, 22.0 ],
+                                    "varname": "arg__setSpeedProfile__1"
                                 }
                             },
                             {
                                 "box": {
                                     "id": "obj-17",
+                                    "linecount": 3,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 617.0, 37.0, 284.0, 20.0 ],
-                                    "text": "A speed profile will affect most motion commands."
+                                    "patching_rect": [ 617.0, 37.0, 289.0, 47.0 ],
+                                    "text": "The speed profile affects most motion commands.\nAcc and dec can be changed only while the motor is stopped (MotorNotStopped)."
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-106",
+                                    "maxclass": "textbutton",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "", "", "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 886.5, 4.5, 113.25, 29.0 ],
+                                    "text": "Open Guide",
+                                    "texton": "Open Guide",
+                                    "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
+                                    "underline": 1,
+                                    "usetextovercolor": 1,
+                                    "varname": "link__Motion"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "hidden": 1,
+                                    "id": "obj-107",
+                                    "linecount": 3,
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 498.0, -5.5, 399.0, 49.0 ],
+                                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/guides/speed-profile-and-motions/",
+                                    "varname": "link__Motion_url"
                                 }
                             }
                         ],
@@ -6243,6 +6026,13 @@
                                 "patchline": {
                                     "destination": [ "obj-9", 0 ],
                                     "source": [ "obj-10", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-107", 0 ],
+                                    "hidden": 1,
+                                    "source": [ "obj-106", 0 ]
                                 }
                             },
                             {
@@ -6507,25 +6297,15 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 4,
+                            "minor": 2,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 0.0, 26.0, 1013.0, 801.0 ],
+                        "rect": [ 0.0, 26.0, 1019.0, 775.0 ],
                         "showontab": 2,
                         "boxes": [
-                            {
-                                "box": {
-                                    "id": "obj-41",
-                                    "maxclass": "newobj",
-                                    "numinlets": 1,
-                                    "numoutlets": 0,
-                                    "patching_rect": [ 444.25, 423.0, 79.0, 22.0 ],
-                                    "text": "s toSTEP800"
-                                }
-                            },
                             {
                                 "box": {
                                     "id": "obj-58",
@@ -6533,7 +6313,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 796.25, 448.0, 90.0, 22.0 ],
+                                    "patching_rect": [ 811.25, 463.0, 90.0, 22.0 ],
                                     "text": "/getPositionList"
                                 }
                             },
@@ -6544,7 +6324,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 834.0, 368.0, 29.5, 22.0 ],
+                                    "patching_rect": [ 849.0, 383.0, 29.5, 22.0 ],
                                     "text": "0"
                                 }
                             },
@@ -6555,7 +6335,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 796.25, 368.0, 29.5, 22.0 ],
+                                    "patching_rect": [ 811.25, 383.0, 29.5, 22.0 ],
                                     "text": "30"
                                 }
                             },
@@ -6566,7 +6346,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 796.25, 413.0, 181.0, 22.0 ],
+                                    "patching_rect": [ 811.25, 428.0, 181.0, 22.0 ],
                                     "text": "/setPositionListReportInterval $1"
                                 }
                             },
@@ -6577,7 +6357,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 639.75, 376.0, 29.5, 22.0 ],
+                                    "patching_rect": [ 654.75, 391.0, 29.5, 22.0 ],
                                     "text": "0"
                                 }
                             },
@@ -6588,7 +6368,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 602.0, 376.0, 29.5, 22.0 ],
+                                    "patching_rect": [ 617.0, 391.0, 29.5, 22.0 ],
                                     "text": "30"
                                 }
                             },
@@ -6599,8 +6379,29 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 602.0, 413.0, 173.0, 22.0 ],
+                                    "patching_rect": [ 617.0, 428.0, 173.0, 22.0 ],
                                     "text": "/setPositionReportInterval 1 $1"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-41",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 444.25, 437.0, 79.0, 22.0 ],
+                                    "text": "s toSTEP800"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "dontreplace": 1,
+                                    "id": "obj-53",
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 609.0, 692.0, 172.0, 22.0 ]
                                 }
                             },
                             {
@@ -6643,7 +6444,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 35.25, 557.0, 393.0, 33.0 ],
-                                    "text": "This threshold speed value over which the step mode is automatically switched to full-step two-phase on."
+                                    "text": "Above this threshold speed, the step mode is automatically switched to full-step (two-phase on)."
                                 }
                             },
                             {
@@ -6654,7 +6455,7 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 655.0, 569.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 568.0, 561.0, 24.0, 24.0 ]
                                 }
                             },
                             {
@@ -6666,7 +6467,7 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 728.0, 569.0, 74.0, 22.0 ]
+                                    "patching_rect": [ 641.0, 561.0, 74.0, 22.0 ]
                                 }
                             },
                             {
@@ -6677,7 +6478,7 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 681.0, 569.0, 29.0, 22.0 ]
+                                    "patching_rect": [ 594.0, 561.0, 29.0, 22.0 ]
                                 }
                             },
                             {
@@ -6687,7 +6488,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "int", "float" ],
-                                    "patching_rect": [ 681.0, 545.0, 71.0, 22.0 ],
+                                    "patching_rect": [ 594.0, 537.0, 71.0, 22.0 ],
                                     "text": "unpack 0 0."
                                 }
                             },
@@ -6702,7 +6503,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 213.0, 595.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 213.0, 595.0, 50.0, 22.0 ],
+                                    "varname": "arg__setFullstepSpeed__1"
                                 }
                             },
                             {
@@ -6736,7 +6538,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 444.25, 82.5, 244.0, 20.0 ],
-                                    "text": "Position"
+                                    "text": "Position",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -6748,7 +6551,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 39.0, 222.0, 244.0, 20.0 ],
-                                    "text": "Microstepping mode"
+                                    "text": "Microstepping mode",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -6761,7 +6565,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 39.0, 30.0, 193.0, 22.0 ],
-                                    "text": "Position and microstepping"
+                                    "text": "Position and microstepping",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -6815,11 +6620,14 @@
                                 "box": {
                                     "id": "obj-11",
                                     "maxclass": "number",
+                                    "maximum": 2097151,
+                                    "minimum": -2097152,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 165.5, 462.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 165.5, 462.0, 50.0, 22.0 ],
+                                    "varname": "arg__goTo__1"
                                 }
                             },
                             {
@@ -6851,7 +6659,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 556.75, 250.0, 152.0, 20.0 ],
-                                    "text": "Set the ASB_POS register."
+                                    "text": "Set the ABS_POS register."
                                 }
                             },
                             {
@@ -6872,8 +6680,8 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 547.0, 283.0, 152.0, 47.0 ],
-                                    "text": "Reset ABS_POS register to zero. The zero position is also defined as HOME."
+                                    "patching_rect": [ 547.0, 283.0, 165.0, 47.0 ],
+                                    "text": "Reset the ABS_POS register to zero. The zero position is also defined as HOME."
                                 }
                             },
                             {
@@ -6891,11 +6699,14 @@
                                 "box": {
                                     "id": "obj-33",
                                     "maxclass": "number",
+                                    "maximum": 2097151,
+                                    "minimum": -2097152,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 462.0, 221.0, 72.0, 22.0 ]
+                                    "patching_rect": [ 462.0, 221.0, 72.0, 22.0 ],
+                                    "varname": "arg__setPosition__1"
                                 }
                             },
                             {
@@ -6906,7 +6717,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 534.25, 113.0, 152.0, 60.0 ],
-                                    "text": "Get the ABS_POS register, meaning to get the current motor absolute position."
+                                    "text": "Get the ABS_POS register, which is the current absolute position of the motor."
                                 }
                             },
                             {
@@ -6983,7 +6794,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 39.0, 244.0, 349.0, 33.0 ],
-                                    "text": "This command can specify the size of microstep. If we use 1/16 microstep mode, one revolution will be 200x16=3200steps."
+                                    "text": "This command sets the microstep size. In the 1/16 microstep mode, one revolution will be 200 x 16 = 3200 steps."
                                 }
                             },
                             {
@@ -7033,11 +6844,14 @@
                                 "box": {
                                     "id": "obj-14",
                                     "maxclass": "number",
+                                    "maximum": 7,
+                                    "minimum": 0,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 35.0, 306.0, 40.0, 22.0 ]
+                                    "patching_rect": [ 35.0, 306.0, 40.0, 22.0 ],
+                                    "varname": "arg__setMicrostepMode__1"
                                 }
                             },
                             {
@@ -7049,8 +6863,8 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 154.0, 370.0, 179.0, 37.0 ],
-                                    "text": "We should make the motor HiZ state in advance."
+                                    "patching_rect": [ 154.0, 370.0, 307.0, 37.0 ],
+                                    "text": "The motor must be in HiZ state in advance. Otherwise, /error/command MotorNotHiZ is returned."
                                 }
                             },
                             {
@@ -7137,7 +6951,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 39.0, 61.5, 359.0, 47.0 ],
-                                    "text": "By default STEP800 divides 1step into 128 microsteps. If you are using a motor with 200 steps per revolution, one revolution will be 200x128=25600 steps."
+                                    "text": "By default, STEP800 divides 1 step into 128 microsteps. If you are using a motor with 200 steps per revolution, one revolution will be 200 x 128 = 25600 steps."
                                 }
                             },
                             {
@@ -7294,11 +7108,11 @@
                                 "box": {
                                     "id": "obj-15",
                                     "maxclass": "newobj",
-                                    "numinlets": 4,
-                                    "numoutlets": 4,
-                                    "outlettype": [ "", "", "", "" ],
-                                    "patching_rect": [ 444.25, 496.0, 252.0, 22.0 ],
-                                    "text": "route /position /microstepMode /fullstepSpeed"
+                                    "numinlets": 5,
+                                    "numoutlets": 5,
+                                    "outlettype": [ "", "", "", "", "" ],
+                                    "patching_rect": [ 444.25, 496.0, 319.0, 22.0 ],
+                                    "text": "route /position /microstepMode /fullstepSpeed /positionList"
                                 }
                             },
                             {
@@ -7310,6 +7124,37 @@
                                     "outlettype": [ "" ],
                                     "patching_rect": [ 444.25, 472.0, 91.0, 22.0 ],
                                     "text": "r fromSTEP800"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-103",
+                                    "maxclass": "textbutton",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "", "", "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 886.5, 4.5, 113.25, 29.0 ],
+                                    "text": "Open Guide",
+                                    "texton": "Open Guide",
+                                    "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
+                                    "underline": 1,
+                                    "usetextovercolor": 1,
+                                    "varname": "link__Position"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "hidden": 1,
+                                    "id": "obj-104",
+                                    "linecount": 4,
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 805.25, 54.0, 193.0, 62.0 ],
+                                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/guides/homing-and-position/",
+                                    "varname": "link__Position_url"
                                 }
                             }
                         ],
@@ -7324,6 +7169,13 @@
                                 "patchline": {
                                     "destination": [ "obj-71", 0 ],
                                     "source": [ "obj-100", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-104", 0 ],
+                                    "hidden": 1,
+                                    "source": [ "obj-103", 0 ]
                                 }
                             },
                             {
@@ -7348,6 +7200,12 @@
                                 "patchline": {
                                     "destination": [ "obj-28", 0 ],
                                     "source": [ "obj-15", 1 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-53", 1 ],
+                                    "source": [ "obj-15", 3 ]
                                 }
                             },
                             {
@@ -7626,13 +7484,13 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 4,
+                            "minor": 2,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 0.0, 26.0, 1013.0, 801.0 ],
+                        "rect": [ 0.0, 26.0, 1019.0, 775.0 ],
                         "showontab": 2,
                         "boxes": [
                             {
@@ -7642,8 +7500,8 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 426.25, 726.0, 272.0, 33.0 ],
-                                    "text": "minSpeed defines releaseSw speed.\nnote: low speed optimization should be turned off"
+                                    "patching_rect": [ 443.25, 715.0, 276.0, 33.0 ],
+                                    "text": "minSpeed defines the /releaseSw speed.\nNote: low-speed optimization should be turned off."
                                 }
                             },
                             {
@@ -7653,7 +7511,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 495.0, 761.0, 93.0, 22.0 ],
+                                    "patching_rect": [ 512.5, 750.0, 93.0, 22.0 ],
                                     "text": "/getMinSpeed 1"
                                 }
                             },
@@ -7668,7 +7526,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 373.75, 734.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 391.25, 723.0, 50.0, 22.0 ],
+                                    "varname": "arg__setMinSpeed__1"
                                 }
                             },
                             {
@@ -7678,7 +7537,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 373.75, 761.0, 109.0, 22.0 ],
+                                    "patching_rect": [ 391.25, 750.0, 109.0, 22.0 ],
                                     "text": "/setMinSpeed 1 $1"
                                 }
                             },
@@ -7689,7 +7548,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 507.25, 41.0, 150.0, 20.0 ],
-                                    "text": "See also \"Sensor\" tab"
+                                    "text": "See also the \"Sensor\" tab"
                                 }
                             },
                             {
@@ -7699,8 +7558,9 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 756.25, 340.0, 257.0, 60.0 ],
-                                    "text": "Some commands are implemented to PowerSTEP01 with a MARK register. Bit not sure what we can do with it, maybe historical/obsolute commands."
+                                    "patching_rect": [ 756.25, 340.0, 258.0, 60.0 ],
+                                    "text": "Some commands are implemented in the L6470 with a MARK register. But we are not sure what to do with it; maybe they are historical/obsolete commands.",
+                                    "varname": "text__homing_mark_driver"
                                 }
                             },
                             {
@@ -7711,7 +7571,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 759.75, 198.0, 159.0, 33.0 ],
-                                    "text": "get ABS_POS which shows the current position"
+                                    "text": "Get ABS_POS, which shows the current position"
                                 }
                             },
                             {
@@ -7721,7 +7581,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 731.25, 178.0, 150.0, 20.0 ],
-                                    "text": "same as \"/goTo 1 0\""
+                                    "text": "Same as \"/goTo 1 0\""
                                 }
                             },
                             {
@@ -7830,7 +7690,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 663.0, 152.0, 350.25, 20.0 ],
-                                    "text": "ABS_POS & MARK"
+                                    "text": "ABS_POS & MARK",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -7873,7 +7734,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 574.75, 610.0, 320.0, 20.0 ],
-                                    "text": "Set & Get the time-out duration for /releseSw"
+                                    "text": "Set & get the timeout duration for /releaseSw"
                                 }
                             },
                             {
@@ -7893,7 +7754,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 560.0, 467.0, 320.0, 20.0 ],
-                                    "text": "Set & Get the time-out duration for /goUntil"
+                                    "text": "Set & get the timeout duration for /goUntil"
                                 }
                             },
                             {
@@ -7949,7 +7810,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 40.0, 584.0, 616.25, 20.0 ],
-                                    "text": "/releaseSw"
+                                    "text": "/releaseSw",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -7971,7 +7833,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 40.0, 416.0, 616.25, 20.0 ],
-                                    "text": "/goUntil"
+                                    "text": "/goUntil",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -7981,7 +7844,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 19.0, 390.0, 497.0, 20.0 ],
-                                    "text": "\"/homing\" = \"/goUnitl\" + \"/releaseSw\". Let's see insides of these commands."
+                                    "text": "\"/homing\" = \"/goUntil\" + \"/releaseSw\". Let's look inside these commands."
                                 }
                             },
                             {
@@ -7993,73 +7856,80 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 19.0, 368.0, 730.6666666666665, 20.0 ],
-                                    "text": "Homing procedure"
+                                    "text": "Homing procedure",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 0.870588235294118, 0.870588235294118, 0.870588235294118, 1.0 ],
+                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-172",
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 166.0, 307.0, 166.0, 20.0 ],
-                                    "text": "Get the current homing state"
+                                    "text": "Get the current homing state",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 0.870588235294118, 0.870588235294118, 0.870588235294118, 1.0 ],
+                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-171",
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 201.0, 135.0, 101.0, 20.0 ],
-                                    "text": "Homing Speed"
+                                    "text": "Homing Speed",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 0.870588235294118, 0.870588235294118, 0.870588235294118, 1.0 ],
+                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-170",
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 39.0, 135.0, 101.0, 20.0 ],
-                                    "text": "Homing Direction"
+                                    "text": "Homing Direction",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 0.870588235294118, 0.870588235294118, 0.870588235294118, 1.0 ],
+                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-169",
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 446.75, 143.0, 101.0, 20.0 ],
-                                    "text": "Homing Status"
+                                    "text": "Homing Status",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 0.870588235294118, 0.870588235294118, 0.870588235294118, 1.0 ],
+                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-168",
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 531.75, 254.0, 101.0, 20.0 ],
-                                    "text": "Homing Speed"
+                                    "text": "Homing Speed",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 0.870588235294118, 0.870588235294118, 0.870588235294118, 1.0 ],
+                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-167",
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 373.75, 254.0, 101.0, 20.0 ],
-                                    "text": "Homing Direction"
+                                    "text": "Homing Direction",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -8215,7 +8085,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 71.0, 66.0, 251.0, 33.0 ],
-                                    "text": "Start a homing prcedure with pre-detamined direction and speed."
+                                    "text": "Start a homing procedure with a predetermined direction and speed."
                                 }
                             },
                             {
@@ -8225,8 +8095,8 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 165.0, 27.0, 279.0, 33.0 ],
-                                    "text": "To get an absolute position of the motor, we need a home sensor and a homing procedure."
+                                    "patching_rect": [ 165.0, 27.0, 281.0, 33.0 ],
+                                    "text": "To get the absolute position of the motor, you need a HOME switch and a homing procedure."
                                 }
                             },
                             {
@@ -8249,7 +8119,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 19.0, 27.0, 127.5, 22.0 ],
-                                    "text": "Homing"
+                                    "text": "Homing",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -8292,13 +8163,14 @@
                                 "box": {
                                     "id": "obj-114",
                                     "maxclass": "number",
-                                    "maximum": 65535,
+                                    "maximum": 2147483647,
                                     "minimum": 0,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 737.75, 633.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 737.75, 633.0, 50.0, 22.0 ],
+                                    "varname": "arg__setReleaseSwTimeout__1"
                                 }
                             },
                             {
@@ -8340,11 +8212,14 @@
                                     "format": 6,
                                     "id": "obj-113",
                                     "maxclass": "flonum",
+                                    "maximum": 15610.0,
+                                    "minimum": 0.0,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 201.0, 157.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 201.0, 157.0, 50.0, 22.0 ],
+                                    "varname": "arg__setHomingSpeed__1"
                                 }
                             },
                             {
@@ -8364,7 +8239,7 @@
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 574.75, 704.0, 79.0, 22.0 ],
+                                    "patching_rect": [ 574.75, 691.0, 79.0, 22.0 ],
                                     "text": "s toSTEP800"
                                 }
                             },
@@ -8394,13 +8269,14 @@
                                 "box": {
                                     "id": "obj-105",
                                     "maxclass": "number",
-                                    "maximum": 65535,
+                                    "maximum": 2147483647,
                                     "minimum": 0,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 700.25, 489.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 700.25, 489.0, 50.0, 22.0 ],
+                                    "varname": "arg__setGoUntilTimeout__1"
                                 }
                             },
                             {
@@ -8423,7 +8299,8 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 39.0, 157.0, 75.0, 22.0 ]
+                                    "patching_rect": [ 39.0, 157.0, 75.0, 22.0 ],
+                                    "varname": "arg__setHomingDirection__1"
                                 }
                             },
                             {
@@ -8565,8 +8442,8 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 272.5, 635.0, 223.0, 20.0 ],
-                                    "text": "Then, specified action will be performed."
+                                    "patching_rect": [ 268.5, 636.0, 223.0, 20.0 ],
+                                    "text": "Then, the specified action is performed."
                                 }
                             },
                             {
@@ -8586,7 +8463,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 271.5, 467.0, 223.0, 20.0 ],
-                                    "text": "Then, specified action will be performed."
+                                    "text": "Then, the specified action is performed."
                                 }
                             },
                             {
@@ -8595,8 +8472,8 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 39.0, 440.0, 527.0, 20.0 ],
-                                    "text": "Makes the motor run at the constant target speed until HOME switch input is closed (falling edge)."
+                                    "patching_rect": [ 39.0, 440.0, 547.0, 20.0 ],
+                                    "text": "Makes the motor run at the constant target speed until the HOME switch input is closed (falling edge)."
                                 }
                             },
                             {
@@ -8605,7 +8482,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 134.0, 714.0, 212.0, 20.0 ],
+                                    "patching_rect": [ 130.0, 715.0, 212.0, 20.0 ],
                                     "text": "/releaseSw [motorID] [ACT] [Direction]"
                                 }
                             },
@@ -8625,7 +8502,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 342.0, 686.0, 56.0, 20.0 ],
+                                    "patching_rect": [ 338.0, 687.0, 56.0, 20.0 ],
                                     "text": "Direction"
                                 }
                             },
@@ -8635,7 +8512,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 141.5, 635.0, 40.0, 20.0 ],
+                                    "patching_rect": [ 137.5, 636.0, 40.0, 20.0 ],
                                     "text": "ACT"
                                 }
                             },
@@ -8645,7 +8522,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 84.0, 635.0, 55.0, 20.0 ],
+                                    "patching_rect": [ 80.0, 636.0, 55.0, 20.0 ],
                                     "text": "motor ID"
                                 }
                             },
@@ -8655,7 +8532,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 47.5, 635.0, 35.0, 20.0 ],
+                                    "patching_rect": [ 43.5, 636.0, 35.0, 20.0 ],
                                     "text": "send"
                                 }
                             },
@@ -8668,7 +8545,8 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 141.5, 657.0, 356.0, 22.0 ]
+                                    "patching_rect": [ 137.5, 658.0, 356.0, 22.0 ],
+                                    "varname": "arg__releaseSw__1"
                                 }
                             },
                             {
@@ -8680,7 +8558,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 84.0, 657.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 80.0, 658.0, 50.0, 22.0 ]
                                 }
                             },
                             {
@@ -8691,7 +8569,7 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 53.0, 657.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 49.0, 658.0, 24.0, 24.0 ]
                                 }
                             },
                             {
@@ -8703,7 +8581,8 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 400.5, 685.0, 97.0, 22.0 ]
+                                    "patching_rect": [ 396.5, 686.0, 97.0, 22.0 ],
+                                    "varname": "arg__releaseSw__2"
                                 }
                             },
                             {
@@ -8713,7 +8592,7 @@
                                     "numinlets": 4,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 53.0, 686.0, 151.75, 22.0 ],
+                                    "patching_rect": [ 49.0, 687.0, 151.75, 22.0 ],
                                     "text": "pack /releaseSw 1 0 1"
                                 }
                             },
@@ -8754,7 +8633,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 237.0, 517.0, 150.0, 20.0 ],
-                                    "text": "speed, could be negative."
+                                    "text": "speed (can be negative)"
                                 }
                             },
                             {
@@ -8762,22 +8641,28 @@
                                     "format": 6,
                                     "id": "obj-14",
                                     "maxclass": "flonum",
+                                    "maximum": 15625.0,
+                                    "minimum": -15625.0,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 185.0, 517.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 185.0, 517.0, 50.0, 22.0 ],
+                                    "varname": "arg__goUntil__2"
                                 }
                             },
                             {
                                 "box": {
                                     "id": "obj-11",
                                     "maxclass": "number",
+                                    "maximum": 1,
+                                    "minimum": 0,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 138.5, 517.0, 27.0, 22.0 ]
+                                    "patching_rect": [ 138.5, 517.0, 27.0, 22.0 ],
+                                    "varname": "arg__goUntil__1"
                                 }
                             },
                             {
@@ -8832,8 +8717,39 @@
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 40.0, 722.0, 79.0, 22.0 ],
+                                    "patching_rect": [ 36.0, 723.0, 79.0, 22.0 ],
                                     "text": "s toSTEP800"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-210",
+                                    "maxclass": "textbutton",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "", "", "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 886.5, 4.5, 113.25, 29.0 ],
+                                    "text": "Open Guide",
+                                    "texton": "Open Guide",
+                                    "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
+                                    "underline": 1,
+                                    "usetextovercolor": 1,
+                                    "varname": "link__Homing"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "hidden": 1,
+                                    "id": "obj-211",
+                                    "linecount": 4,
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 803.5, 41.0, 193.0, 62.0 ],
+                                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/guides/homing-and-position/",
+                                    "varname": "link__Homing_url"
                                 }
                             }
                         ],
@@ -9086,6 +9002,13 @@
                             },
                             {
                                 "patchline": {
+                                    "destination": [ "obj-211", 0 ],
+                                    "hidden": 1,
+                                    "source": [ "obj-210", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
                                     "destination": [ "obj-1", 0 ],
                                     "source": [ "obj-24", 0 ]
                                 }
@@ -9232,13 +9155,13 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 4,
+                            "minor": 2,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 0.0, 26.0, 1013.0, 801.0 ],
+                        "rect": [ 168.0, 170.0, 1019.0, 775.0 ],
                         "showontab": 2,
                         "boxes": [
                             {
@@ -9276,13 +9199,13 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 1,
-                                            "revision": 4,
+                                            "minor": 2,
+                                            "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
                                         "classnamespace": "box",
-                                        "rect": [ 0.0, 0.0, 640.0, 480.0 ],
+                                        "rect": [ 59.0, 120.0, 640.0, 480.0 ],
                                         "boxes": [
                                             {
                                                 "box": {
@@ -9488,8 +9411,8 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 1,
-                                            "revision": 4,
+                                            "minor": 2,
+                                            "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
@@ -9711,20 +9634,19 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 360.5, 377.0, 404.0, 60.0 ],
-                                    "text": "But there are several possbile values based on a requirements, like:\n- settling time\n- smoothness\n- faster response"
+                                    "patching_rect": [ 360.5, 377.0, 426.0, 60.0 ],
+                                    "text": "But there are several possible values depending on the requirements, such as:\n- settling time\n- smoothness\n- faster response"
                                 }
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 0.847058823529412, 0.847058823529412, 0.847058823529412, 1.0 ],
                                     "id": "obj-82",
-                                    "linecount": 2,
+                                    "linecount": 3,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 384.5, 178.5, 382.0, 33.0 ],
-                                    "text": "Basically servo parameters depend on the speed profile.\nAnd the speed profile depends on the motor specification and it's load."
+                                    "patching_rect": [ 325.0, 164.0, 449.0, 47.0 ],
+                                    "text": "Basically, the servo parameters depend on the speed profile,\nand the speed profile depends on the motor specifications and its load.\nAcc and dec can be changed only while the motor is stopped (MotorNotStopped)."
                                 }
                             },
                             {
@@ -9786,7 +9708,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 362.0, 57.5, 244.0, 20.0 ],
-                                    "text": "Servo parameters"
+                                    "text": "Servo parameters",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -9798,17 +9721,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 19.0, 60.0, 244.0, 20.0 ],
-                                    "text": "Basic usage"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-117",
-                                    "maxclass": "comment",
-                                    "numinlets": 1,
-                                    "numoutlets": 0,
-                                    "patching_rect": [ 22.25, 469.0, 275.0, 20.0 ],
-                                    "text": "Sets the target positions for all 4 motors at once."
+                                    "text": "Basic usage",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -9817,114 +9731,8 @@
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 22.25, 623.0, 79.0, 22.0 ],
+                                    "patching_rect": [ 28.0, 694.0, 79.0, 22.0 ],
                                     "text": "s toSTEP800"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "dontreplace": 1,
-                                    "id": "obj-114",
-                                    "maxclass": "message",
-                                    "numinlets": 2,
-                                    "numoutlets": 1,
-                                    "outlettype": [ "" ],
-                                    "patching_rect": [ 45.0, 593.0, 215.0, 22.0 ]
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-111",
-                                    "maxclass": "comment",
-                                    "numinlets": 1,
-                                    "numoutlets": 0,
-                                    "patching_rect": [ 224.0, 494.0, 49.0, 20.0 ],
-                                    "text": "motor 4"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-112",
-                                    "maxclass": "number",
-                                    "numinlets": 1,
-                                    "numoutlets": 2,
-                                    "outlettype": [ "", "bang" ],
-                                    "parameter_enable": 0,
-                                    "patching_rect": [ 224.5, 519.0, 50.0, 22.0 ]
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-109",
-                                    "maxclass": "comment",
-                                    "numinlets": 1,
-                                    "numoutlets": 0,
-                                    "patching_rect": [ 173.0, 494.0, 49.0, 20.0 ],
-                                    "text": "motor 3"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-110",
-                                    "maxclass": "number",
-                                    "numinlets": 1,
-                                    "numoutlets": 2,
-                                    "outlettype": [ "", "bang" ],
-                                    "parameter_enable": 0,
-                                    "patching_rect": [ 173.5, 519.0, 50.0, 22.0 ]
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-107",
-                                    "maxclass": "comment",
-                                    "numinlets": 1,
-                                    "numoutlets": 0,
-                                    "patching_rect": [ 122.0, 494.0, 49.0, 20.0 ],
-                                    "text": "motor 2"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-108",
-                                    "maxclass": "number",
-                                    "numinlets": 1,
-                                    "numoutlets": 2,
-                                    "outlettype": [ "", "bang" ],
-                                    "parameter_enable": 0,
-                                    "patching_rect": [ 122.5, 519.0, 50.0, 22.0 ]
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-106",
-                                    "maxclass": "comment",
-                                    "numinlets": 1,
-                                    "numoutlets": 0,
-                                    "patching_rect": [ 71.0, 494.0, 49.0, 20.0 ],
-                                    "text": "motor 1"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-101",
-                                    "maxclass": "number",
-                                    "numinlets": 1,
-                                    "numoutlets": 2,
-                                    "outlettype": [ "", "bang" ],
-                                    "parameter_enable": 0,
-                                    "patching_rect": [ 71.5, 519.0, 50.0, 22.0 ]
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-95",
-                                    "maxclass": "newobj",
-                                    "numinlets": 5,
-                                    "numoutlets": 1,
-                                    "outlettype": [ "" ],
-                                    "patching_rect": [ 22.25, 550.0, 185.0, 22.0 ],
-                                    "text": "pak /setTargetPositionList 0 0 0 0"
                                 }
                             },
                             {
@@ -9934,7 +9742,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 146.5, 313.0, 154.0, 20.0 ],
-                                    "text": "Send a new target position "
+                                    "text": "Send a new target position"
                                 }
                             },
                             {
@@ -9979,7 +9787,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 94.5, 257.5, 263.0, 33.0 ],
-                                    "text": "<- Any other motion commands are not allowed during this mode."
+                                    "text": "<- No other motion commands are allowed in this mode."
                                 }
                             },
                             {
@@ -9999,8 +9807,8 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 155.5, 21.5, 179.0, 33.0 ],
-                                    "text": "In servo mode, motor will follow the stream of target positions."
+                                    "patching_rect": [ 155.5, 21.5, 197.0, 33.0 ],
+                                    "text": "In the servo mode, the motor follows a stream of target positions."
                                 }
                             },
                             {
@@ -10013,7 +9821,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 19.0, 27.0, 127.5, 22.0 ],
-                                    "text": "Servo mode"
+                                    "text": "Servo mode",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -10180,7 +9989,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 37.5, 138.5, 301.0, 87.0 ],
-                                    "text": "When the servo mode is enabled, \n- busy report\n- motor status report\n- direction report \nwill be disabled automatically, because these settings cause a massive amount of report messages."
+                                    "text": "When the servo mode is enabled, the following reports are disabled automatically, because they cause a massive amount of messages:\n- busy report\n- motor status report\n- direction report"
                                 }
                             },
                             {
@@ -10248,7 +10057,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 778.5, 265.0, 33.0, 22.0 ]
+                                    "patching_rect": [ 778.5, 265.0, 33.0, 22.0 ],
+                                    "varname": "motorid__2"
                                 }
                             },
                             {
@@ -10308,7 +10118,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 431.5, 216.5, 33.0, 22.0 ]
+                                    "patching_rect": [ 431.5, 216.5, 33.0, 22.0 ],
+                                    "varname": "motorid__1"
                                 }
                             },
                             {
@@ -10321,7 +10132,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 584.5, 216.5, 54.0, 22.0 ]
+                                    "patching_rect": [ 584.5, 216.5, 54.0, 22.0 ],
+                                    "varname": "arg__setServoParam__3"
                                 }
                             },
                             {
@@ -10334,7 +10146,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 527.5, 216.5, 54.0, 22.0 ]
+                                    "patching_rect": [ 527.5, 216.5, 54.0, 22.0 ],
+                                    "varname": "arg__setServoParam__2"
                                 }
                             },
                             {
@@ -10347,7 +10160,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 471.5, 216.5, 54.0, 22.0 ]
+                                    "patching_rect": [ 471.5, 216.5, 54.0, 22.0 ],
+                                    "varname": "arg__setServoParam__1"
                                 }
                             },
                             {
@@ -10398,11 +10212,14 @@
                                 "box": {
                                     "id": "obj-10",
                                     "maxclass": "number",
+                                    "maximum": 2097151,
+                                    "minimum": -2097152,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 360.5, 605.0, 59.0, 22.0 ]
+                                    "patching_rect": [ 360.5, 605.0, 59.0, 22.0 ],
+                                    "varname": "arg__setTargetPosition__1"
                                 }
                             },
                             {
@@ -10424,7 +10241,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 19.0, 87.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 19.0, 87.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableServoMode__1"
                                 }
                             },
                             {
@@ -10541,7 +10359,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 937.0, 265.0, 58.0, 22.0 ]
+                                    "patching_rect": [ 937.0, 265.0, 58.0, 22.0 ],
+                                    "varname": "arg__setSpeedProfile__3"
                                 }
                             },
                             {
@@ -10549,13 +10368,14 @@
                                     "format": 6,
                                     "id": "obj-21",
                                     "maxclass": "flonum",
-                                    "maximum": 59590.0,
+                                    "maximum": 59575.0,
                                     "minimum": 14.55,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 910.0, 234.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 910.0, 234.0, 50.0, 22.0 ],
+                                    "varname": "arg__setSpeedProfile__2"
                                 }
                             },
                             {
@@ -10563,13 +10383,14 @@
                                     "format": 6,
                                     "id": "obj-19",
                                     "maxclass": "flonum",
-                                    "maximum": 59590.0,
+                                    "maximum": 59575.0,
                                     "minimum": 14.55,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 888.0, 206.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 888.0, 206.0, 50.0, 22.0 ],
+                                    "varname": "arg__setSpeedProfile__1"
                                 }
                             },
                             {
@@ -10602,6 +10423,271 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 19.0, 419.0, 79.0, 22.0 ],
                                     "text": "s toSTEP800"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-123",
+                                    "maxclass": "textbutton",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "", "", "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 886.5, 4.5, 113.25, 29.0 ],
+                                    "text": "Open Guide",
+                                    "texton": "Open Guide",
+                                    "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
+                                    "underline": 1,
+                                    "usetextovercolor": 1,
+                                    "varname": "link__Servo"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "hidden": 1,
+                                    "id": "obj-124",
+                                    "linecount": 4,
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 814.0, 39.0, 191.0, 62.0 ],
+                                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/guides/servo-mode/",
+                                    "varname": "link__Servo_url"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-117",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 21.5, 459.0, 275.0, 20.0 ],
+                                    "text": "Sets the target positions for all 8 motors at once.",
+                                    "varname": "text__servo_positions_desc"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "dontreplace": 1,
+                                    "id": "obj-114",
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 50.0, 654.0, 215.0, 22.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-111",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 159.0, 484.0, 49.0, 20.0 ],
+                                    "text": "motor 4",
+                                    "varname": "servorow__label__4"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-112",
+                                    "maxclass": "number",
+                                    "maximum": 2097151,
+                                    "minimum": -2097152,
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 159.0, 509.0, 50.0, 22.0 ],
+                                    "varname": "arg__setTargetPositionList__3"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-109",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 108.0, 484.0, 49.0, 20.0 ],
+                                    "text": "motor 3",
+                                    "varname": "servorow__label__3"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-110",
+                                    "maxclass": "number",
+                                    "maximum": 2097151,
+                                    "minimum": -2097152,
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 108.0, 509.0, 50.0, 22.0 ],
+                                    "varname": "arg__setTargetPositionList__2"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-107",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 57.0, 484.0, 49.0, 20.0 ],
+                                    "text": "motor 2",
+                                    "varname": "servorow__label__2"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-108",
+                                    "maxclass": "number",
+                                    "maximum": 2097151,
+                                    "minimum": -2097152,
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 57.0, 509.0, 50.0, 22.0 ],
+                                    "varname": "arg__setTargetPositionList__1"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-106",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 6.0, 484.0, 49.0, 20.0 ],
+                                    "text": "motor 1",
+                                    "varname": "servorow__label__1"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-101",
+                                    "maxclass": "number",
+                                    "maximum": 2097151,
+                                    "minimum": -2097152,
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 6.0, 509.0, 50.0, 22.0 ],
+                                    "varname": "arg__setTargetPositionList__0"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-95",
+                                    "maxclass": "newobj",
+                                    "numinlets": 9,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 27.0, 611.0, 228.5, 22.0 ],
+                                    "text": "pak /setTargetPositionList 0 0 0 0 0 0 0 0",
+                                    "varname": "servorow__pak"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-125",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 6.0, 536.0, 49.0, 20.0 ],
+                                    "text": "motor 5",
+                                    "varname": "servorow__label__5"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-126",
+                                    "maxclass": "number",
+                                    "maximum": 2097151,
+                                    "minimum": -2097152,
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 6.0, 561.0, 50.0, 22.0 ],
+                                    "varname": "arg__setTargetPositionList__4"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-127",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 57.0, 536.0, 49.0, 20.0 ],
+                                    "text": "motor 6",
+                                    "varname": "servorow__label__6"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-128",
+                                    "maxclass": "number",
+                                    "maximum": 2097151,
+                                    "minimum": -2097152,
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 57.0, 561.0, 50.0, 22.0 ],
+                                    "varname": "arg__setTargetPositionList__5"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-129",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 108.0, 536.0, 49.0, 20.0 ],
+                                    "text": "motor 7",
+                                    "varname": "servorow__label__7"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-130",
+                                    "maxclass": "number",
+                                    "maximum": 2097151,
+                                    "minimum": -2097152,
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 108.0, 561.0, 50.0, 22.0 ],
+                                    "varname": "arg__setTargetPositionList__6"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-131",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 159.0, 536.0, 49.0, 20.0 ],
+                                    "text": "motor 8",
+                                    "varname": "servorow__label__8"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-132",
+                                    "maxclass": "number",
+                                    "maximum": 2097151,
+                                    "minimum": -2097152,
+                                    "numinlets": 1,
+                                    "numoutlets": 2,
+                                    "outlettype": [ "", "bang" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 159.0, 561.0, 50.0, 22.0 ],
+                                    "varname": "arg__setTargetPositionList__7"
                                 }
                             }
                         ],
@@ -10698,6 +10784,13 @@
                                 "patchline": {
                                     "destination": [ "obj-3", 0 ],
                                     "source": [ "obj-12", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-124", 0 ],
+                                    "hidden": 1,
+                                    "source": [ "obj-123", 0 ]
                                 }
                             },
                             {
@@ -10997,6 +11090,30 @@
                                     "order": 1,
                                     "source": [ "obj-95", 0 ]
                                 }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-95", 5 ],
+                                    "source": [ "obj-126", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-95", 6 ],
+                                    "source": [ "obj-128", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-95", 7 ],
+                                    "source": [ "obj-130", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-95", 8 ],
+                                    "source": [ "obj-132", 0 ]
+                                }
                             }
                         ]
                     },
@@ -11012,8 +11129,8 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 833.5, 203.0, 150.0, 37.0 ],
-                    "text": "255 is a special motor ID, meaning all motors!"
+                    "patching_rect": [ 833.5, 203.0, 161.0, 37.0 ],
+                    "text": "255 is a special motor ID that means all motors."
                 }
             },
             {
@@ -11088,8 +11205,9 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 698.25, 83.0, 251.0, 33.0 ],
-                    "text": "The motor ID corresponds with the number printed on STEP800, from 1 to 4."
+                    "patching_rect": [ 748.75, 79.0, 251.0, 33.0 ],
+                    "text": "The motor ID corresponds to the number printed on STEP800 (1 to 8).",
+                    "varname": "text__motor_id_range"
                 }
             },
             {
@@ -11120,8 +11238,8 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 540.0, 442.0, 306.5, 47.0 ],
-                    "text": "By default STEP800 divides 1step into 128 microsteps. If you are using a motor with 200 steps per revolution, one revolution will be 200x128=25600 steps."
+                    "patching_rect": [ 540.0, 442.0, 311.0, 47.0 ],
+                    "text": "By default, STEP800 divides 1 step into 128 microsteps. If you are using a motor with 200 steps per revolution, one revolution will be 200 x 128 = 25600 steps."
                 }
             },
             {
@@ -11154,8 +11272,9 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 690.25, 54.0, 160.0, 20.0 ],
-                    "text": "motor ID"
+                    "patching_rect": [ 747.75, 57.0, 160.0, 20.0 ],
+                    "text": "motor ID",
+                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                 }
             },
             {
@@ -11197,8 +11316,8 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 160.75, 415.0, 153.0, 33.0 ],
-                    "text": "stop the motor and disable bridges (no torque)"
+                    "patching_rect": [ 160.75, 415.0, 155.0, 33.0 ],
+                    "text": "Stop the motor and disable the bridges (no torque)"
                 }
             },
             {
@@ -11208,8 +11327,8 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 495.0, 234.0, 154.0, 47.0 ],
-                    "text": "You should get a response here. If not, check a network setting."
+                    "patching_rect": [ 571.0, 195.5, 154.0, 47.0 ],
+                    "text": "You should get a response here. If not, check the network settings."
                 }
             },
             {
@@ -11220,7 +11339,7 @@
                     "numoutlets": 1,
                     "outlettype": [ "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 370.0, 260.0, 24.0, 24.0 ]
+                    "patching_rect": [ 461.0, 259.0, 24.0, 24.0 ]
                 }
             },
             {
@@ -11231,7 +11350,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 396.0, 260.0, 97.0, 22.0 ]
+                    "patching_rect": [ 487.0, 259.0, 97.0, 22.0 ]
                 }
             },
             {
@@ -11241,7 +11360,7 @@
                     "numinlets": 2,
                     "numoutlets": 2,
                     "outlettype": [ "", "" ],
-                    "patching_rect": [ 370.0, 226.0, 75.0, 22.0 ],
+                    "patching_rect": [ 461.0, 225.0, 75.0, 22.0 ],
                     "text": "route /destIp"
                 }
             },
@@ -11252,7 +11371,7 @@
                     "numinlets": 0,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 370.0, 198.0, 91.0, 22.0 ],
+                    "patching_rect": [ 461.0, 197.0, 91.0, 22.0 ],
                     "text": "r fromSTEP800"
                 }
             },
@@ -11262,8 +11381,8 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 775.5, 655.0, 115.0, 20.0 ],
-                    "text": "get a current setting"
+                    "patching_rect": [ 774.25, 679.0, 127.0, 20.0 ],
+                    "text": "Get the current setting"
                 }
             },
             {
@@ -11273,7 +11392,7 @@
                     "numinlets": 2,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 775.5, 674.0, 107.0, 22.0 ],
+                    "patching_rect": [ 774.25, 698.0, 107.0, 22.0 ],
                     "text": "/getSpeedProfile 1"
                 }
             },
@@ -11284,8 +11403,8 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 162.5, 293.0, 302.0, 114.0 ],
-                    "text": "/run command generates a stable speed motion. \n\n<- Try some values. This command will rotate the motor connected to the #1 outlet of STEP800.\n\nIf the motor is not turning or is making noises, some more adjustments is requred.\nWrong motor wire connection is also a possbile reason."
+                    "patching_rect": [ 162.5, 293.0, 304.0, 114.0 ],
+                    "text": "The /run command generates a constant-speed motion.\n\n<- Try some values. This command rotates the motor connected to motor output #1 of STEP800.\n\nIf the motor is not turning or is making noise, some more adjustments are required.\nWrong motor wire connection is also a possible reason."
                 }
             },
             {
@@ -11298,13 +11417,13 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 4,
+                            "minor": 2,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 0.0, 26.0, 1013.0, 801.0 ],
+                        "rect": [ 0.0, 26.0, 1019.0, 775.0 ],
                         "showontab": 2,
                         "boxes": [
                             {
@@ -11317,14 +11436,35 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 1,
-                                            "revision": 4,
+                                            "minor": 2,
+                                            "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
                                         "classnamespace": "box",
-                                        "rect": [ 123.0, 152.0, 1118.0, 529.0 ],
+                                        "rect": [ 145.0, 1188.0, 1118.0, 529.0 ],
                                         "boxes": [
+                                            {
+                                                "box": {
+                                                    "id": "obj-94",
+                                                    "maxclass": "comment",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 0,
+                                                    "patching_rect": [ 752.0, 313.0, 50.0, 20.0 ],
+                                                    "text": "resend"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-9",
+                                                    "maxclass": "button",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 1,
+                                                    "outlettype": [ "bang" ],
+                                                    "parameter_enable": 0,
+                                                    "patching_rect": [ 724.0, 311.0, 24.0, 24.0 ]
+                                                }
+                                            },
                                             {
                                                 "box": {
                                                     "id": "obj-8",
@@ -11332,7 +11472,7 @@
                                                     "numinlets": 2,
                                                     "numoutlets": 1,
                                                     "outlettype": [ "" ],
-                                                    "patching_rect": [ 658.0, 250.0, 70.0, 22.0 ],
+                                                    "patching_rect": [ 641.0, 250.0, 70.0, 22.0 ],
                                                     "text": "/getElPos 1"
                                                 }
                                             },
@@ -11396,11 +11536,14 @@
                                                     "format": 6,
                                                     "id": "obj-41",
                                                     "maxclass": "flonum",
+                                                    "maximum": 15625.0,
+                                                    "minimum": -15625.0,
                                                     "numinlets": 1,
                                                     "numoutlets": 2,
                                                     "outlettype": [ "", "bang" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 724.0, 349.0, 50.0, 22.0 ]
+                                                    "patching_rect": [ 724.0, 349.0, 50.0, 22.0 ],
+                                                    "varname": "arg__run__1"
                                                 }
                                             },
                                             {
@@ -11614,11 +11757,12 @@
                                             {
                                                 "box": {
                                                     "id": "obj-11",
+                                                    "linecount": 2,
                                                     "maxclass": "message",
                                                     "numinlets": 2,
                                                     "numoutlets": 1,
                                                     "outlettype": [ "" ],
-                                                    "patching_rect": [ 538.0, 274.0, 89.0, 22.0 ],
+                                                    "patching_rect": [ 538.0, 274.0, 79.0, 22.0 ],
                                                     "text": "/setElPos 1 1 0"
                                                 }
                                             },
@@ -11692,11 +11836,12 @@
                                             {
                                                 "box": {
                                                     "id": "obj-91",
+                                                    "linecount": 2,
                                                     "maxclass": "comment",
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
                                                     "patching_rect": [ 119.70000000000005, 314.0, 355.0, 20.0 ],
-                                                    "text": "The motor has to be HiZ state to send /setBemfParam command."
+                                                    "text": "The motor has to be in HiZ state to send the /setBemfParam command."
                                                 }
                                             },
                                             {
@@ -11714,12 +11859,14 @@
                                                     "format": 1,
                                                     "id": "obj-36",
                                                     "maxclass": "number",
+                                                    "maximum": 16383,
                                                     "minimum": 0,
                                                     "numinlets": 1,
                                                     "numoutlets": 2,
                                                     "outlettype": [ "", "bang" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 129.75, 195.0, 47.900000000000006, 22.0 ]
+                                                    "patching_rect": [ 129.75, 195.0, 47.900000000000006, 22.0 ],
+                                                    "varname": "arg__setBemfParam__1"
                                                 }
                                             },
                                             {
@@ -11756,7 +11903,8 @@
                                                     "numoutlets": 2,
                                                     "outlettype": [ "", "bang" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 237.49999999999997, 195.0, 44.0, 22.0 ]
+                                                    "patching_rect": [ 237.49999999999997, 195.0, 44.0, 22.0 ],
+                                                    "varname": "arg__setBemfParam__3"
                                                 }
                                             },
                                             {
@@ -11770,7 +11918,8 @@
                                                     "numoutlets": 2,
                                                     "outlettype": [ "", "bang" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 186.49999999999997, 195.0, 44.0, 22.0 ]
+                                                    "patching_rect": [ 186.49999999999997, 195.0, 44.0, 22.0 ],
+                                                    "varname": "arg__setBemfParam__2"
                                                 }
                                             },
                                             {
@@ -11784,7 +11933,8 @@
                                                     "numoutlets": 2,
                                                     "outlettype": [ "", "bang" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 288.49999999999994, 195.0, 44.0, 22.0 ]
+                                                    "patching_rect": [ 288.49999999999994, 195.0, 44.0, 22.0 ],
+                                                    "varname": "arg__setBemfParam__4"
                                                 }
                                             },
                                             {
@@ -11892,6 +12042,12 @@
                                                 "patchline": {
                                                     "destination": [ "obj-48", 0 ],
                                                     "source": [ "obj-2", 1 ]
+                                                }
+                                            },
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-36", 0 ],
+                                                    "source": [ "obj-20", 0 ]
                                                 }
                                             },
                                             {
@@ -12061,22 +12217,17 @@
                                                     "destination": [ "obj-88", 0 ],
                                                     "source": [ "obj-89", 0 ]
                                                 }
+                                            },
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-41", 0 ],
+                                                    "source": [ "obj-9", 0 ]
+                                                }
                                             }
                                         ]
                                     },
                                     "patching_rect": [ 717.0, 635.0, 86.0, 22.0 ],
                                     "text": "p BEMFparam"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-87",
-                                    "linecount": 4,
-                                    "maxclass": "comment",
-                                    "numinlets": 1,
-                                    "numoutlets": 0,
-                                    "patching_rect": [ 649.5, 101.0, 331.0, 60.0 ],
-                                    "text": "Note :\nActually KVAL registers are only for a voltage drive mode, and in a current drive mode, use TVAL register instead of KVAL. See \"CurrentMode\" tab."
                                 }
                             },
                             {
@@ -12121,7 +12272,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 407.79999999999995, 494.0, 396.0, 47.0 ],
-                                    "text": "These values could be important to acquire the smooth motion in both low and high speed. These values can calculate with the tool from STMicroelectronics. See STEP800 documents for details. "
+                                    "text": "These values can be important for smooth motion at both low and high speeds. They can be calculated with the tool from STMicroelectronics. See the STEP800 documentation for details."
                                 }
                             },
                             {
@@ -12130,8 +12281,8 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 481.4000000000001, 690.0, 355.0, 20.0 ],
-                                    "text": "The motor has to be HiZ state to send /setBemfParam command."
+                                    "patching_rect": [ 481.4000000000001, 690.0, 388.0, 20.0 ],
+                                    "text": "The motor has to be in HiZ state to send the /setBemfParam command."
                                 }
                             },
                             {
@@ -12149,12 +12300,14 @@
                                     "format": 1,
                                     "id": "obj-36",
                                     "maxclass": "number",
+                                    "maximum": 16383,
                                     "minimum": 0,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 490.20000000000005, 571.0, 44.0, 22.0 ]
+                                    "patching_rect": [ 490.20000000000005, 571.0, 44.0, 22.0 ],
+                                    "varname": "arg__setBemfParam__1"
                                 }
                             },
                             {
@@ -12191,7 +12344,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 579.7, 571.0, 44.0, 22.0 ]
+                                    "patching_rect": [ 579.7, 571.0, 44.0, 22.0 ],
+                                    "varname": "arg__setBemfParam__3"
                                 }
                             },
                             {
@@ -12205,7 +12359,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 533.7, 571.0, 44.0, 22.0 ]
+                                    "patching_rect": [ 533.7, 571.0, 44.0, 22.0 ],
+                                    "varname": "arg__setBemfParam__2"
                                 }
                             },
                             {
@@ -12219,7 +12374,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 628.7, 571.0, 44.0, 22.0 ]
+                                    "patching_rect": [ 628.7, 571.0, 44.0, 22.0 ],
+                                    "varname": "arg__setBemfParam__4"
                                 }
                             },
                             {
@@ -12274,7 +12430,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 24.0, 616.0, 161.0, 20.0 ],
-                                    "text": "Tester"
+                                    "text": "Tester",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -12286,7 +12443,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 407.79999999999995, 472.0, 160.0, 20.0 ],
-                                    "text": "Back EMF compensation"
+                                    "text": "Back EMF compensation",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -12309,7 +12467,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 46.0, 29.0, 182.0, 22.0 ],
-                                    "text": "KVAL"
+                                    "text": "KVAL",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -12351,11 +12510,14 @@
                                     "format": 6,
                                     "id": "obj-23",
                                     "maxclass": "flonum",
+                                    "maximum": 15625.0,
+                                    "minimum": -15625.0,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 119.0, 658.0, 66.0, 22.0 ]
+                                    "patching_rect": [ 119.0, 658.0, 66.0, 22.0 ],
+                                    "varname": "arg__run__1"
                                 }
                             },
                             {
@@ -12516,7 +12678,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 549.4, 247.0, 42.0, 22.0 ]
+                                    "patching_rect": [ 549.4, 247.0, 42.0, 22.0 ],
+                                    "varname": "arg__setKval__1"
                                 }
                             },
                             {
@@ -12529,7 +12692,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 761.8, 247.0, 42.0, 22.0 ]
+                                    "patching_rect": [ 761.8, 247.0, 42.0, 22.0 ],
+                                    "varname": "arg__setKval__4"
                                 }
                             },
                             {
@@ -12542,7 +12706,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 690.8, 247.0, 42.0, 22.0 ]
+                                    "patching_rect": [ 690.8, 247.0, 42.0, 22.0 ],
+                                    "varname": "arg__setKval__3"
                                 }
                             },
                             {
@@ -12555,7 +12720,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 620.1999999999999, 247.0, 42.0, 22.0 ]
+                                    "patching_rect": [ 620.1999999999999, 247.0, 42.0, 22.0 ],
+                                    "varname": "arg__setKval__2"
                                 }
                             },
                             {
@@ -12598,7 +12764,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 407.79999999999995, 345.0, 150.0, 20.0 ],
-                                    "text": "get a current setting"
+                                    "text": "Get the current setting"
                                 }
                             },
                             {
@@ -12654,7 +12820,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 407.5999999999999, 198.0, 244.0, 20.0 ],
-                                    "text": "Setup four KVAL values in one messeage"
+                                    "text": "Set four KVAL values in one message",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -12685,7 +12852,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 46.0, 462.0, 197.0, 20.0 ],
-                                    "text": "Kval for during deceleration."
+                                    "text": "KVAL during deceleration."
                                 }
                             },
                             {
@@ -12730,7 +12897,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 158.0, 484.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 158.0, 484.0, 50.0, 22.0 ],
+                                    "varname": "arg__setDecKval__1"
                                 }
                             },
                             {
@@ -12762,7 +12930,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 46.0, 363.0, 197.0, 20.0 ],
-                                    "text": "Kval for during acceleration."
+                                    "text": "KVAL during acceleration."
                                 }
                             },
                             {
@@ -12807,7 +12975,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 158.0, 384.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 158.0, 384.0, 50.0, 22.0 ],
+                                    "varname": "arg__setAccKval__1"
                                 }
                             },
                             {
@@ -12839,7 +13008,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 46.0, 259.0, 292.0, 20.0 ],
-                                    "text": "Kval for when the motor is running at constant speed."
+                                    "text": "KVAL when the motor is running at constant speed."
                                 }
                             },
                             {
@@ -12884,7 +13053,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 158.0, 282.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 158.0, 282.0, 50.0, 22.0 ],
+                                    "varname": "arg__setRunKval__1"
                                 }
                             },
                             {
@@ -12916,7 +13086,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 46.0, 154.0, 197.0, 20.0 ],
-                                    "text": "Kval for when the motor is stopped."
+                                    "text": "KVAL when the motor is stopped."
                                 }
                             },
                             {
@@ -12994,7 +13164,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 680.7, 39.0, 150.0, 20.0 ],
-                                    "text": "Power source voltage"
+                                    "text": "Power supply voltage"
                                 }
                             },
                             {
@@ -13039,7 +13209,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 46.0, 54.0, 358.0, 33.0 ],
-                                    "text": "The motor supply voltage is multiplied by a coefficient Kval.\nDifferent Kval values can be programmed for each motor status."
+                                    "text": "The motor supply voltage is multiplied by a coefficient, KVAL.\nDifferent KVAL values can be programmed for each motor state."
                                 }
                             },
                             {
@@ -13084,7 +13254,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 158.0, 177.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 158.0, 177.0, 50.0, 22.0 ],
+                                    "varname": "arg__setHoldKval__1"
                                 }
                             },
                             {
@@ -13096,6 +13267,37 @@
                                     "outlettype": [ "" ],
                                     "patching_rect": [ 46.0, 204.0, 125.0, 22.0 ],
                                     "text": "pak /setHoldKval 1 32"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-113",
+                                    "maxclass": "textbutton",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "", "", "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 886.5, 4.5, 113.25, 29.0 ],
+                                    "text": "Open Guide",
+                                    "texton": "Open Guide",
+                                    "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
+                                    "underline": 1,
+                                    "usetextovercolor": 1,
+                                    "varname": "link__KVAL"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "hidden": 1,
+                                    "id": "obj-114",
+                                    "linecount": 4,
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 802.0, 39.5, 205.0, 62.0 ],
+                                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/guides/voltage-and-current-mode/",
+                                    "varname": "link__KVAL_url"
                                 }
                             }
                         ],
@@ -13123,6 +13325,13 @@
                                 "patchline": {
                                     "destination": [ "obj-78", 0 ],
                                     "source": [ "obj-112", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-114", 0 ],
+                                    "hidden": 1,
+                                    "source": [ "obj-113", 0 ]
                                 }
                             },
                             {
@@ -13437,8 +13646,8 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 354.75, 57.0, 110.0, 20.0 ],
-                    "text": "print received OSC"
+                    "patching_rect": [ 354.75, 57.0, 111.0, 20.0 ],
+                    "text": "Print received OSC"
                 }
             },
             {
@@ -13479,11 +13688,14 @@
                     "format": 6,
                     "id": "obj-36",
                     "maxclass": "flonum",
+                    "maximum": 15625.0,
+                    "minimum": -15625.0,
                     "numinlets": 1,
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 41.0, 369.0, 50.0, 22.0 ]
+                    "patching_rect": [ 41.0, 369.0, 50.0, 22.0 ],
+                    "varname": "arg__run__1"
                 }
             },
             {
@@ -13504,7 +13716,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 289.0, 574.0, 150.0, 20.0 ],
-                    "text": "get a current setting"
+                    "text": "Get the current setting"
                 }
             },
             {
@@ -13524,7 +13736,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 565.75, 623.0, 35.0, 20.0 ],
+                    "patching_rect": [ 565.25, 647.0, 35.0, 20.0 ],
                     "text": "send"
                 }
             },
@@ -13536,7 +13748,7 @@
                     "numoutlets": 1,
                     "outlettype": [ "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 543.75, 621.0, 24.0, 24.0 ]
+                    "patching_rect": [ 543.25, 645.0, 24.0, 24.0 ]
                 }
             },
             {
@@ -13546,7 +13758,7 @@
                     "numinlets": 5,
                     "numoutlets": 1,
                     "outlettype": [ "" ],
-                    "patching_rect": [ 543.75, 654.0, 229.0, 22.0 ],
+                    "patching_rect": [ 543.25, 678.0, 229.0, 22.0 ],
                     "text": "pack /setSpeedProfile 255 200. 200. 600."
                 }
             },
@@ -13556,7 +13768,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 678.75, 621.0, 74.0, 20.0 ],
+                    "patching_rect": [ 678.25, 645.0, 74.0, 20.0 ],
                     "text": "max speed"
                 }
             },
@@ -13566,7 +13778,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 804.75, 621.0, 57.0, 20.0 ],
+                    "patching_rect": [ 804.25, 645.0, 57.0, 20.0 ],
                     "text": "[step/s]"
                 }
             },
@@ -13576,7 +13788,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 627.75, 593.0, 74.0, 20.0 ],
+                    "patching_rect": [ 627.25, 616.0, 74.0, 20.0 ],
                     "text": "deceleration"
                 }
             },
@@ -13586,7 +13798,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 753.75, 594.0, 57.0, 20.0 ],
+                    "patching_rect": [ 753.25, 617.0, 57.0, 20.0 ],
                     "text": "[step/s/s]"
                 }
             },
@@ -13596,7 +13808,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 702.75, 566.0, 57.0, 20.0 ],
+                    "patching_rect": [ 702.25, 589.0, 57.0, 20.0 ],
                     "text": "[step/s/s]"
                 }
             },
@@ -13606,7 +13818,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 574.75, 566.0, 73.0, 20.0 ],
+                    "patching_rect": [ 574.25, 589.0, 73.0, 20.0 ],
                     "text": "acceleration"
                 }
             },
@@ -13621,7 +13833,8 @@
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 753.75, 620.0, 52.0, 22.0 ]
+                    "patching_rect": [ 753.25, 644.0, 52.0, 22.0 ],
+                    "varname": "arg__setSpeedProfile__3"
                 }
             },
             {
@@ -13629,13 +13842,14 @@
                     "format": 6,
                     "id": "obj-21",
                     "maxclass": "flonum",
-                    "maximum": 59590.0,
+                    "maximum": 59575.0,
                     "minimum": 14.55,
                     "numinlets": 1,
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 700.75, 593.0, 55.0, 22.0 ]
+                    "patching_rect": [ 701.25, 616.0, 55.0, 22.0 ],
+                    "varname": "arg__setSpeedProfile__2"
                 }
             },
             {
@@ -13643,24 +13857,25 @@
                     "format": 6,
                     "id": "obj-19",
                     "maxclass": "flonum",
-                    "maximum": 59590.0,
+                    "maximum": 59575.0,
                     "minimum": 14.55,
                     "numinlets": 1,
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 648.75, 565.0, 55.0, 22.0 ]
+                    "patching_rect": [ 648.25, 588.0, 55.0, 22.0 ],
+                    "varname": "arg__setSpeedProfile__1"
                 }
             },
             {
                 "box": {
                     "id": "obj-17",
-                    "linecount": 2,
+                    "linecount": 4,
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 539.75, 516.0, 404.0, 33.0 ],
-                    "text": "This defines acceleration, deceleration, and maximum speed for motions. Too high values cause a step loss. "
+                    "patching_rect": [ 539.75, 516.0, 475.0, 60.0 ],
+                    "text": "This defines the acceleration, deceleration, and maximum speed for motions. Values that are too high cause step loss.\n/setSpeedProfile, /setAcc and /setDec are accepted only while the motor is stopped (MotorNotStopped). /setMaxSpeed works at any time."
                 }
             },
             {
@@ -13681,7 +13896,7 @@
                     "numinlets": 1,
                     "numoutlets": 0,
                     "patching_rect": [ 138.25, 502.0, 343.0, 60.0 ],
-                    "text": "Set KVAL. KVAL defines a driving voltage for the motor. This value quite depends on supplying voltage, specs of  the motor, and the load. We can start from a small value for safety. See the \"KVAL\" tab above for details."
+                    "text": "Set KVAL. KVAL defines the driving voltage for the motor. This value depends heavily on the supply voltage, the motor specifications, and the load. For safety, start with a small value. See the \"KVAL\" tab above for details."
                 }
             },
             {
@@ -13705,7 +13920,8 @@
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 41.0, 501.0, 50.0, 22.0 ]
+                    "patching_rect": [ 41.0, 501.0, 50.0, 22.0 ],
+                    "varname": "arg__setKval__2"
                 }
             },
             {
@@ -13726,8 +13942,8 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 122.0, 207.0, 233.0, 74.0 ],
-                    "text": "Set the destination IP, where STEP800 answers have to be sent. We have to send this message before starting to communicate with STEP800. Otherwise no responses from it."
+                    "patching_rect": [ 122.0, 207.0, 324.0, 74.0 ],
+                    "text": "Set the destination IP address, where STEP800 sends its replies. Send this message before starting to communicate with STEP800. Otherwise, no replies come.\nThe reply may take a few seconds (on Wi-Fi). If it does not come, send /setDestIp again."
                 }
             },
             {
@@ -13736,7 +13952,7 @@
                     "maxclass": "newobj",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 543.75, 682.0, 79.0, 22.0 ],
+                    "patching_rect": [ 543.25, 706.0, 79.0, 22.0 ],
                     "text": "s toSTEP800"
                 }
             },
@@ -13757,8 +13973,8 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 174.0, 38.0, 112.0, 20.0 ],
-                    "text": "<- set STEP800 ID "
+                    "patching_rect": [ 174.0, 38.0, 131.0, 20.0 ],
+                    "text": "<- Set the STEP800 ID"
                 }
             },
             {
@@ -13772,8 +13988,8 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 4,
+                            "minor": 2,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
@@ -13789,7 +14005,7 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
                                     "patching_rect": [ 250.0, 242.0, 124.0, 22.0 ],
-                                    "text": "port 50109"
+                                    "text": "port 50101"
                                 }
                             },
                             {
@@ -13834,7 +14050,7 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
                                     "patching_rect": [ 83.0, 238.0, 124.0, 22.0 ],
-                                    "text": "host 10.0.0.109"
+                                    "text": "host 10.0.0.101"
                                 }
                             },
                             {
@@ -14052,6 +14268,9 @@
                     "numoutlets": 1,
                     "outlettype": [ "" ],
                     "patching_rect": [ 420.75, 79.0, 104.0, 22.0 ],
+                    "saved_object_attributes": {
+                        "port": 50101
+                    },
                     "text": "udpreceive 50101"
                 }
             },
@@ -14075,57 +14294,135 @@
                         "fileversion": 1,
                         "appversion": {
                             "major": 9,
-                            "minor": 1,
-                            "revision": 4,
+                            "minor": 2,
+                            "revision": 2,
                             "architecture": "x64",
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 0.0, 26.0, 1013.0, 801.0 ],
+                        "rect": [ 0.0, 26.0, 1019.0, 775.0 ],
                         "showontab": 1,
                         "boxes": [
-                            {
-                                "box": {
-                                    "id": "obj-35",
-                                    "maxclass": "message",
-                                    "numinlets": 2,
-                                    "numoutlets": 1,
-                                    "outlettype": [ "" ],
-                                    "patching_rect": [ 277.0, 283.0, 95.0, 22.0 ],
-                                    "text": "testConfigName"
-                                }
-                            },
                             {
                                 "box": {
                                     "id": "obj-23",
                                     "maxclass": "newobj",
                                     "numinlets": 1,
-                                    "numoutlets": 1,
-                                    "outlettype": [ "" ],
-                                    "patching_rect": [ 199.5, 292.0, 57.0, 22.0 ],
-                                    "text": "tosymbol"
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 629.0, 668.0, 79.0, 22.0 ],
+                                    "text": "s toSTEP800"
                                 }
                             },
                             {
                                 "box": {
-                                    "id": "obj-19",
+                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
+                                    "fontface": 1,
+                                    "id": "obj-22",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 634.5, 551.0, 163.0, 20.0 ],
+                                    "text": "Save config",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "dontreplace": 1,
+                                    "id": "obj-125",
                                     "maxclass": "message",
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 199.5, 323.0, 111.0, 22.0 ],
+                                    "patching_rect": [ 804.0, 736.0, 200.0, 22.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "dontreplace": 1,
+                                    "id": "obj-124",
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 594.0, 736.0, 200.0, 22.0 ]
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-123",
+                                    "maxclass": "newobj",
+                                    "numinlets": 3,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "", "", "" ],
+                                    "patching_rect": [ 594.0, 708.0, 215.0, 22.0 ],
+                                    "text": "route /saveConfig /error/saveConfig"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-122",
+                                    "maxclass": "newobj",
+                                    "numinlets": 0,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 738.0, 668.0, 91.0, 22.0 ],
+                                    "text": "r fromSTEP800"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-121",
+                                    "linecount": 4,
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 629.0, 581.0, 372.0, 60.0 ],
+                                    "text": "Save the running configuration to the microSD card. It is applied at the next start-up. The reply is \"No SD card\" if no usable card was found at start-up. /setConfigName sets the configuration name (a label, not the file name); it is stored by /saveConfig."
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-120",
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 629.0, 643.0, 72.0, 22.0 ],
+                                    "text": "/saveConfig"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-119",
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 205.0, 308.0, 111.0, 22.0 ],
                                     "text": "/setConfigName $1"
                                 }
                             },
                             {
                                 "box": {
-                                    "id": "obj-22",
+                                    "id": "obj-118",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 205.0, 277.0, 57.0, 22.0 ],
+                                    "text": "tosymbol"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-117",
                                     "maxclass": "message",
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 113.0, 696.0, 72.0, 22.0 ],
-                                    "text": "/saveConfig"
+                                    "patching_rect": [ 264.0, 277.0, 95.0, 22.0 ],
+                                    "text": "testConfigName"
                                 }
                             },
                             {
@@ -14135,8 +14432,19 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 746.5, 360.0, 220.0, 47.0 ],
-                                    "text": "Reset the entire device.\nSame as physically push the reset button."
+                                    "patching_rect": [ 740.0, 291.0, 190.0, 47.0 ],
+                                    "text": "Reset the entire device.\nSame as pushing the reset button."
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-19",
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 655.0, 297.0, 75.0, 22.0 ],
+                                    "text": "/resetDevice"
                                 }
                             },
                             {
@@ -14147,7 +14455,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 34.0, 427.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 34.0, 427.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableLowSpeedOptimize__1"
                                 }
                             },
                             {
@@ -14171,13 +14480,13 @@
                                         "fileversion": 1,
                                         "appversion": {
                                             "major": 9,
-                                            "minor": 1,
-                                            "revision": 4,
+                                            "minor": 2,
+                                            "revision": 2,
                                             "architecture": "x64",
                                             "modernui": 1
                                         },
                                         "classnamespace": "box",
-                                        "rect": [ 550.0, 335.0, 910.0, 442.0 ],
+                                        "rect": [ 1329.0, 335.0, 910.0, 442.0 ],
                                         "boxes": [
                                             {
                                                 "box": {
@@ -14247,24 +14556,16 @@
                                             },
                                             {
                                                 "box": {
-                                                    "id": "obj-19",
-                                                    "maxclass": "newobj",
-                                                    "numinlets": 2,
-                                                    "numoutlets": 1,
-                                                    "outlettype": [ "int" ],
-                                                    "patching_rect": [ 502.0, 110.0, 33.0, 22.0 ],
-                                                    "text": "<< 7"
-                                                }
-                                            },
-                                            {
-                                                "box": {
                                                     "id": "obj-26",
                                                     "maxclass": "number",
+                                                    "maximum": 3,
+                                                    "minimum": 0,
                                                     "numinlets": 1,
                                                     "numoutlets": 2,
                                                     "outlettype": [ "", "bang" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 502.0, 135.0, 50.0, 22.0 ]
+                                                    "patching_rect": [ 502.0, 135.0, 50.0, 22.0 ],
+                                                    "varname": "arg__setElPos__1"
                                                 }
                                             },
                                             {
@@ -14274,8 +14575,8 @@
                                                     "numinlets": 2,
                                                     "numoutlets": 1,
                                                     "outlettype": [ "" ],
-                                                    "patching_rect": [ 502.0, 172.0, 86.0, 22.0 ],
-                                                    "text": "/setElPos 1 $1"
+                                                    "patching_rect": [ 502.0, 172.0, 98.0, 22.0 ],
+                                                    "text": "/setElPos 1 $1 0"
                                                 }
                                             },
                                             {
@@ -14409,12 +14710,6 @@
                                             },
                                             {
                                                 "patchline": {
-                                                    "destination": [ "obj-26", 0 ],
-                                                    "source": [ "obj-19", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
                                                     "destination": [ "obj-13", 0 ],
                                                     "source": [ "obj-2", 1 ]
                                                 }
@@ -14433,25 +14728,25 @@
                                             },
                                             {
                                                 "patchline": {
-                                                    "destination": [ "obj-19", 0 ],
+                                                    "destination": [ "obj-26", 0 ],
                                                     "source": [ "obj-21", 0 ]
                                                 }
                                             },
                                             {
                                                 "patchline": {
-                                                    "destination": [ "obj-19", 0 ],
+                                                    "destination": [ "obj-26", 0 ],
                                                     "source": [ "obj-22", 0 ]
                                                 }
                                             },
                                             {
                                                 "patchline": {
-                                                    "destination": [ "obj-19", 0 ],
+                                                    "destination": [ "obj-26", 0 ],
                                                     "source": [ "obj-23", 0 ]
                                                 }
                                             },
                                             {
                                                 "patchline": {
-                                                    "destination": [ "obj-19", 0 ],
+                                                    "destination": [ "obj-26", 0 ],
                                                     "source": [ "obj-24", 0 ]
                                                 }
                                             },
@@ -14481,7 +14776,7 @@
                                             }
                                         ]
                                     },
-                                    "patching_rect": [ 843.75, 644.0, 65.0, 22.0 ],
+                                    "patching_rect": [ 861.0, 495.0, 65.0, 22.0 ],
                                     "text": "p EL_POS"
                                 }
                             },
@@ -14489,11 +14784,14 @@
                                 "box": {
                                     "id": "obj-26",
                                     "maxclass": "number",
+                                    "maximum": 3,
+                                    "minimum": 0,
                                     "numinlets": 1,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 813.5, 486.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 811.0, 365.0, 50.0, 22.0 ],
+                                    "varname": "arg__setElPos__1"
                                 }
                             },
                             {
@@ -14503,8 +14801,8 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 813.5, 523.0, 86.0, 22.0 ],
-                                    "text": "/setElPos 1 $1"
+                                    "patching_rect": [ 811.0, 402.0, 98.0, 22.0 ],
+                                    "text": "/setElPos 1 $1 0"
                                 }
                             },
                             {
@@ -14514,7 +14812,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 724.0, 523.0, 77.0, 22.0 ],
+                                    "patching_rect": [ 722.0, 402.0, 77.0, 22.0 ],
                                     "text": "/getElPos $1"
                                 }
                             },
@@ -14527,7 +14825,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 724.0, 486.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 722.0, 365.0, 50.0, 22.0 ]
                                 }
                             },
                             {
@@ -14602,8 +14900,8 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 390.0, 366.0, 180.0, 20.0 ],
-                                    "text": "Enable report errors. Default on."
+                                    "patching_rect": [ 390.0, 366.0, 197.0, 20.0 ],
+                                    "text": "Enable error reports. On by default."
                                 }
                             },
                             {
@@ -14624,7 +14922,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 364.0, 364.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 364.0, 364.0, 24.0, 24.0 ],
+                                    "varname": "arg__reportError__0"
                                 }
                             },
                             {
@@ -14647,7 +14946,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 360.0, 328.0, 163.0, 20.0 ],
-                                    "text": "Errors"
+                                    "text": "Errors",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -14656,8 +14956,8 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 616.0, 668.0, 286.0, 20.0 ],
-                                    "text": "Double-click for STATUS and CONFIG register "
+                                    "patching_rect": [ 633.0, 519.0, 301.0, 20.0 ],
+                                    "text": "Double-click to see the STATUS and CONFIG registers"
                                 }
                             },
                             {
@@ -14667,7 +14967,7 @@
                                     "numinlets": 4,
                                     "numoutlets": 4,
                                     "outlettype": [ "", "", "", "" ],
-                                    "patching_rect": [ 616.0, 607.0, 360.625, 22.0 ],
+                                    "patching_rect": [ 633.0, 458.0, 360.625, 22.0 ],
                                     "text": "route /status /configRegister /elPos"
                                 }
                             },
@@ -14679,8 +14979,9 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 662.0, 324.0, 163.0, 20.0 ],
-                                    "text": "For debug"
+                                    "patching_rect": [ 660.0, 203.0, 163.0, 20.0 ],
+                                    "text": "For debug",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -14703,7 +15004,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 34.0, 328.0, 163.0, 20.0 ],
-                                    "text": "Motor driver settings"
+                                    "text": "Motor driver settings",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -14715,7 +15017,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 34.0, 82.0, 163.0, 20.0 ],
-                                    "text": "System settings"
+                                    "text": "System settings",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -14724,7 +15027,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 765.25, 174.0, 59.0, 20.0 ],
+                                    "patching_rect": [ 743.0, 110.0, 59.0, 20.0 ],
                                     "text": "device ID"
                                 }
                             },
@@ -14735,8 +15038,8 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 683.0, 197.0, 325.0, 47.0 ],
-                                    "text": "This message is automatically sent out when the STEP800 has (re)started. By watching the message, you can detect reset event of the STEP800 triggered by some reason."
+                                    "patching_rect": [ 660.0, 133.0, 341.0, 47.0 ],
+                                    "text": "This message is sent automatically when STEP800 has (re)started. By watching it, you can detect a reset of STEP800 for any reason. The second argument is the reset cause."
                                 }
                             },
                             {
@@ -14747,7 +15050,7 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 713.25, 171.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 691.0, 107.0, 50.0, 22.0 ]
                                 }
                             },
                             {
@@ -14758,7 +15061,7 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 683.0, 171.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 660.0, 107.0, 24.0, 24.0 ]
                                 }
                             },
                             {
@@ -14768,7 +15071,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "" ],
-                                    "patching_rect": [ 683.0, 138.0, 79.0, 22.0 ],
+                                    "patching_rect": [ 660.0, 74.0, 79.0, 22.0 ],
                                     "text": "route /booted"
                                 }
                             },
@@ -14779,8 +15082,9 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 683.0, 107.0, 150.0, 20.0 ],
-                                    "text": "Booted"
+                                    "patching_rect": [ 660.0, 43.0, 150.0, 20.0 ],
+                                    "text": "Booted",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -14790,7 +15094,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 461.0, 286.0, 161.0, 20.0 ],
-                                    "text": "Json parse succeeded"
+                                    "text": "JSON parse succeeded"
                                 }
                             },
                             {
@@ -14811,7 +15115,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 461.0, 255.0, 161.0, 20.0 ],
-                                    "text": "config.txt loaded"
+                                    "text": "Config file opened"
                                 }
                             },
                             {
@@ -14831,8 +15135,8 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 461.0, 225.0, 161.0, 20.0 ],
-                                    "text": "a valid microSD card inseted"
+                                    "patching_rect": [ 461.0, 225.0, 166.0, 20.0 ],
+                                    "text": "A valid microSD card inserted"
                                 }
                             },
                             {
@@ -14869,13 +15173,12 @@
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-50",
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 141.0, 197.0, 470.0, 20.0 ],
-                                    "text": "Returns the name of the configuration file read from the micro SD card on system boot."
+                                    "text": "Returns the name of the configuration file read from the microSD card on system boot."
                                 }
                             },
                             {
@@ -14964,7 +15267,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 34.0, 42.0, 127.5, 22.0 ],
-                                    "text": "Config"
+                                    "text": "Config",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -14976,7 +15280,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 34.0, 566.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 34.0, 558.0, 50.0, 22.0 ]
                                 }
                             },
                             {
@@ -14986,7 +15290,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 390.0, 704.0, 117.0, 22.0 ],
+                                    "patching_rect": [ 360.0, 692.0, 117.0, 22.0 ],
                                     "text": "/run 2 Strange_Data"
                                 }
                             },
@@ -14997,7 +15301,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 576.5, 480.0, 81.0, 22.0 ],
+                                    "patching_rect": [ 661.0, 342.0, 81.0, 22.0 ],
                                     "text": "/getStatusList"
                                 }
                             },
@@ -15007,7 +15311,7 @@
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 319.0, 741.0, 79.0, 22.0 ],
+                                    "patching_rect": [ 328.5, 733.0, 79.0, 22.0 ],
                                     "text": "s toSTEP800"
                                 }
                             },
@@ -15018,7 +15322,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 390.0, 630.0, 66.0, 22.0 ],
+                                    "patching_rect": [ 361.0, 625.0, 66.0, 22.0 ],
                                     "text": "/run 9 200."
                                 }
                             },
@@ -15029,7 +15333,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 390.0, 665.0, 100.0, 22.0 ],
+                                    "patching_rect": [ 361.0, 660.0, 100.0, 22.0 ],
                                     "text": "/wrongCommand"
                                 }
                             },
@@ -15066,13 +15370,13 @@
                                             {
                                                 "box": {
                                                     "id": "obj-47",
-                                                    "items": [ "7.5V", ",", "15V" ],
+                                                    "items": [ 320, "V/us", ",", 75, "V/us", ",", 110, "V/us", ",", 260, "V/us" ],
                                                     "maxclass": "umenu",
                                                     "numinlets": 1,
                                                     "numoutlets": 3,
                                                     "outlettype": [ "int", "", "" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 685.0, 254.0, 85.0, 22.0 ]
+                                                    "patching_rect": [ 787.0, 254.0, 85.0, 22.0 ]
                                                 }
                                             },
                                             {
@@ -15106,8 +15410,8 @@
                                                     "maxclass": "comment",
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
-                                                    "patching_rect": [ 787.0, 381.0, 100.0, 34.0 ],
-                                                    "text": "should be 5\nfor STEP800"
+                                                    "patching_rect": [ 787.0, 381.0, 224.0, 33.0 ],
+                                                    "text": "should be 5 (and EXT_CLK should be 1)\nfor STEP800"
                                                 }
                                             },
                                             {
@@ -15231,55 +15535,12 @@
                                             },
                                             {
                                                 "box": {
-                                                    "id": "obj-32",
-                                                    "maxclass": "comment",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 0,
-                                                    "patching_rect": [ 685.0, 232.0, 100.0, 20.0 ],
-                                                    "text": "VCCVAL"
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-33",
-                                                    "maxclass": "number",
-                                                    "numinlets": 1,
-                                                    "numoutlets": 2,
-                                                    "outlettype": [ "", "bang" ],
-                                                    "parameter_enable": 0,
-                                                    "patching_rect": [ 685.0, 206.0, 100.0, 22.0 ]
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-34",
-                                                    "maxclass": "newobj",
-                                                    "numinlets": 2,
-                                                    "numoutlets": 1,
-                                                    "outlettype": [ "int" ],
-                                                    "patching_rect": [ 685.0, 148.0, 33.0, 22.0 ],
-                                                    "text": ">> 9"
-                                                }
-                                            },
-                                            {
-                                                "box": {
-                                                    "id": "obj-35",
-                                                    "maxclass": "newobj",
-                                                    "numinlets": 2,
-                                                    "numoutlets": 1,
-                                                    "outlettype": [ "int" ],
-                                                    "patching_rect": [ 685.0, 178.0, 29.5, 22.0 ],
-                                                    "text": "& 1"
-                                                }
-                                            },
-                                            {
-                                                "box": {
                                                     "id": "obj-36",
                                                     "maxclass": "comment",
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
                                                     "patching_rect": [ 787.0, 232.0, 100.0, 20.0 ],
-                                                    "text": "UVLOVAL"
+                                                    "text": "POW_SR"
                                                 }
                                             },
                                             {
@@ -15312,7 +15573,7 @@
                                                     "numoutlets": 1,
                                                     "outlettype": [ "int" ],
                                                     "patching_rect": [ 787.0, 178.0, 29.5, 22.0 ],
-                                                    "text": "& 1"
+                                                    "text": "& 3"
                                                 }
                                             },
                                             {
@@ -15633,24 +15894,6 @@
                                             },
                                             {
                                                 "patchline": {
-                                                    "destination": [ "obj-47", 0 ],
-                                                    "source": [ "obj-33", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-35", 0 ],
-                                                    "source": [ "obj-34", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-33", 0 ],
-                                                    "source": [ "obj-35", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
                                                     "destination": [ "obj-14", 0 ],
                                                     "order": 8,
                                                     "source": [ "obj-38", 0 ]
@@ -15660,13 +15903,6 @@
                                                 "patchline": {
                                                     "destination": [ "obj-30", 0 ],
                                                     "order": 3,
-                                                    "source": [ "obj-38", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-34", 0 ],
-                                                    "order": 2,
                                                     "source": [ "obj-38", 0 ]
                                                 }
                                             },
@@ -15801,11 +16037,18 @@
                                                     "destination": [ "obj-70", 0 ],
                                                     "source": [ "obj-72", 0 ]
                                                 }
+                                            },
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-47", 0 ],
+                                                    "source": [ "obj-39", 0 ]
+                                                }
                                             }
                                         ]
                                     },
-                                    "patching_rect": [ 728.75, 644.0, 109.0, 22.0 ],
-                                    "text": "p config_STEP800"
+                                    "patching_rect": [ 746.0, 495.0, 109.0, 22.0 ],
+                                    "text": "p config_STEP800",
+                                    "varname": "swap__config"
                                 }
                             },
                             {
@@ -15837,6 +16080,170 @@
                                         "classnamespace": "box",
                                         "rect": [ 1022.0, 972.0, 925.0, 435.0 ],
                                         "boxes": [
+                                            {
+                                                "box": {
+                                                    "id": "obj-120",
+                                                    "maxclass": "comment",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 0,
+                                                    "patching_rect": [ 787.0, 381.0, 100.0, 20.0 ],
+                                                    "text": "High: HiZ"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-119",
+                                                    "maxclass": "comment",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 0,
+                                                    "patching_rect": [ 685.0, 381.0, 100.0, 20.0 ],
+                                                    "text": "Active Low"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-118",
+                                                    "maxclass": "comment",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 0,
+                                                    "patching_rect": [ 481.0, 381.0, 100.0, 20.0 ],
+                                                    "text": "Active High"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-117",
+                                                    "maxclass": "comment",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 0,
+                                                    "patching_rect": [ 73.0, 381.0, 100.0, 20.0 ],
+                                                    "text": "Active High"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-116",
+                                                    "maxclass": "comment",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 0,
+                                                    "patching_rect": [ 787.0, 252.0, 100.0, 20.0 ],
+                                                    "text": "Active High"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-115",
+                                                    "maxclass": "comment",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 0,
+                                                    "patching_rect": [ 685.0, 252.0, 100.0, 20.0 ],
+                                                    "text": "Active Low"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-114",
+                                                    "maxclass": "comment",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 0,
+                                                    "patching_rect": [ 583.0, 252.0, 100.0, 20.0 ],
+                                                    "text": "Active Low"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-113",
+                                                    "maxclass": "comment",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 0,
+                                                    "patching_rect": [ 481.0, 252.0, 100.0, 20.0 ],
+                                                    "text": "Active Low"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-112",
+                                                    "maxclass": "comment",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 0,
+                                                    "patching_rect": [ 379.0, 252.0, 100.0, 20.0 ],
+                                                    "text": "Active Low"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-111",
+                                                    "maxclass": "comment",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 0,
+                                                    "patching_rect": [ 277.0, 252.0, 100.0, 20.0 ],
+                                                    "text": "Active Low"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-110",
+                                                    "maxclass": "comment",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 0,
+                                                    "patching_rect": [ 175.0, 252.0, 100.0, 20.0 ],
+                                                    "text": "Active Low"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-109",
+                                                    "maxclass": "comment",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 0,
+                                                    "patching_rect": [ 73.0, 252.0, 100.0, 20.0 ],
+                                                    "text": "Active High"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "hidden": 1,
+                                                    "id": "obj-108",
+                                                    "maxclass": "message",
+                                                    "numinlets": 2,
+                                                    "numoutlets": 1,
+                                                    "outlettype": [ "" ],
+                                                    "patching_rect": [ 94.0, 37.0, 41.0, 22.0 ],
+                                                    "text": "set $1"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-106",
+                                                    "maxclass": "comment",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 0,
+                                                    "patching_rect": [ 137.0, 97.0, 30.0, 20.0 ],
+                                                    "text": "Dec"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "id": "obj-107",
+                                                    "maxclass": "comment",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 0,
+                                                    "patching_rect": [ 137.0, 72.0, 30.0, 20.0 ],
+                                                    "text": "Hex"
+                                                }
+                                            },
+                                            {
+                                                "box": {
+                                                    "format": 1,
+                                                    "id": "obj-105",
+                                                    "maxclass": "number",
+                                                    "numinlets": 1,
+                                                    "numoutlets": 2,
+                                                    "outlettype": [ "", "bang" ],
+                                                    "parameter_enable": 0,
+                                                    "patching_rect": [ 73.0, 71.0, 50.0, 22.0 ]
+                                                }
+                                            },
                                             {
                                                 "box": {
                                                     "id": "obj-104",
@@ -16318,7 +16725,7 @@
                                                     "numinlets": 1,
                                                     "numoutlets": 2,
                                                     "outlettype": [ "int", "int" ],
-                                                    "patching_rect": [ 14.0, 58.0, 67.0, 22.0 ],
+                                                    "patching_rect": [ 14.0, 45.0, 67.0, 22.0 ],
                                                     "text": "unpack 0 0"
                                                 }
                                             },
@@ -16557,7 +16964,7 @@
                                                     "numoutlets": 2,
                                                     "outlettype": [ "", "bang" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 73.0, 97.0, 50.0, 22.0 ]
+                                                    "patching_rect": [ 73.0, 97.0, 62.0, 22.0 ]
                                                 }
                                             }
                                         ],
@@ -16590,12 +16997,6 @@
                                                 "patchline": {
                                                     "destination": [ "obj-3", 0 ],
                                                     "source": [ "obj-2", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-38", 0 ],
-                                                    "source": [ "obj-2", 1 ]
                                                 }
                                             },
                                             {
@@ -16876,11 +17277,36 @@
                                                     "destination": [ "obj-78", 0 ],
                                                     "source": [ "obj-80", 0 ]
                                                 }
+                                            },
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-105", 0 ],
+                                                    "source": [ "obj-2", 1 ]
+                                                }
+                                            },
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-38", 0 ],
+                                                    "source": [ "obj-105", 0 ]
+                                                }
+                                            },
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-108", 0 ],
+                                                    "source": [ "obj-38", 0 ]
+                                                }
+                                            },
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-105", 0 ],
+                                                    "source": [ "obj-108", 0 ]
+                                                }
                                             }
                                         ]
                                     },
-                                    "patching_rect": [ 616.0, 644.0, 109.0, 22.0 ],
-                                    "text": "p status_STEP800"
+                                    "patching_rect": [ 633.0, 495.0, 109.0, 22.0 ],
+                                    "text": "p status_STEP800",
+                                    "varname": "swap__status"
                                 }
                             },
                             {
@@ -16889,7 +17315,7 @@
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 158.0, 630.0, 79.0, 22.0 ],
+                                    "patching_rect": [ 172.5, 633.0, 79.0, 22.0 ],
                                     "text": "s toSTEP800"
                                 }
                             },
@@ -16900,7 +17326,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 34.0, 595.0, 203.0, 22.0 ],
+                                    "patching_rect": [ 34.0, 587.0, 203.0, 22.0 ],
                                     "text": "/getLowSpeedOptimizeThreshold $1"
                                 }
                             },
@@ -16910,8 +17336,8 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 86.0, 504.0, 150.0, 20.0 ],
-                                    "text": "0.0 -976.3 [step/s]"
+                                    "patching_rect": [ 86.0, 496.0, 150.0, 20.0 ],
+                                    "text": "0.0 - 976.3 [step/s]"
                                 }
                             },
                             {
@@ -16925,7 +17351,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 34.0, 503.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 34.0, 495.0, 50.0, 22.0 ],
+                                    "varname": "arg__setLowSpeedOptimizeThreshold__1"
                                 }
                             },
                             {
@@ -16935,19 +17362,8 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 34.0, 533.0, 212.0, 22.0 ],
+                                    "patching_rect": [ 34.0, 525.0, 212.0, 22.0 ],
                                     "text": "/setLowSpeedOptimizeThreshold 1 $1"
-                                }
-                            },
-                            {
-                                "box": {
-                                    "id": "obj-25",
-                                    "maxclass": "message",
-                                    "numinlets": 2,
-                                    "numoutlets": 1,
-                                    "outlettype": [ "" ],
-                                    "patching_rect": [ 662.0, 366.0, 75.0, 22.0 ],
-                                    "text": "/resetDevice"
                                 }
                             },
                             {
@@ -16958,23 +17374,21 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 88.5, 359.0, 247.0, 33.0 ],
-                                    "text": "Reset the motor driver chip and set it up again with STEP800 default values."
+                                    "text": "Reset the driver IC and write the current settings of the board to it again."
                                 }
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-17",
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 105.0, 142.0, 430.0, 20.0 ],
-                                    "text": "Get the version text, which consist of a project name, compile date and time."
+                                    "patching_rect": [ 105.0, 142.0, 465.0, 20.0 ],
+                                    "text": "Get the version text, which consists of a project name, version, compile date and time."
                                 }
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-11",
                                     "maxclass": "comment",
                                     "numinlets": 1,
@@ -16990,7 +17404,7 @@
                                     "numinlets": 0,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 616.0, 577.0, 91.0, 22.0 ],
+                                    "patching_rect": [ 633.0, 428.0, 91.0, 22.0 ],
                                     "text": "r fromSTEP800"
                                 }
                             },
@@ -17034,7 +17448,7 @@
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 635.0, 517.0, 79.0, 22.0 ],
+                                    "patching_rect": [ 633.0, 396.0, 79.0, 22.0 ],
                                     "text": "s toSTEP800"
                                 }
                             },
@@ -17047,6 +17461,37 @@
                                     "outlettype": [ "" ],
                                     "patching_rect": [ 34.0, 106.0, 63.0, 22.0 ],
                                     "text": "/setDestIp"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "id": "obj-115",
+                                    "maxclass": "textbutton",
+                                    "numinlets": 1,
+                                    "numoutlets": 3,
+                                    "outlettype": [ "", "", "int" ],
+                                    "parameter_enable": 0,
+                                    "patching_rect": [ 886.5, 4.5, 113.25, 29.0 ],
+                                    "text": "Open Guide",
+                                    "texton": "Open Guide",
+                                    "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
+                                    "underline": 1,
+                                    "usetextovercolor": 1,
+                                    "varname": "link__Config"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "hidden": 1,
+                                    "id": "obj-116",
+                                    "linecount": 4,
+                                    "maxclass": "message",
+                                    "numinlets": 2,
+                                    "numoutlets": 1,
+                                    "outlettype": [ "" ],
+                                    "patching_rect": [ 792.0, 35.5, 217.0, 62.0 ],
+                                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/guides/communication-and-messages/",
+                                    "varname": "link__Config_url"
                                 }
                             }
                         ],
@@ -17111,8 +17556,57 @@
                             },
                             {
                                 "patchline": {
+                                    "destination": [ "obj-116", 0 ],
+                                    "hidden": 1,
+                                    "source": [ "obj-115", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-118", 0 ],
+                                    "source": [ "obj-117", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-119", 0 ],
+                                    "source": [ "obj-118", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-4", 0 ],
+                                    "source": [ "obj-119", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
                                     "destination": [ "obj-34", 0 ],
                                     "source": [ "obj-12", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-23", 0 ],
+                                    "source": [ "obj-120", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-123", 0 ],
+                                    "source": [ "obj-122", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-124", 1 ],
+                                    "source": [ "obj-123", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-125", 1 ],
+                                    "source": [ "obj-123", 1 ]
                                 }
                             },
                             {
@@ -17161,7 +17655,7 @@
                             },
                             {
                                 "patchline": {
-                                    "destination": [ "obj-4", 0 ],
+                                    "destination": [ "obj-72", 0 ],
                                     "source": [ "obj-19", 0 ]
                                 }
                             },
@@ -17169,24 +17663,6 @@
                                 "patchline": {
                                     "destination": [ "obj-4", 0 ],
                                     "source": [ "obj-2", 0 ]
-                                }
-                            },
-                            {
-                                "patchline": {
-                                    "destination": [ "obj-56", 0 ],
-                                    "source": [ "obj-22", 0 ]
-                                }
-                            },
-                            {
-                                "patchline": {
-                                    "destination": [ "obj-19", 0 ],
-                                    "source": [ "obj-23", 0 ]
-                                }
-                            },
-                            {
-                                "patchline": {
-                                    "destination": [ "obj-72", 0 ],
-                                    "source": [ "obj-25", 0 ]
                                 }
                             },
                             {
@@ -17223,12 +17699,6 @@
                                 "patchline": {
                                     "destination": [ "obj-34", 0 ],
                                     "source": [ "obj-33", 0 ]
-                                }
-                            },
-                            {
-                                "patchline": {
-                                    "destination": [ "obj-23", 0 ],
-                                    "source": [ "obj-35", 0 ]
                                 }
                             },
                             {
@@ -17351,7 +17821,7 @@
                             }
                         ]
                     },
-                    "patching_rect": [ 1019.0, 713.0, 53.0, 22.0 ],
+                    "patching_rect": [ 1019.0, 330.0, 53.0, 22.0 ],
                     "text": "p Config"
                 }
             },
@@ -17429,6 +17899,13 @@
             },
             {
                 "patchline": {
+                    "destination": [ "obj-37", 0 ],
+                    "hidden": 1,
+                    "source": [ "obj-20", 0 ]
+                }
+            },
+            {
+                "patchline": {
                     "destination": [ "obj-34", 3 ],
                     "source": [ "obj-21", 0 ]
                 }
@@ -17494,12 +17971,6 @@
                 "patchline": {
                     "destination": [ "obj-28", 0 ],
                     "source": [ "obj-36", 0 ]
-                }
-            },
-            {
-                "patchline": {
-                    "destination": [ "obj-2", 0 ],
-                    "source": [ "obj-37", 0 ]
                 }
             },
             {
