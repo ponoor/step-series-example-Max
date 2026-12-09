@@ -93,7 +93,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 734.5, 378.0, 150.0, 34.0 ],
-                                    "text": "The same functions exist for the LIMIT inputs."
+                                    "text": "The same functions exist for the LIMIT inputs.",
+                                    "varname": "only400__limitSensor__comment"
                                 }
                             },
                             {
@@ -104,7 +105,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 708.5, 383.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 708.5, 383.0, 24.0, 24.0 ],
+                                    "varname": "only400__limitSensor__button"
                                 }
                             },
                             {
@@ -277,7 +279,8 @@
                                                     "numoutlets": 1,
                                                     "outlettype": [ "int" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 409.0, 379.0, 24.0, 24.0 ]
+                                                    "patching_rect": [ 409.0, 379.0, 24.0, 24.0 ],
+                                                    "varname": "arg__setProhibitMotionOnLimitSw__1"
                                                 }
                                             },
                                             {
@@ -366,7 +369,8 @@
                                                     "numoutlets": 2,
                                                     "outlettype": [ "", "bang" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 143.0, 396.0, 27.0, 22.0 ]
+                                                    "patching_rect": [ 143.0, 396.0, 27.0, 22.0 ],
+                                                    "varname": "arg__setLimitSwMode__1"
                                                 }
                                             },
                                             {
@@ -422,7 +426,8 @@
                                                     "numoutlets": 1,
                                                     "outlettype": [ "int" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 132.0, 169.0, 24.0, 24.0 ]
+                                                    "patching_rect": [ 132.0, 169.0, 24.0, 24.0 ],
+                                                    "varname": "arg__enableLimitSwReport__1"
                                                 }
                                             },
                                             {
@@ -610,7 +615,8 @@
                                         "globalpatchername": "",
                                         "tags": ""
                                     },
-                                    "text": "p limitSensor"
+                                    "text": "p limitSensor",
+                                    "varname": "only400__limitSensor"
                                 }
                             },
                             {
@@ -1073,7 +1079,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 67.5, 189.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 67.5, 189.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableHomeSwReport__1"
                                 }
                             },
                             {
@@ -1118,7 +1125,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 67.5, 259.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 67.5, 259.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableSwEventReport__1"
                                 }
                             },
                             {
@@ -1140,7 +1148,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 63.0, 500.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 63.0, 500.0, 24.0, 24.0 ],
+                                    "varname": "arg__setProhibitMotionOnHomeSw__1"
                                 }
                             },
                             {
@@ -1186,7 +1195,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 531.5, 138.0, 27.0, 22.0 ]
+                                    "patching_rect": [ 531.5, 138.0, 27.0, 22.0 ],
+                                    "varname": "arg__setHomeSwMode__1"
                                 }
                             },
                             {
@@ -2184,7 +2194,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 340.0, 385.0, 57.0, 22.0 ]
+                                    "patching_rect": [ 340.0, 385.0, 57.0, 22.0 ],
+                                    "varname": "arg__setMaxSpeed__1"
                                 }
                             },
                             {
@@ -2388,7 +2399,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 144.5, 380.0, 66.0, 22.0 ]
+                                    "patching_rect": [ 144.5, 380.0, 66.0, 22.0 ],
+                                    "varname": "arg__run__1"
                                 }
                             },
                             {
@@ -2480,7 +2492,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 119.5, 584.0, 40.0, 22.0 ]
+                                    "patching_rect": [ 119.5, 584.0, 40.0, 22.0 ],
+                                    "varname": "arg__setMicrostepMode__1"
                                 }
                             },
                             {
@@ -2576,7 +2589,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 620.6, 308.0, 42.0, 22.0 ]
+                                    "patching_rect": [ 620.6, 308.0, 42.0, 22.0 ],
+                                    "varname": "arg__setTval__1"
                                 }
                             },
                             {
@@ -2589,7 +2603,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 833.0, 308.0, 42.0, 22.0 ]
+                                    "patching_rect": [ 833.0, 308.0, 42.0, 22.0 ],
+                                    "varname": "arg__setTval__4"
                                 }
                             },
                             {
@@ -2602,7 +2617,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 762.0, 308.0, 42.0, 22.0 ]
+                                    "patching_rect": [ 762.0, 308.0, 42.0, 22.0 ],
+                                    "varname": "arg__setTval__3"
                                 }
                             },
                             {
@@ -2615,7 +2631,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 691.4, 308.0, 42.0, 22.0 ]
+                                    "patching_rect": [ 691.4, 308.0, 42.0, 22.0 ],
+                                    "varname": "arg__setTval__2"
                                 }
                             },
                             {
@@ -2744,7 +2761,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 617.9, 125.0, 42.0, 22.0 ]
+                                    "patching_rect": [ 617.9, 125.0, 42.0, 22.0 ],
+                                    "varname": "arg__setKval__1"
                                 }
                             },
                             {
@@ -2757,7 +2775,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 830.3, 125.0, 42.0, 22.0 ]
+                                    "patching_rect": [ 830.3, 125.0, 42.0, 22.0 ],
+                                    "varname": "arg__setKval__4"
                                 }
                             },
                             {
@@ -2770,7 +2789,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 759.3, 125.0, 42.0, 22.0 ]
+                                    "patching_rect": [ 759.3, 125.0, 42.0, 22.0 ],
+                                    "varname": "arg__setKval__3"
                                 }
                             },
                             {
@@ -2783,7 +2803,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 688.6999999999999, 125.0, 42.0, 22.0 ]
+                                    "patching_rect": [ 688.6999999999999, 125.0, 42.0, 22.0 ],
+                                    "varname": "arg__setKval__2"
                                 }
                             },
                             {
@@ -3193,7 +3214,8 @@
                         "globalpatchername": "",
                         "tags": ""
                     },
-                    "text": "p CurrentMode"
+                    "text": "p CurrentMode",
+                    "varname": "only400__CurrentMode"
                 }
             },
             {
@@ -3398,7 +3420,8 @@
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
                                                     "patching_rect": [ 54.5, 104.0, 290.0, 20.0 ],
-                                                    "text": "Stall detection works only in the voltage mode."
+                                                    "text": "Stall detection works only in the voltage mode.",
+                                                    "varname": "only400__stall_voltage_mode"
                                                 }
                                             },
                                             {
@@ -3421,7 +3444,8 @@
                                                     "numoutlets": 1,
                                                     "outlettype": [ "int" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 54.5, 136.0, 24.0, 24.0 ]
+                                                    "patching_rect": [ 54.5, 136.0, 24.0, 24.0 ],
+                                                    "varname": "arg__enableStallReport__1"
                                                 }
                                             },
                                             {
@@ -3442,7 +3466,8 @@
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
                                                     "patching_rect": [ 204.0, 255.0, 39.0, 20.0 ],
-                                                    "text": "0-31"
+                                                    "text": "0-31",
+                                                    "varname": "swap__stall_range"
                                                 }
                                             },
                                             {
@@ -3476,7 +3501,8 @@
                                                     "numoutlets": 1,
                                                     "outlettype": [ "float" ],
                                                     "patching_rect": [ 192.0, 361.0, 47.0, 22.0 ],
-                                                    "text": "* 312.5"
+                                                    "text": "* 312.5",
+                                                    "varname": "swap__stall_calc"
                                                 }
                                             },
                                             {
@@ -3500,7 +3526,8 @@
                                                     "numoutlets": 2,
                                                     "outlettype": [ "", "bang" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 152.0, 255.0, 50.0, 22.0 ]
+                                                    "patching_rect": [ 152.0, 255.0, 50.0, 22.0 ],
+                                                    "varname": "arg__setStallThreshold__1"
                                                 }
                                             },
                                             {
@@ -3658,7 +3685,8 @@
                                                     "numoutlets": 2,
                                                     "outlettype": [ "", "bang" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 253.0, 456.0, 50.0, 22.0 ]
+                                                    "patching_rect": [ 253.0, 456.0, 50.0, 22.0 ],
+                                                    "varname": "arg__run__1"
                                                 }
                                             },
                                             {
@@ -3870,7 +3898,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 36.0, 654.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 36.0, 654.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableHizReport__1"
                                 }
                             },
                             {
@@ -3940,7 +3969,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 35.0, 574.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 35.0, 574.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableMotorStatusReport__1"
                                 }
                             },
                             {
@@ -3983,7 +4013,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 35.0, 495.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 35.0, 495.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableBusyReport__1"
                                 }
                             },
                             {
@@ -4312,7 +4343,8 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 511.0000000000001, 262.0, 145.0, 22.0 ]
+                                    "patching_rect": [ 511.0000000000001, 262.0, 145.0, 22.0 ],
+                                    "varname": "swap__thermal_status"
                                 }
                             },
                             {
@@ -4421,7 +4453,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 35.0, 117.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 35.0, 117.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableUvloReport__1"
                                 }
                             },
                             {
@@ -4499,7 +4532,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "float" ],
                                     "patching_rect": [ 274.6666666666665, 426.0, 47.0, 22.0 ],
-                                    "text": "* 312.5"
+                                    "text": "* 312.5",
+                                    "varname": "swap__overcurrent_calc"
                                 }
                             },
                             {
@@ -4509,7 +4543,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 302.6666666666665, 339.0, 33.0, 20.0 ],
-                                    "text": "0-31"
+                                    "text": "0-31",
+                                    "varname": "swap__overcurrent_range"
                                 }
                             },
                             {
@@ -4522,7 +4557,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 252.66666666666652, 339.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 252.66666666666652, 339.0, 50.0, 22.0 ],
+                                    "varname": "arg__setOverCurrentThreshold__1"
                                 }
                             },
                             {
@@ -4544,7 +4580,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 34.666666666666515, 315.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 34.666666666666515, 315.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableOverCurrentReport__1"
                                 }
                             },
                             {
@@ -4566,7 +4603,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 35.0, 211.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 35.0, 211.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableThermalStatusReport__1"
                                 }
                             },
                             {
@@ -5140,7 +5178,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 158.0, 431.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 158.0, 431.0, 50.0, 22.0 ],
+                                    "varname": "arg__setDec__1"
                                 }
                             },
                             {
@@ -5217,7 +5256,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 158.0, 313.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 158.0, 313.0, 50.0, 22.0 ],
+                                    "varname": "arg__setAcc__1"
                                 }
                             },
                             {
@@ -5304,7 +5344,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 160.0, 200.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 160.0, 200.0, 50.0, 22.0 ],
+                                    "varname": "arg__setMaxSpeed__1"
                                 }
                             },
                             {
@@ -5506,7 +5547,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 734.0, 329.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 734.0, 329.0, 50.0, 22.0 ],
+                                    "varname": "arg__setSpeedProfile__3"
                                 }
                             },
                             {
@@ -5520,7 +5562,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 707.0, 298.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 707.0, 298.0, 50.0, 22.0 ],
+                                    "varname": "arg__setSpeedProfile__2"
                                 }
                             },
                             {
@@ -5534,7 +5577,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 685.0, 270.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 685.0, 270.0, 50.0, 22.0 ],
+                                    "varname": "arg__setSpeedProfile__1"
                                 }
                             },
                             {
@@ -5971,7 +6015,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 418.0, 590.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 418.0, 590.0, 50.0, 22.0 ],
+                                    "varname": "arg__setBrakeTransitionDuration__1"
                                 }
                             },
                             {
@@ -6018,7 +6063,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 637.0, 425.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 637.0, 425.0, 50.0, 22.0 ],
+                                    "varname": "arg__run__1"
                                 }
                             },
                             {
@@ -6163,7 +6209,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 838.0, 427.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 838.0, 427.0, 50.0, 22.0 ],
+                                    "varname": "arg__setHoldKval__1"
                                 }
                             },
                             {
@@ -6185,7 +6232,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 21.0, 380.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 21.0, 380.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableElectromagnetBrake__1"
                                 }
                             },
                             {
@@ -6207,7 +6255,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 51.75, 458.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 51.75, 458.0, 24.0, 24.0 ],
+                                    "varname": "arg__activate__1"
                                 }
                             },
                             {
@@ -6491,7 +6540,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 712.0, 59.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 712.0, 59.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableHizReport__1"
                                 }
                             },
                             {
@@ -7077,7 +7127,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 148.0, 251.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 148.0, 251.0, 50.0, 22.0 ],
+                                    "varname": "arg__runRaw__1"
                                 }
                             },
                             {
@@ -7186,7 +7237,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 44.0, 669.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 44.0, 669.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableMotorStatusReport__1"
                                 }
                             },
                             {
@@ -7262,7 +7314,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 30.0, 589.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 30.0, 589.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableBusyReport__1"
                                 }
                             },
                             {
@@ -7339,7 +7392,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 632.5, 625.0, 71.0, 22.0 ]
+                                    "patching_rect": [ 632.5, 625.0, 71.0, 22.0 ],
+                                    "varname": "arg__goToDir__2"
                                 }
                             },
                             {
@@ -7392,7 +7446,8 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 550.1666666666665, 625.0, 75.0, 22.0 ]
+                                    "patching_rect": [ 550.1666666666665, 625.0, 75.0, 22.0 ],
+                                    "varname": "arg__goToDir__1"
                                 }
                             },
                             {
@@ -7456,7 +7511,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 139.0, 448.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 139.0, 448.0, 50.0, 22.0 ],
+                                    "varname": "arg__move__1"
                                 }
                             },
                             {
@@ -7575,7 +7631,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 137.0, 178.0, 66.0, 22.0 ]
+                                    "patching_rect": [ 137.0, 178.0, 66.0, 22.0 ],
+                                    "varname": "arg__run__1"
                                 }
                             },
                             {
@@ -7809,7 +7866,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 791.0, 208.0, 52.0, 22.0 ]
+                                    "patching_rect": [ 791.0, 208.0, 52.0, 22.0 ],
+                                    "varname": "arg__setSpeedProfile__3"
                                 }
                             },
                             {
@@ -7823,7 +7881,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 722.0, 208.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 722.0, 208.0, 50.0, 22.0 ],
+                                    "varname": "arg__setSpeedProfile__2"
                                 }
                             },
                             {
@@ -7837,7 +7896,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 653.0, 208.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 653.0, 208.0, 50.0, 22.0 ],
+                                    "varname": "arg__setSpeedProfile__1"
                                 }
                             },
                             {
@@ -8365,7 +8425,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 213.0, 595.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 213.0, 595.0, 50.0, 22.0 ],
+                                    "varname": "arg__setFullstepSpeed__1"
                                 }
                             },
                             {
@@ -8487,7 +8548,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 165.5, 462.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 165.5, 462.0, 50.0, 22.0 ],
+                                    "varname": "arg__goTo__1"
                                 }
                             },
                             {
@@ -8565,7 +8627,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 462.0, 221.0, 72.0, 22.0 ]
+                                    "patching_rect": [ 462.0, 221.0, 72.0, 22.0 ],
+                                    "varname": "arg__setPosition__1"
                                 }
                             },
                             {
@@ -8709,7 +8772,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 35.0, 306.0, 40.0, 22.0 ]
+                                    "patching_rect": [ 35.0, 306.0, 40.0, 22.0 ],
+                                    "varname": "arg__setMicrostepMode__1"
                                 }
                             },
                             {
@@ -9379,7 +9443,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 391.25, 723.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 391.25, 723.0, 50.0, 22.0 ],
+                                    "varname": "arg__setMinSpeed__1"
                                 }
                             },
                             {
@@ -10021,7 +10086,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 737.75, 633.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 737.75, 633.0, 50.0, 22.0 ],
+                                    "varname": "arg__setReleaseSwTimeout__1"
                                 }
                             },
                             {
@@ -10069,7 +10135,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 201.0, 157.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 201.0, 157.0, 50.0, 22.0 ],
+                                    "varname": "arg__setHomingSpeed__1"
                                 }
                             },
                             {
@@ -10125,7 +10192,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 700.25, 489.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 700.25, 489.0, 50.0, 22.0 ],
+                                    "varname": "arg__setGoUntilTimeout__1"
                                 }
                             },
                             {
@@ -10148,7 +10216,8 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 39.0, 157.0, 75.0, 22.0 ]
+                                    "patching_rect": [ 39.0, 157.0, 75.0, 22.0 ],
+                                    "varname": "arg__setHomingDirection__1"
                                 }
                             },
                             {
@@ -10393,7 +10462,8 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 137.5, 658.0, 356.0, 22.0 ]
+                                    "patching_rect": [ 137.5, 658.0, 356.0, 22.0 ],
+                                    "varname": "arg__releaseSw__1"
                                 }
                             },
                             {
@@ -10428,7 +10498,8 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 396.5, 686.0, 97.0, 22.0 ]
+                                    "patching_rect": [ 396.5, 686.0, 97.0, 22.0 ],
+                                    "varname": "arg__releaseSw__2"
                                 }
                             },
                             {
@@ -10493,7 +10564,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 185.0, 517.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 185.0, 517.0, 50.0, 22.0 ],
+                                    "varname": "arg__goUntil__2"
                                 }
                             },
                             {
@@ -10506,7 +10578,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 138.5, 517.0, 27.0, 22.0 ]
+                                    "patching_rect": [ 138.5, 517.0, 27.0, 22.0 ],
+                                    "varname": "arg__goUntil__1"
                                 }
                             },
                             {
@@ -11639,7 +11712,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 22.25, 469.0, 275.0, 20.0 ],
-                                    "text": "Sets the target positions for all 4 motors at once."
+                                    "text": "Sets the target positions for all 4 motors at once.",
+                                    "varname": "swap__servo_positions__1"
                                 }
                             },
                             {
@@ -11660,7 +11734,8 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 45.0, 593.0, 215.0, 22.0 ]
+                                    "patching_rect": [ 45.0, 593.0, 215.0, 22.0 ],
+                                    "varname": "swap__servo_positions__7"
                                 }
                             },
                             {
@@ -11670,7 +11745,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 224.0, 494.0, 49.0, 20.0 ],
-                                    "text": "motor 4"
+                                    "text": "motor 4",
+                                    "varname": "swap__servo_positions__5"
                                 }
                             },
                             {
@@ -11683,7 +11759,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 224.5, 519.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 224.5, 519.0, 50.0, 22.0 ],
+                                    "varname": "arg__setTargetPositionList__3"
                                 }
                             },
                             {
@@ -11693,7 +11770,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 173.0, 494.0, 49.0, 20.0 ],
-                                    "text": "motor 3"
+                                    "text": "motor 3",
+                                    "varname": "swap__servo_positions__4"
                                 }
                             },
                             {
@@ -11706,7 +11784,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 173.5, 519.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 173.5, 519.0, 50.0, 22.0 ],
+                                    "varname": "arg__setTargetPositionList__2"
                                 }
                             },
                             {
@@ -11716,7 +11795,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 122.0, 494.0, 49.0, 20.0 ],
-                                    "text": "motor 2"
+                                    "text": "motor 2",
+                                    "varname": "swap__servo_positions__3"
                                 }
                             },
                             {
@@ -11729,7 +11809,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 122.5, 519.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 122.5, 519.0, 50.0, 22.0 ],
+                                    "varname": "arg__setTargetPositionList__1"
                                 }
                             },
                             {
@@ -11739,7 +11820,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 71.0, 494.0, 49.0, 20.0 ],
-                                    "text": "motor 1"
+                                    "text": "motor 1",
+                                    "varname": "swap__servo_positions__2"
                                 }
                             },
                             {
@@ -11752,7 +11834,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 71.5, 519.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 71.5, 519.0, 50.0, 22.0 ],
+                                    "varname": "arg__setTargetPositionList__0"
                                 }
                             },
                             {
@@ -11763,7 +11846,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
                                     "patching_rect": [ 22.25, 550.0, 185.0, 22.0 ],
-                                    "text": "pak /setTargetPositionList 0 0 0 0"
+                                    "text": "pak /setTargetPositionList 0 0 0 0",
+                                    "varname": "swap__servo_positions__6"
                                 }
                             },
                             {
@@ -12160,7 +12244,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 584.5, 216.5, 54.0, 22.0 ]
+                                    "patching_rect": [ 584.5, 216.5, 54.0, 22.0 ],
+                                    "varname": "arg__setServoParam__3"
                                 }
                             },
                             {
@@ -12173,7 +12258,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 527.5, 216.5, 54.0, 22.0 ]
+                                    "patching_rect": [ 527.5, 216.5, 54.0, 22.0 ],
+                                    "varname": "arg__setServoParam__2"
                                 }
                             },
                             {
@@ -12186,7 +12272,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 471.5, 216.5, 54.0, 22.0 ]
+                                    "patching_rect": [ 471.5, 216.5, 54.0, 22.0 ],
+                                    "varname": "arg__setServoParam__1"
                                 }
                             },
                             {
@@ -12243,7 +12330,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 360.5, 605.0, 59.0, 22.0 ]
+                                    "patching_rect": [ 360.5, 605.0, 59.0, 22.0 ],
+                                    "varname": "arg__setTargetPosition__1"
                                 }
                             },
                             {
@@ -12265,7 +12353,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 19.0, 87.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 19.0, 87.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableServoMode__1"
                                 }
                             },
                             {
@@ -12382,7 +12471,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 937.0, 265.0, 58.0, 22.0 ]
+                                    "patching_rect": [ 937.0, 265.0, 58.0, 22.0 ],
+                                    "varname": "arg__setSpeedProfile__3"
                                 }
                             },
                             {
@@ -12396,7 +12486,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 910.0, 234.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 910.0, 234.0, 50.0, 22.0 ],
+                                    "varname": "arg__setSpeedProfile__2"
                                 }
                             },
                             {
@@ -12410,7 +12501,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 888.0, 206.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 888.0, 206.0, 50.0, 22.0 ],
+                                    "varname": "arg__setSpeedProfile__1"
                                 }
                             },
                             {
@@ -13316,7 +13408,8 @@
                                                     "numoutlets": 2,
                                                     "outlettype": [ "", "bang" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 724.0, 349.0, 50.0, 22.0 ]
+                                                    "patching_rect": [ 724.0, 349.0, 50.0, 22.0 ],
+                                                    "varname": "arg__run__1"
                                                 }
                                             },
                                             {
@@ -13636,7 +13729,8 @@
                                                     "numoutlets": 2,
                                                     "outlettype": [ "", "bang" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 129.75, 195.0, 47.900000000000006, 22.0 ]
+                                                    "patching_rect": [ 129.75, 195.0, 47.900000000000006, 22.0 ],
+                                                    "varname": "arg__setBemfParam__1"
                                                 }
                                             },
                                             {
@@ -13673,7 +13767,8 @@
                                                     "numoutlets": 2,
                                                     "outlettype": [ "", "bang" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 237.49999999999997, 195.0, 44.0, 22.0 ]
+                                                    "patching_rect": [ 237.49999999999997, 195.0, 44.0, 22.0 ],
+                                                    "varname": "arg__setBemfParam__3"
                                                 }
                                             },
                                             {
@@ -13687,7 +13782,8 @@
                                                     "numoutlets": 2,
                                                     "outlettype": [ "", "bang" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 186.49999999999997, 195.0, 44.0, 22.0 ]
+                                                    "patching_rect": [ 186.49999999999997, 195.0, 44.0, 22.0 ],
+                                                    "varname": "arg__setBemfParam__2"
                                                 }
                                             },
                                             {
@@ -13701,7 +13797,8 @@
                                                     "numoutlets": 2,
                                                     "outlettype": [ "", "bang" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 288.49999999999994, 195.0, 44.0, 22.0 ]
+                                                    "patching_rect": [ 288.49999999999994, 195.0, 44.0, 22.0 ],
+                                                    "varname": "arg__setBemfParam__4"
                                                 }
                                             },
                                             {
@@ -14019,7 +14116,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 649.5, 101.0, 331.0, 62.0 ],
-                                    "text": "Note:<br>KVAL registers are used only in the voltage mode. In the current mode, use the TVAL registers instead. See the \"CurrentMode\" tab."
+                                    "text": "Note:<br>KVAL registers are used only in the voltage mode. In the current mode, use the TVAL registers instead. See the \"CurrentMode\" tab.",
+                                    "varname": "only400__kval_current_mode_note"
                                 }
                             },
                             {
@@ -14098,7 +14196,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 490.20000000000005, 571.0, 44.0, 22.0 ]
+                                    "patching_rect": [ 490.20000000000005, 571.0, 44.0, 22.0 ],
+                                    "varname": "arg__setBemfParam__1"
                                 }
                             },
                             {
@@ -14135,7 +14234,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 579.7, 571.0, 44.0, 22.0 ]
+                                    "patching_rect": [ 579.7, 571.0, 44.0, 22.0 ],
+                                    "varname": "arg__setBemfParam__3"
                                 }
                             },
                             {
@@ -14149,7 +14249,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 533.7, 571.0, 44.0, 22.0 ]
+                                    "patching_rect": [ 533.7, 571.0, 44.0, 22.0 ],
+                                    "varname": "arg__setBemfParam__2"
                                 }
                             },
                             {
@@ -14163,7 +14264,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 628.7, 571.0, 44.0, 22.0 ]
+                                    "patching_rect": [ 628.7, 571.0, 44.0, 22.0 ],
+                                    "varname": "arg__setBemfParam__4"
                                 }
                             },
                             {
@@ -14304,7 +14406,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 119.0, 658.0, 66.0, 22.0 ]
+                                    "patching_rect": [ 119.0, 658.0, 66.0, 22.0 ],
+                                    "varname": "arg__run__1"
                                 }
                             },
                             {
@@ -14465,7 +14568,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 549.4, 247.0, 42.0, 22.0 ]
+                                    "patching_rect": [ 549.4, 247.0, 42.0, 22.0 ],
+                                    "varname": "arg__setKval__1"
                                 }
                             },
                             {
@@ -14478,7 +14582,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 761.8, 247.0, 42.0, 22.0 ]
+                                    "patching_rect": [ 761.8, 247.0, 42.0, 22.0 ],
+                                    "varname": "arg__setKval__4"
                                 }
                             },
                             {
@@ -14491,7 +14596,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 690.8, 247.0, 42.0, 22.0 ]
+                                    "patching_rect": [ 690.8, 247.0, 42.0, 22.0 ],
+                                    "varname": "arg__setKval__3"
                                 }
                             },
                             {
@@ -14504,7 +14610,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 620.1999999999999, 247.0, 42.0, 22.0 ]
+                                    "patching_rect": [ 620.1999999999999, 247.0, 42.0, 22.0 ],
+                                    "varname": "arg__setKval__2"
                                 }
                             },
                             {
@@ -14680,7 +14787,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 158.0, 484.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 158.0, 484.0, 50.0, 22.0 ],
+                                    "varname": "arg__setDecKval__1"
                                 }
                             },
                             {
@@ -14757,7 +14865,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 158.0, 384.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 158.0, 384.0, 50.0, 22.0 ],
+                                    "varname": "arg__setAccKval__1"
                                 }
                             },
                             {
@@ -14834,7 +14943,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 158.0, 282.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 158.0, 282.0, 50.0, 22.0 ],
+                                    "varname": "arg__setRunKval__1"
                                 }
                             },
                             {
@@ -15034,7 +15144,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 158.0, 177.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 158.0, 177.0, 50.0, 22.0 ],
+                                    "varname": "arg__setHoldKval__1"
                                 }
                             },
                             {
@@ -15441,7 +15552,8 @@
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 41.0, 369.0, 50.0, 22.0 ]
+                    "patching_rect": [ 41.0, 369.0, 50.0, 22.0 ],
+                    "varname": "arg__run__1"
                 }
             },
             {
@@ -15579,7 +15691,8 @@
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 753.75, 620.0, 52.0, 22.0 ]
+                    "patching_rect": [ 753.75, 620.0, 52.0, 22.0 ],
+                    "varname": "arg__setSpeedProfile__3"
                 }
             },
             {
@@ -15593,7 +15706,8 @@
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 700.75, 593.0, 55.0, 22.0 ]
+                    "patching_rect": [ 700.75, 593.0, 55.0, 22.0 ],
+                    "varname": "arg__setSpeedProfile__2"
                 }
             },
             {
@@ -15607,7 +15721,8 @@
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 648.75, 565.0, 55.0, 22.0 ]
+                    "patching_rect": [ 648.75, 565.0, 55.0, 22.0 ],
+                    "varname": "arg__setSpeedProfile__1"
                 }
             },
             {
@@ -15663,7 +15778,8 @@
                     "numoutlets": 2,
                     "outlettype": [ "", "bang" ],
                     "parameter_enable": 0,
-                    "patching_rect": [ 41.0, 501.0, 50.0, 22.0 ]
+                    "patching_rect": [ 41.0, 501.0, 50.0, 22.0 ],
+                    "varname": "arg__setKval__2"
                 }
             },
             {
@@ -16132,7 +16248,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 39.0, 481.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 39.0, 481.0, 24.0, 24.0 ],
+                                    "varname": "arg__enableLowSpeedOptimize__1"
                                 }
                             },
                             {
@@ -16278,7 +16395,8 @@
                                                     "numoutlets": 2,
                                                     "outlettype": [ "", "bang" ],
                                                     "parameter_enable": 0,
-                                                    "patching_rect": [ 502.0, 135.0, 50.0, 22.0 ]
+                                                    "patching_rect": [ 502.0, 135.0, 50.0, 22.0 ],
+                                                    "varname": "arg__setElPos__1"
                                                 }
                                             },
                                             {
@@ -16515,7 +16633,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 813.5, 486.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 813.5, 486.0, 50.0, 22.0 ],
+                                    "varname": "arg__setElPos__1"
                                 }
                             },
                             {
@@ -16647,7 +16766,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 364.0, 364.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 364.0, 364.0, 24.0, 24.0 ],
+                                    "varname": "arg__reportError__0"
                                 }
                             },
                             {
@@ -16703,7 +16823,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 742.0, 355.0, 220.0, 34.0 ],
-                                    "text": "Acquires the ADC_OUT register value from the PowerSTEP01."
+                                    "text": "Acquires the ADC_OUT register value from the PowerSTEP01.",
+                                    "varname": "only400__adcval__3"
                                 }
                             },
                             {
@@ -17074,7 +17195,8 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 662.0, 355.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 662.0, 355.0, 50.0, 22.0 ],
+                                    "varname": "only400__adcval__1"
                                 }
                             },
                             {
@@ -17085,7 +17207,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
                                     "patching_rect": [ 662.0, 382.0, 82.0, 22.0 ],
-                                    "text": "/getAdcVal $1"
+                                    "text": "/getAdcVal $1",
+                                    "varname": "only400__adcval__2"
                                 }
                             },
                             {
@@ -17904,7 +18027,8 @@
                                         "globalpatchername": "",
                                         "tags": ""
                                     },
-                                    "text": "p config_STEP400"
+                                    "text": "p config_STEP400",
+                                    "varname": "swap__config"
                                 }
                             },
                             {
@@ -19115,7 +19239,8 @@
                                         "globalpatchername": "",
                                         "tags": ""
                                     },
-                                    "text": "p status_STEP400"
+                                    "text": "p status_STEP400",
+                                    "varname": "swap__status"
                                 }
                             },
                             {
@@ -19160,7 +19285,8 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 39.0, 549.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 39.0, 549.0, 50.0, 22.0 ],
+                                    "varname": "arg__setLowSpeedOptimizeThreshold__1"
                                 }
                             },
                             {

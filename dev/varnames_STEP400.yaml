@@ -1,0 +1,38 @@
+# Hand-picked scripting names (varname) for the STEP400 master. fix_varnames.py adds
+# the arg__ names by itself. Keys: patcher path, then box id.
+# only400__*  boxes the STEP800 generator deletes
+# swap__*     boxes the STEP800 generator replaces
+only400:
+  /:
+    obj-53: only400__CurrentMode              # p CurrentMode (a tab)
+  /p Sensor:
+    obj-84: only400__limitSensor              # p limitSensor
+    obj-86: only400__limitSensor__button      # the button that opens it
+    obj-88: only400__limitSensor__comment     # "The same functions exist for the LIMIT inputs."
+  /p Config:
+    obj-44: only400__adcval__1                # motor ID menu of /getAdcVal
+    obj-43: only400__adcval__2                # /getAdcVal $1
+    obj-95: only400__adcval__3                # its comment
+  /p Alarms/p Stall_STEP400:
+    obj-8: only400__stall_voltage_mode        # "Stall detection works only in the voltage mode."
+  /p KVAL:
+    obj-87: only400__kval_current_mode_note   # "KVAL registers are used only in the voltage mode ..."
+swap:
+  /p Config:
+    obj-40: swap__config                      # p config_STEP400
+    obj-67: swap__status                      # p status_STEP400
+  /p Alarms:
+    obj-45: swap__thermal_status              # thermal status umenu (4 states, 3 on STEP800)
+    obj-12: swap__overcurrent_calc            # * 312.5
+    obj-11: swap__overcurrent_range           # comment 0-31
+  /p Alarms/p Stall_STEP400:
+    obj-24: swap__stall_calc                  # * 312.5
+    obj-29: swap__stall_range                 # comment 0-31
+  /p Servo:                                   # position list: 4 motors here, 8 on STEP800
+    obj-117: swap__servo_positions__1         # comment "... all 4 motors at once."
+    obj-106: swap__servo_positions__2         # comment "motor 1"
+    obj-107: swap__servo_positions__3         # comment "motor 2"
+    obj-109: swap__servo_positions__4         # comment "motor 3"
+    obj-111: swap__servo_positions__5         # comment "motor 4"
+    obj-95: swap__servo_positions__6          # pak /setTargetPositionList 0 0 0 0
+    obj-114: swap__servo_positions__7         # message box that shows the list
