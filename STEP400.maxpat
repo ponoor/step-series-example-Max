@@ -16191,17 +16191,6 @@
                                             },
                                             {
                                                 "box": {
-                                                    "id": "obj-19",
-                                                    "maxclass": "newobj",
-                                                    "numinlets": 2,
-                                                    "numoutlets": 1,
-                                                    "outlettype": [ "int" ],
-                                                    "patching_rect": [ 502.0, 110.0, 33.0, 22.0 ],
-                                                    "text": "<< 7"
-                                                }
-                                            },
-                                            {
-                                                "box": {
                                                     "id": "obj-26",
                                                     "maxclass": "number",
                                                     "maximum": 3,
@@ -16221,8 +16210,8 @@
                                                     "numinlets": 2,
                                                     "numoutlets": 1,
                                                     "outlettype": [ "" ],
-                                                    "patching_rect": [ 502.0, 172.0, 86.0, 22.0 ],
-                                                    "text": "/setElPos 1 $1"
+                                                    "patching_rect": [ 502.0, 172.0, 98.0, 22.0 ],
+                                                    "text": "/setElPos 1 $1 0"
                                                 }
                                             },
                                             {
@@ -16356,12 +16345,6 @@
                                             },
                                             {
                                                 "patchline": {
-                                                    "destination": [ "obj-26", 0 ],
-                                                    "source": [ "obj-19", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
                                                     "destination": [ "obj-13", 0 ],
                                                     "source": [ "obj-2", 1 ]
                                                 }
@@ -16376,30 +16359,6 @@
                                                 "patchline": {
                                                     "destination": [ "obj-6", 0 ],
                                                     "source": [ "obj-2", 2 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-19", 0 ],
-                                                    "source": [ "obj-21", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-19", 0 ],
-                                                    "source": [ "obj-22", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-19", 0 ],
-                                                    "source": [ "obj-23", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-19", 0 ],
-                                                    "source": [ "obj-24", 0 ]
                                                 }
                                             },
                                             {
@@ -16424,6 +16383,30 @@
                                                 "patchline": {
                                                     "destination": [ "obj-9", 0 ],
                                                     "source": [ "obj-4", 0 ]
+                                                }
+                                            },
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-26", 0 ],
+                                                    "source": [ "obj-21", 0 ]
+                                                }
+                                            },
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-26", 0 ],
+                                                    "source": [ "obj-22", 0 ]
+                                                }
+                                            },
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-26", 0 ],
+                                                    "source": [ "obj-23", 0 ]
+                                                }
+                                            },
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-26", 0 ],
+                                                    "source": [ "obj-24", 0 ]
                                                 }
                                             }
                                         ]
@@ -16453,8 +16436,8 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 813.5, 523.0, 86.0, 22.0 ],
-                                    "text": "/setElPos 1 $1"
+                                    "patching_rect": [ 813.5, 523.0, 98.0, 22.0 ],
+                                    "text": "/setElPos 1 $1 0"
                                 }
                             },
                             {
