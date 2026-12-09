@@ -14,6 +14,35 @@
         "boxes": [
             {
                 "box": {
+                    "hidden": 1,
+                    "id": "obj-37",
+                    "linecount": 4,
+                    "maxclass": "message",
+                    "numinlets": 2,
+                    "numoutlets": 1,
+                    "outlettype": [ "" ],
+                    "patching_rect": [ 534.0, 57.0, 191.0, 62.0 ],
+                    "text": ";\rmax launchbrowser https://ponoor.com/docs/step-series/en/"
+                }
+            },
+            {
+                "box": {
+                    "id": "obj-20",
+                    "maxclass": "textbutton",
+                    "numinlets": 1,
+                    "numoutlets": 3,
+                    "outlettype": [ "", "", "int" ],
+                    "parameter_enable": 0,
+                    "patching_rect": [ 886.5, 4.5, 113.25, 29.0 ],
+                    "text": "Open Reference",
+                    "texton": "Open Reference",
+                    "textovercolor": [ 0.21568627450980393, 0.6705882352941176, 1.0, 1.0 ],
+                    "underline": 1,
+                    "usetextovercolor": 1
+                }
+            },
+            {
+                "box": {
                     "id": "obj-9",
                     "maxclass": "newobj",
                     "numinlets": 0,
@@ -1082,7 +1111,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 531.5, 264.0, 285.0, 33.0 ],
+                                    "patching_rect": [ 531.5, 264.0, 287.0, 33.0 ],
                                     "text": "homeSwMode can be changed only while the motor is in HiZ state (otherwise MotorNotHiZ is returned)."
                                 }
                             },
@@ -1731,7 +1760,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 495.0, 140.0, 191.0, 47.0 ],
+                    "patching_rect": [ 495.0, 140.0, 194.0, 47.0 ],
                     "text": "Connect your PC and STEP400 with Ethernet, and set the static IP address of your PC to 10.0.0.10."
                 }
             },
@@ -7309,11 +7338,11 @@
                             {
                                 "box": {
                                     "id": "obj-23",
-                                    "linecount": 6,
+                                    "linecount": 5,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 35.0, 90.0, 456.0, 87.0 ],
+                                    "patching_rect": [ 35.0, 90.0, 459.0, 74.0 ],
                                     "text": "The /run command produces a motion at a specified speed. The speed value should be lower than the max speed specified with the /setSpeedProfile command.\nThis command keeps the BUSY flag low until the target speed is reached.\nThis command can be given at any time and is executed immediately, except in the servo mode, while the brake is engaged, or toward a direction prohibited by a switch."
                                 }
                             },
@@ -7624,7 +7653,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 617.0, 37.0, 286.0, 47.0 ],
+                                    "patching_rect": [ 617.0, 37.0, 289.0, 47.0 ],
                                     "text": "The speed profile affects most motion commands.\nAcc and dec can be changed only while the motor is stopped (MotorNotStopped)."
                                 }
                             }
@@ -8287,7 +8316,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 547.0, 283.0, 162.0, 47.0 ],
+                                    "patching_rect": [ 547.0, 283.0, 165.0, 47.0 ],
                                     "text": "Reset the ABS_POS register to zero. The zero position is also defined as HOME."
                                 }
                             },
@@ -12498,7 +12527,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 833.5, 203.0, 158.0, 37.0 ],
+                    "patching_rect": [ 833.5, 203.0, 161.0, 37.0 ],
                     "text": "255 is a special motor ID that means all motors."
                 }
             },
@@ -12606,7 +12635,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 540.0, 442.0, 308.5, 47.0 ],
+                    "patching_rect": [ 540.0, 442.0, 311.0, 47.0 ],
                     "text": "By default, STEP400 divides 1 step into 128 microsteps. If you are using a motor with 200 steps per revolution, one revolution will be 200 x 128 = 25600 steps."
                 }
             },
@@ -15282,7 +15311,7 @@
                     "maxclass": "comment",
                     "numinlets": 1,
                     "numoutlets": 0,
-                    "patching_rect": [ 122.0, 207.0, 323.0, 74.0 ],
+                    "patching_rect": [ 122.0, 207.0, 324.0, 74.0 ],
                     "text": "Set the destination IP address, where STEP400 sends its replies. Send this message before starting to communicate with STEP400. Otherwise, no replies come.\nThe reply may take a few seconds (on Wi-Fi). If it does not come, send /setDestIp again."
                 }
             },
@@ -16285,7 +16314,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 683.0, 197.0, 337.0, 47.0 ],
+                                    "patching_rect": [ 683.0, 197.0, 341.0, 47.0 ],
                                     "text": "This message is sent automatically when STEP400 has (re)started. By watching it, you can detect a reset of STEP400 for any reason. The second argument is the reset cause."
                                 }
                             },
@@ -19092,6 +19121,13 @@
             },
             {
                 "patchline": {
+                    "destination": [ "obj-37", 0 ],
+                    "hidden": 1,
+                    "source": [ "obj-20", 0 ]
+                }
+            },
+            {
+                "patchline": {
                     "destination": [ "obj-34", 3 ],
                     "source": [ "obj-21", 0 ]
                 }
@@ -19324,6 +19360,14 @@
         ],
         "parameters": {
             "obj-97::obj-57": [ "live.dial", "live.dial", 0 ],
+            "parameterbanks": {
+                "0": {
+                    "index": 0,
+                    "name": "",
+                    "parameters": [ "-", "-", "-", "-", "-", "-", "-", "-" ],
+                    "buttons": [ "-", "-", "-", "-", "-", "-", "-", "-" ]
+                }
+            },
             "inherited_shortname": 1
         },
         "autosave": 0
