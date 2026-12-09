@@ -2,6 +2,7 @@
 # the arg__ names by itself. Keys: patcher path, then box id.
 # only400__*  boxes the STEP800 generator deletes
 # swap__*     boxes the STEP800 generator replaces
+# servorow__* boxes the generator copies / widens to add the second row (motor 5-8) on STEP800
 # text__*     boxes whose text differs on STEP800 (the sentence is in board_text.yaml)
 only400:
   /:
@@ -29,14 +30,6 @@ swap:
   /p Alarms/p Stall_STEP400:
     obj-24: swap__stall_calc                  # * 312.5
     obj-29: swap__stall_range                 # comment 0-31
-  /p Servo:                                   # position list: 4 motors here, 8 on STEP800
-    obj-117: swap__servo_positions__1         # comment "... all 4 motors at once."
-    obj-106: swap__servo_positions__2         # comment "motor 1"
-    obj-107: swap__servo_positions__3         # comment "motor 2"
-    obj-109: swap__servo_positions__4         # comment "motor 3"
-    obj-111: swap__servo_positions__5         # comment "motor 4"
-    obj-95: swap__servo_positions__6          # pak /setTargetPositionList 0 0 0 0
-    obj-114: swap__servo_positions__7         # message box that shows the list
 text:
   /:
     obj-86: text__motor_id_range              # "... printed on STEP400 (1 to 4)." (8 motors on STEP800)
@@ -46,3 +39,12 @@ text:
     obj-90: text__hold_hint                   # "Set KVAL_HOLD or TVAL_HOLD ..." (no TVAL on STEP800)
   /p Homing:
     obj-207: text__homing_mark_driver         # "... implemented in the PowerSTEP01 ..." (L6470)
+  /p Servo:
+    obj-117: text__servo_positions_desc       # "... all 4 motors at once." (8 motors on STEP800)
+servorow:                                     # position list; the generator adds motor 5-8 below it on STEP800
+  /p Servo:
+    obj-106: servorow__label__1               # comment "motor 1"
+    obj-107: servorow__label__2               # comment "motor 2"
+    obj-109: servorow__label__3               # comment "motor 3"
+    obj-111: servorow__label__4               # comment "motor 4"
+    obj-95: servorow__pak                     # pak /setTargetPositionList 0 0 0 0

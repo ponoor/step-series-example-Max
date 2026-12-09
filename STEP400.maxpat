@@ -12336,7 +12336,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 21.5, 459.0, 275.0, 20.0 ],
-                                    "text": "Sets the target positions for all 4 motors at once."
+                                    "text": "Sets the target positions for all 4 motors at once.",
+                                    "varname": "text__servo_positions_desc"
                                 }
                             },
                             {
@@ -12357,7 +12358,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 159.0, 484.0, 49.0, 20.0 ],
-                                    "text": "motor 4"
+                                    "text": "motor 4",
+                                    "varname": "servorow__label__4"
                                 }
                             },
                             {
@@ -12381,7 +12383,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 108.0, 484.0, 49.0, 20.0 ],
-                                    "text": "motor 3"
+                                    "text": "motor 3",
+                                    "varname": "servorow__label__3"
                                 }
                             },
                             {
@@ -12405,7 +12408,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 57.0, 484.0, 49.0, 20.0 ],
-                                    "text": "motor 2"
+                                    "text": "motor 2",
+                                    "varname": "servorow__label__2"
                                 }
                             },
                             {
@@ -12429,7 +12433,8 @@
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 6.0, 484.0, 49.0, 20.0 ],
-                                    "text": "motor 1"
+                                    "text": "motor 1",
+                                    "varname": "servorow__label__1"
                                 }
                             },
                             {
@@ -12454,7 +12459,8 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
                                     "patching_rect": [ 27.0, 611.0, 185.0, 22.0 ],
-                                    "text": "pak /setTargetPositionList 0 0 0 0"
+                                    "text": "pak /setTargetPositionList 0 0 0 0",
+                                    "varname": "servorow__pak"
                                 }
                             }
                         ],
