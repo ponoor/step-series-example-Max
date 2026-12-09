@@ -150,7 +150,7 @@
                                                     "numoutlets": 0,
                                                     "patching_rect": [ 34.0, 42.0, 159.0, 23.0 ],
                                                     "text": "LIMIT switch functions",
-                                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                                 }
                                             },
                                             {
@@ -653,14 +653,14 @@
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 0.870588235294118, 0.870588235294118, 0.870588235294118, 1.0 ],
+                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-167",
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 531.5, 525.0, 101.0, 20.0 ],
                                     "text": "Homing Direction",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -772,7 +772,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 38.0, 394.0, 467.0, 20.0 ],
                                     "text": "Motion prohibition on a sensor",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -929,7 +929,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 531.5, 82.0, 269.0, 20.0 ],
                                     "text": "Reaction to a falling edge on the sensor input",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -942,7 +942,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 34.0, 83.0, 467.0, 20.0 ],
                                     "text": "Get the sensor/switch input state",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -987,7 +987,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 34.0, 42.0, 127.5, 22.0 ],
                                     "text": "Sensor / Switch",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -1596,7 +1596,7 @@
                     "numoutlets": 0,
                     "patching_rect": [ 530.0, 494.0, 128.0, 20.0 ],
                     "text": "Speed profile",
-                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                 }
             },
             {
@@ -1661,7 +1661,7 @@
                     "numoutlets": 0,
                     "patching_rect": [ 530.0, 297.0, 216.0, 20.0 ],
                     "text": "Positioning commands",
-                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                 }
             },
             {
@@ -1740,7 +1740,7 @@
                     "numoutlets": 0,
                     "patching_rect": [ 30.0, 476.0, 128.0, 20.0 ],
                     "text": "KVAL settings",
-                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                 }
             },
             {
@@ -1777,7 +1777,7 @@
                     "numoutlets": 0,
                     "patching_rect": [ 30.0, 293.0, 135.0, 20.0 ],
                     "text": "Get the motor running",
-                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                 }
             },
             {
@@ -1790,7 +1790,7 @@
                     "numoutlets": 0,
                     "patching_rect": [ 30.0, 13.5, 127.0, 20.0 ],
                     "text": "Network settings",
-                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                 }
             },
             {
@@ -1961,7 +1961,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 19.0, 27.0, 230.0, 22.0 ],
                                     "text": "Voltage mode and current mode",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -2220,7 +2220,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 40.0, 128.0, 153.0, 20.0 ],
                                     "text": "Switch to the voltage mode",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -2831,7 +2831,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 40.0, 213.0, 151.0, 20.0 ],
                                     "text": "Switch to the current mode",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -3227,7 +3227,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 754.0, 183.0, 84.0, 20.0 ],
                                     "text": "Stall detection",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -3316,7 +3316,7 @@
                                                     "numoutlets": 0,
                                                     "patching_rect": [ 34.0, 42.0, 127.5, 23.0 ],
                                                     "text": "Stall detection",
-                                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                                 }
                                             },
                                             {
@@ -3560,6 +3560,7 @@
                                             {
                                                 "box": {
                                                     "id": "obj-14",
+                                                    "linecount": 2,
                                                     "maxclass": "newobj",
                                                     "numinlets": 1,
                                                     "numoutlets": 1,
@@ -3668,6 +3669,14 @@
                                             {
                                                 "patchline": {
                                                     "destination": [ "obj-16", 0 ],
+                                                    "order": 1,
+                                                    "source": [ "obj-14", 0 ]
+                                                }
+                                            },
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-17", 0 ],
+                                                    "order": 0,
                                                     "source": [ "obj-14", 0 ]
                                                 }
                                             },
@@ -3774,12 +3783,6 @@
                                                     "destination": [ "obj-87", 0 ],
                                                     "source": [ "obj-9", 0 ]
                                                 }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-17", 0 ],
-                                                    "source": [ "obj-14", 0 ]
-                                                }
                                             }
                                         ]
                                     },
@@ -3800,15 +3803,13 @@
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-65",
                                     "linecount": 2,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 62.0, 654.0, 225.0, 33.0 ],
-                                    "text": "Report the HiZ state automatically when it changes.",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "text": "Report the HiZ state automatically when it changes."
                                 }
                             },
                             {
@@ -3858,28 +3859,24 @@
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-70",
                                     "linecount": 2,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 61.0, 574.0, 224.0, 33.0 ],
-                                    "text": "Report the current motor status automatically when it changes.",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "text": "Report the current motor status automatically when it changes."
                                 }
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-71",
                                     "linecount": 2,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 61.5, 495.0, 223.0, 33.0 ],
-                                    "text": "Report the BUSY state automatically when it changes.",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "text": "Report the BUSY state automatically when it changes."
                                 }
                             },
                             {
@@ -4089,7 +4086,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 34.0, 42.0, 127.5, 22.0 ],
                                     "text": "Alarms & Reports",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -4277,7 +4274,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 35.0, 90.0, 665.0, 20.0 ],
                                     "text": "UVLO (Undervoltage Lockout)",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -4398,7 +4395,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 34.666666666666515, 293.0, 665.0, 20.0 ],
                                     "text": "Overcurrent detection",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -4410,7 +4407,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 35.0, 189.0, 665.0, 20.0 ],
                                     "text": "Thermal warning and thermal shutdown",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -4783,7 +4780,15 @@
                             },
                             {
                                 "patchline": {
+                                    "destination": [ "obj-60", 0 ],
+                                    "order": 0,
+                                    "source": [ "obj-62", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
                                     "destination": [ "obj-61", 0 ],
+                                    "order": 1,
                                     "source": [ "obj-62", 0 ]
                                 }
                             },
@@ -4809,6 +4814,12 @@
                                 "patchline": {
                                     "destination": [ "obj-67", 0 ],
                                     "source": [ "obj-66", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-80", 0 ],
+                                    "source": [ "obj-67", 0 ]
                                 }
                             },
                             {
@@ -4882,18 +4893,6 @@
                                     "destination": [ "obj-98", 0 ],
                                     "source": [ "obj-94", 0 ]
                                 }
-                            },
-                            {
-                                "patchline": {
-                                    "destination": [ "obj-80", 0 ],
-                                    "source": [ "obj-67", 0 ]
-                                }
-                            },
-                            {
-                                "patchline": {
-                                    "destination": [ "obj-60", 0 ],
-                                    "source": [ "obj-62", 0 ]
-                                }
                             }
                         ]
                     },
@@ -4941,7 +4940,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 46.0, 29.0, 182.0, 23.0 ],
                                     "text": "Speed Profile",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -5076,7 +5075,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 455.0, 248.0, 227.0, 20.0 ],
                                     "text": "Set 3 values in one message",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -6194,7 +6193,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 21.0, 338.0, 928.0, 22.0 ],
                                     "text": "Electromagnetic brake (optional PCB)",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -6208,7 +6207,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 21.0, 30.0, 193.0, 22.0 ],
                                     "text": "Stop and HiZ",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -6980,7 +6979,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 30.0, 567.0, 244.0, 20.0 ],
                                     "text": "Reports (see also the \"Alarms\" tab)",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -7002,7 +7001,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 30.0, 330.0, 883.6666666666665, 20.0 ],
                                     "text": "Positioning commands",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -7015,7 +7014,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 35.0, 69.0, 244.0, 20.0 ],
                                     "text": "Constant speed commands",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -7029,7 +7028,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 35.0, 30.0, 193.0, 22.0 ],
                                     "text": "Motion commands",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -8413,7 +8412,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 444.25, 82.5, 244.0, 20.0 ],
                                     "text": "Position",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -8426,7 +8425,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 39.0, 222.0, 244.0, 20.0 ],
                                     "text": "Microstepping mode",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -8440,7 +8439,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 39.0, 30.0, 193.0, 22.0 ],
                                     "text": "Position and microstepping",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -9565,7 +9564,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 663.0, 152.0, 350.25, 20.0 ],
                                     "text": "ABS_POS & MARK",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -9685,7 +9684,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 40.0, 584.0, 616.25, 20.0 ],
                                     "text": "/releaseSw",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -9708,7 +9707,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 40.0, 416.0, 616.25, 20.0 ],
                                     "text": "/goUntil",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -9731,79 +9730,79 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 19.0, 368.0, 730.6666666666665, 20.0 ],
                                     "text": "Homing procedure",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 0.870588235294118, 0.870588235294118, 0.870588235294118, 1.0 ],
+                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-172",
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 166.0, 307.0, 166.0, 20.0 ],
                                     "text": "Get the current homing state",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 0.870588235294118, 0.870588235294118, 0.870588235294118, 1.0 ],
+                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-171",
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 201.0, 135.0, 101.0, 20.0 ],
                                     "text": "Homing Speed",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 0.870588235294118, 0.870588235294118, 0.870588235294118, 1.0 ],
+                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-170",
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 39.0, 135.0, 101.0, 20.0 ],
                                     "text": "Homing Direction",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 0.870588235294118, 0.870588235294118, 0.870588235294118, 1.0 ],
+                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-169",
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 446.75, 143.0, 101.0, 20.0 ],
                                     "text": "Homing Status",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 0.870588235294118, 0.870588235294118, 0.870588235294118, 1.0 ],
+                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-168",
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 531.75, 254.0, 101.0, 20.0 ],
                                     "text": "Homing Speed",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 0.870588235294118, 0.870588235294118, 0.870588235294118, 1.0 ],
+                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-167",
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 373.75, 254.0, 101.0, 20.0 ],
                                     "text": "Homing Direction",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -9994,7 +9993,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 19.0, 27.0, 127.5, 22.0 ],
                                     "text": "Homing",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -11200,12 +11199,6 @@
                                         "lines": [
                                             {
                                                 "patchline": {
-                                                    "destination": [ "obj-1", 0 ],
-                                                    "source": [ "obj-95", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
                                                     "destination": [ "obj-95", 1 ],
                                                     "source": [ "obj-101", 0 ]
                                                 }
@@ -11226,6 +11219,13 @@
                                                 "patchline": {
                                                     "destination": [ "obj-95", 4 ],
                                                     "source": [ "obj-112", 0 ]
+                                                }
+                                            },
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-1", 0 ],
+                                                    "order": 1,
+                                                    "source": [ "obj-95", 0 ]
                                                 }
                                             },
                                             {
@@ -11718,15 +11718,13 @@
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 0.847058823529412, 0.847058823529412, 0.847058823529412, 1.0 ],
                                     "id": "obj-82",
                                     "linecount": 3,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 325.0, 164.0, 449.0, 47.0 ],
-                                    "text": "Basically, the servo parameters depend on the speed profile,\nand the speed profile depends on the motor specifications and its load.\nAcc and dec can be changed only while the motor is stopped (MotorNotStopped).",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "text": "Basically, the servo parameters depend on the speed profile,\nand the speed profile depends on the motor specifications and its load.\nAcc and dec can be changed only while the motor is stopped (MotorNotStopped)."
                                 }
                             },
                             {
@@ -11789,7 +11787,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 362.0, 57.5, 244.0, 20.0 ],
                                     "text": "Servo parameters",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -11802,7 +11800,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 19.0, 60.0, 244.0, 20.0 ],
                                     "text": "Basic usage",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -11902,7 +11900,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 19.0, 27.0, 127.5, 22.0 ],
                                     "text": "Servo mode",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -12617,6 +12615,12 @@
                             },
                             {
                                 "patchline": {
+                                    "destination": [ "obj-115", 0 ],
+                                    "source": [ "obj-125", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
                                     "destination": [ "obj-120", 0 ],
                                     "source": [ "obj-14", 0 ]
                                 }
@@ -12898,12 +12902,6 @@
                                     "destination": [ "obj-57", 0 ],
                                     "source": [ "obj-92", 1 ]
                                 }
-                            },
-                            {
-                                "patchline": {
-                                    "destination": [ "obj-115", 0 ],
-                                    "source": [ "obj-125", 0 ]
-                                }
                             }
                         ]
                     },
@@ -13064,7 +13062,7 @@
                     "numoutlets": 0,
                     "patching_rect": [ 747.75, 57.0, 160.0, 20.0 ],
                     "text": "motor ID",
-                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                 }
             },
             {
@@ -13213,7 +13211,7 @@
                             "modernui": 1
                         },
                         "classnamespace": "box",
-                        "rect": [ 168.0, 170.0, 1019.0, 775.0 ],
+                        "rect": [ 0.0, 26.0, 1019.0, 775.0 ],
                         "showontab": 2,
                         "boxes": [
                             {
@@ -13236,14 +13234,12 @@
                                         "boxes": [
                                             {
                                                 "box": {
-                                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                                     "id": "obj-94",
                                                     "maxclass": "comment",
                                                     "numinlets": 1,
                                                     "numoutlets": 0,
                                                     "patching_rect": [ 752.0, 313.0, 50.0, 20.0 ],
-                                                    "text": "resend",
-                                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                                    "text": "resend"
                                                 }
                                             },
                                             {
@@ -13857,7 +13853,6 @@
                                             {
                                                 "patchline": {
                                                     "destination": [ "obj-82", 0 ],
-                                                    "order": 1,
                                                     "source": [ "obj-27", 0 ]
                                                 }
                                             },
@@ -14236,7 +14231,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 24.0, 616.0, 161.0, 20.0 ],
                                     "text": "Tester",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -14249,7 +14244,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 407.79999999999995, 472.0, 160.0, 20.0 ],
                                     "text": "Back EMF compensation",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -14273,7 +14268,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 46.0, 29.0, 182.0, 22.0 ],
                                     "text": "KVAL",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -14626,7 +14621,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 407.5999999999999, 198.0, 244.0, 20.0 ],
                                     "text": "Set four KVAL values in one message",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -16110,13 +16105,36 @@
                         "boxes": [
                             {
                                 "box": {
+                                    "id": "obj-23",
+                                    "maxclass": "newobj",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 629.0, 668.0, 79.0, 22.0 ],
+                                    "text": "s toSTEP400"
+                                }
+                            },
+                            {
+                                "box": {
+                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
+                                    "fontface": 1,
+                                    "id": "obj-22",
+                                    "maxclass": "comment",
+                                    "numinlets": 1,
+                                    "numoutlets": 0,
+                                    "patching_rect": [ 634.5, 551.0, 163.0, 20.0 ],
+                                    "text": "Save config",
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
+                                }
+                            },
+                            {
+                                "box": {
                                     "dontreplace": 1,
                                     "id": "obj-125",
                                     "maxclass": "message",
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 640.0, 781.0, 200.0, 22.0 ]
+                                    "patching_rect": [ 804.0, 736.0, 200.0, 22.0 ]
                                 }
                             },
                             {
@@ -16127,17 +16145,17 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 430.0, 781.0, 200.0, 22.0 ]
+                                    "patching_rect": [ 594.0, 736.0, 200.0, 22.0 ]
                                 }
                             },
                             {
                                 "box": {
                                     "id": "obj-123",
                                     "maxclass": "newobj",
-                                    "numinlets": 1,
+                                    "numinlets": 3,
                                     "numoutlets": 3,
                                     "outlettype": [ "", "", "" ],
-                                    "patching_rect": [ 430.0, 753.0, 215.0, 22.0 ],
+                                    "patching_rect": [ 594.0, 708.0, 215.0, 22.0 ],
                                     "text": "route /saveConfig /error/saveConfig"
                                 }
                             },
@@ -16148,21 +16166,19 @@
                                     "numinlets": 0,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 430.0, 725.0, 91.0, 22.0 ],
+                                    "patching_rect": [ 738.0, 668.0, 91.0, 22.0 ],
                                     "text": "r fromSTEP400"
                                 }
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-121",
-                                    "linecount": 5,
+                                    "linecount": 4,
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 34.0, 725.0, 285.0, 76.0 ],
-                                    "text": "Save the running configuration to the microSD card. It is applied at the next start-up. The reply is \"No SD card\" if no usable card was found at start-up. /setConfigName sets the configuration name (a label, not the file name); it is stored by /saveConfig.",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "patching_rect": [ 629.0, 581.0, 372.0, 60.0 ],
+                                    "text": "Save the running configuration to the microSD card. It is applied at the next start-up. The reply is \"No SD card\" if no usable card was found at start-up. /setConfigName sets the configuration name (a label, not the file name); it is stored by /saveConfig."
                                 }
                             },
                             {
@@ -16172,7 +16188,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 250.0, 700.0, 72.0, 22.0 ],
+                                    "patching_rect": [ 629.0, 643.0, 72.0, 22.0 ],
                                     "text": "/saveConfig"
                                 }
                             },
@@ -16183,7 +16199,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 200.0, 323.0, 111.0, 22.0 ],
+                                    "patching_rect": [ 205.0, 308.0, 111.0, 22.0 ],
                                     "text": "/setConfigName $1"
                                 }
                             },
@@ -16194,7 +16210,7 @@
                                     "numinlets": 1,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 200.0, 292.0, 57.0, 22.0 ],
+                                    "patching_rect": [ 205.0, 277.0, 57.0, 22.0 ],
                                     "text": "tosymbol"
                                 }
                             },
@@ -16205,7 +16221,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 277.0, 283.0, 95.0, 22.0 ],
+                                    "patching_rect": [ 264.0, 277.0, 95.0, 22.0 ],
                                     "text": "testConfigName"
                                 }
                             },
@@ -16216,7 +16232,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 742.0, 412.0, 190.0, 47.0 ],
+                                    "patching_rect": [ 740.0, 291.0, 190.0, 47.0 ],
                                     "text": "Reset the entire device.\nSame as pushing the reset button."
                                 }
                             },
@@ -16227,7 +16243,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 657.5, 418.0, 75.0, 22.0 ],
+                                    "patching_rect": [ 655.0, 297.0, 75.0, 22.0 ],
                                     "text": "/resetDevice"
                                 }
                             },
@@ -16239,7 +16255,7 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "int" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 39.0, 481.0, 24.0, 24.0 ],
+                                    "patching_rect": [ 34.0, 427.0, 24.0, 24.0 ],
                                     "varname": "arg__enableLowSpeedOptimize__1"
                                 }
                             },
@@ -16250,7 +16266,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 39.0, 517.0, 179.0, 22.0 ],
+                                    "patching_rect": [ 34.0, 463.0, 179.0, 22.0 ],
                                     "text": "/enableLowSpeedOptimize 1 $1"
                                 }
                             },
@@ -16512,30 +16528,6 @@
                                             },
                                             {
                                                 "patchline": {
-                                                    "destination": [ "obj-11", 0 ],
-                                                    "source": [ "obj-26", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-9", 0 ],
-                                                    "source": [ "obj-28", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-9", 0 ],
-                                                    "source": [ "obj-30", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
-                                                    "destination": [ "obj-9", 0 ],
-                                                    "source": [ "obj-4", 0 ]
-                                                }
-                                            },
-                                            {
-                                                "patchline": {
                                                     "destination": [ "obj-26", 0 ],
                                                     "source": [ "obj-21", 0 ]
                                                 }
@@ -16557,10 +16549,34 @@
                                                     "destination": [ "obj-26", 0 ],
                                                     "source": [ "obj-24", 0 ]
                                                 }
+                                            },
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-11", 0 ],
+                                                    "source": [ "obj-26", 0 ]
+                                                }
+                                            },
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-9", 0 ],
+                                                    "source": [ "obj-28", 0 ]
+                                                }
+                                            },
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-9", 0 ],
+                                                    "source": [ "obj-30", 0 ]
+                                                }
+                                            },
+                                            {
+                                                "patchline": {
+                                                    "destination": [ "obj-9", 0 ],
+                                                    "source": [ "obj-4", 0 ]
+                                                }
                                             }
                                         ]
                                     },
-                                    "patching_rect": [ 843.75, 644.0, 65.0, 22.0 ],
+                                    "patching_rect": [ 861.0, 495.0, 65.0, 22.0 ],
                                     "text": "p EL_POS"
                                 }
                             },
@@ -16574,7 +16590,7 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 813.5, 486.0, 50.0, 22.0 ],
+                                    "patching_rect": [ 811.0, 365.0, 50.0, 22.0 ],
                                     "varname": "arg__setElPos__1"
                                 }
                             },
@@ -16585,7 +16601,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 813.5, 523.0, 98.0, 22.0 ],
+                                    "patching_rect": [ 811.0, 402.0, 98.0, 22.0 ],
                                     "text": "/setElPos 1 $1 0"
                                 }
                             },
@@ -16596,7 +16612,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 724.0, 523.0, 77.0, 22.0 ],
+                                    "patching_rect": [ 722.0, 402.0, 77.0, 22.0 ],
                                     "text": "/getElPos $1"
                                 }
                             },
@@ -16609,7 +16625,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 724.0, 486.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 722.0, 365.0, 50.0, 22.0 ]
                                 }
                             },
                             {
@@ -16731,7 +16747,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 360.0, 328.0, 163.0, 20.0 ],
                                     "text": "Errors",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -16740,7 +16756,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 616.0, 668.0, 301.0, 20.0 ],
+                                    "patching_rect": [ 633.0, 519.0, 301.0, 20.0 ],
                                     "text": "Double-click to see the STATUS and CONFIG registers"
                                 }
                             },
@@ -16751,7 +16767,7 @@
                                     "numinlets": 4,
                                     "numoutlets": 4,
                                     "outlettype": [ "", "", "", "" ],
-                                    "patching_rect": [ 616.0, 607.0, 360.625, 22.0 ],
+                                    "patching_rect": [ 633.0, 458.0, 360.625, 22.0 ],
                                     "text": "route /status /configRegister /elPos"
                                 }
                             },
@@ -16762,7 +16778,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 742.0, 355.0, 220.0, 33.0 ],
+                                    "patching_rect": [ 740.0, 234.0, 220.0, 33.0 ],
                                     "text": "Acquires the ADC_OUT register value from the PowerSTEP01.",
                                     "varname": "only400__adcval__3"
                                 }
@@ -16775,9 +16791,9 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 662.0, 324.0, 163.0, 20.0 ],
+                                    "patching_rect": [ 660.0, 203.0, 163.0, 20.0 ],
                                     "text": "For debug",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -16801,7 +16817,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 34.0, 328.0, 163.0, 20.0 ],
                                     "text": "Motor driver settings",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -16814,7 +16830,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 34.0, 82.0, 163.0, 20.0 ],
                                     "text": "System settings",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -16823,7 +16839,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 765.25, 174.0, 59.0, 20.0 ],
+                                    "patching_rect": [ 743.0, 110.0, 59.0, 20.0 ],
                                     "text": "device ID"
                                 }
                             },
@@ -16834,7 +16850,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 683.0, 197.0, 341.0, 47.0 ],
+                                    "patching_rect": [ 660.0, 133.0, 341.0, 47.0 ],
                                     "text": "This message is sent automatically when STEP400 has (re)started. By watching it, you can detect a reset of STEP400 for any reason. The second argument is the reset cause."
                                 }
                             },
@@ -16846,7 +16862,7 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 713.25, 171.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 691.0, 107.0, 50.0, 22.0 ]
                                 }
                             },
                             {
@@ -16857,7 +16873,7 @@
                                     "numoutlets": 1,
                                     "outlettype": [ "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 683.0, 171.0, 24.0, 24.0 ]
+                                    "patching_rect": [ 660.0, 107.0, 24.0, 24.0 ]
                                 }
                             },
                             {
@@ -16867,7 +16883,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 2,
                                     "outlettype": [ "", "" ],
-                                    "patching_rect": [ 683.0, 138.0, 79.0, 22.0 ],
+                                    "patching_rect": [ 660.0, 74.0, 79.0, 22.0 ],
                                     "text": "route /booted"
                                 }
                             },
@@ -16878,9 +16894,9 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 683.0, 107.0, 150.0, 20.0 ],
+                                    "patching_rect": [ 660.0, 43.0, 150.0, 20.0 ],
                                     "text": "Booted",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -16969,14 +16985,12 @@
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-50",
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 141.0, 197.0, 470.0, 20.0 ],
-                                    "text": "Returns the name of the configuration file read from the microSD card on system boot.",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "text": "Returns the name of the configuration file read from the microSD card on system boot."
                                 }
                             },
                             {
@@ -17066,7 +17080,7 @@
                                     "numoutlets": 0,
                                     "patching_rect": [ 34.0, 42.0, 127.5, 22.0 ],
                                     "text": "Config",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "textcolor": [ 0.0, 0.0, 0.0, 1.0 ]
                                 }
                             },
                             {
@@ -17078,7 +17092,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 39.0, 612.0, 50.0, 22.0 ]
+                                    "patching_rect": [ 34.0, 558.0, 50.0, 22.0 ]
                                 }
                             },
                             {
@@ -17088,7 +17102,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 399.0, 689.0, 117.0, 22.0 ],
+                                    "patching_rect": [ 360.0, 692.0, 117.0, 22.0 ],
                                     "text": "/run 2 Strange_Data"
                                 }
                             },
@@ -17099,7 +17113,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 576.5, 480.0, 81.0, 22.0 ],
+                                    "patching_rect": [ 661.0, 342.0, 81.0, 22.0 ],
                                     "text": "/getStatusList"
                                 }
                             },
@@ -17120,7 +17134,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 399.5, 622.0, 66.0, 22.0 ],
+                                    "patching_rect": [ 361.0, 625.0, 66.0, 22.0 ],
                                     "text": "/run 9 200."
                                 }
                             },
@@ -17133,7 +17147,7 @@
                                     "numoutlets": 3,
                                     "outlettype": [ "int", "", "" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 662.0, 355.0, 50.0, 22.0 ],
+                                    "patching_rect": [ 660.0, 234.0, 50.0, 22.0 ],
                                     "varname": "only400__adcval__1"
                                 }
                             },
@@ -17144,7 +17158,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 662.0, 382.0, 82.0, 22.0 ],
+                                    "patching_rect": [ 660.0, 261.0, 82.0, 22.0 ],
                                     "text": "/getAdcVal $1",
                                     "varname": "only400__adcval__2"
                                 }
@@ -17156,7 +17170,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 399.5, 657.0, 100.0, 22.0 ],
+                                    "patching_rect": [ 361.0, 660.0, 100.0, 22.0 ],
                                     "text": "/wrongCommand"
                                 }
                             },
@@ -17931,7 +17945,7 @@
                                             }
                                         ]
                                     },
-                                    "patching_rect": [ 728.75, 644.0, 109.0, 22.0 ],
+                                    "patching_rect": [ 746.0, 495.0, 109.0, 22.0 ],
                                     "text": "p config_STEP400",
                                     "varname": "swap__config"
                                 }
@@ -19110,7 +19124,7 @@
                                             }
                                         ]
                                     },
-                                    "patching_rect": [ 616.0, 644.0, 109.0, 22.0 ],
+                                    "patching_rect": [ 633.0, 495.0, 109.0, 22.0 ],
                                     "text": "p status_STEP400",
                                     "varname": "swap__status"
                                 }
@@ -19121,7 +19135,7 @@
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 163.0, 689.0, 79.0, 22.0 ],
+                                    "patching_rect": [ 172.5, 633.0, 79.0, 22.0 ],
                                     "text": "s toSTEP400"
                                 }
                             },
@@ -19132,7 +19146,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 39.0, 641.0, 203.0, 22.0 ],
+                                    "patching_rect": [ 34.0, 587.0, 203.0, 22.0 ],
                                     "text": "/getLowSpeedOptimizeThreshold $1"
                                 }
                             },
@@ -19142,7 +19156,7 @@
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 91.0, 550.0, 150.0, 20.0 ],
+                                    "patching_rect": [ 86.0, 496.0, 150.0, 20.0 ],
                                     "text": "0.0 - 976.3 [step/s]"
                                 }
                             },
@@ -19157,7 +19171,7 @@
                                     "numoutlets": 2,
                                     "outlettype": [ "", "bang" ],
                                     "parameter_enable": 0,
-                                    "patching_rect": [ 39.0, 549.0, 50.0, 22.0 ],
+                                    "patching_rect": [ 34.0, 495.0, 50.0, 22.0 ],
                                     "varname": "arg__setLowSpeedOptimizeThreshold__1"
                                 }
                             },
@@ -19168,7 +19182,7 @@
                                     "numinlets": 2,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 39.0, 579.0, 212.0, 22.0 ],
+                                    "patching_rect": [ 34.0, 525.0, 212.0, 22.0 ],
                                     "text": "/setLowSpeedOptimizeThreshold 1 $1"
                                 }
                             },
@@ -19185,26 +19199,22 @@
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-17",
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 105.0, 142.0, 465.0, 20.0 ],
-                                    "text": "Get the version text, which consists of a project name, version, compile date and time.",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "text": "Get the version text, which consists of a project name, version, compile date and time."
                                 }
                             },
                             {
                                 "box": {
-                                    "bgcolor": [ 1.0, 1.0, 1.0, 1.0 ],
                                     "id": "obj-11",
                                     "maxclass": "comment",
                                     "numinlets": 1,
                                     "numoutlets": 0,
                                     "patching_rect": [ 99.0, 107.0, 150.0, 20.0 ],
-                                    "text": "Set the destination IP.",
-                                    "textcolor": [ 0.2, 0.2, 0.2, 1.0 ]
+                                    "text": "Set the destination IP."
                                 }
                             },
                             {
@@ -19214,7 +19224,7 @@
                                     "numinlets": 0,
                                     "numoutlets": 1,
                                     "outlettype": [ "" ],
-                                    "patching_rect": [ 616.0, 577.0, 91.0, 22.0 ],
+                                    "patching_rect": [ 633.0, 428.0, 91.0, 22.0 ],
                                     "text": "r fromSTEP400"
                                 }
                             },
@@ -19258,7 +19268,7 @@
                                     "maxclass": "newobj",
                                     "numinlets": 1,
                                     "numoutlets": 0,
-                                    "patching_rect": [ 635.0, 517.0, 79.0, 22.0 ],
+                                    "patching_rect": [ 633.0, 396.0, 79.0, 22.0 ],
                                     "text": "s toSTEP400"
                                 }
                             },
@@ -19373,8 +19383,50 @@
                             },
                             {
                                 "patchline": {
+                                    "destination": [ "obj-118", 0 ],
+                                    "source": [ "obj-117", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-119", 0 ],
+                                    "source": [ "obj-118", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-4", 0 ],
+                                    "source": [ "obj-119", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
                                     "destination": [ "obj-34", 0 ],
                                     "source": [ "obj-12", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-23", 0 ],
+                                    "source": [ "obj-120", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-123", 0 ],
+                                    "source": [ "obj-122", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-124", 1 ],
+                                    "source": [ "obj-123", 0 ]
+                                }
+                            },
+                            {
+                                "patchline": {
+                                    "destination": [ "obj-125", 1 ],
+                                    "source": [ "obj-123", 1 ]
                                 }
                             },
                             {
@@ -19597,48 +19649,6 @@
                                 "patchline": {
                                     "destination": [ "obj-67", 0 ],
                                     "source": [ "obj-96", 0 ]
-                                }
-                            },
-                            {
-                                "patchline": {
-                                    "destination": [ "obj-118", 0 ],
-                                    "source": [ "obj-117", 0 ]
-                                }
-                            },
-                            {
-                                "patchline": {
-                                    "destination": [ "obj-119", 0 ],
-                                    "source": [ "obj-118", 0 ]
-                                }
-                            },
-                            {
-                                "patchline": {
-                                    "destination": [ "obj-4", 0 ],
-                                    "source": [ "obj-119", 0 ]
-                                }
-                            },
-                            {
-                                "patchline": {
-                                    "destination": [ "obj-56", 0 ],
-                                    "source": [ "obj-120", 0 ]
-                                }
-                            },
-                            {
-                                "patchline": {
-                                    "destination": [ "obj-123", 0 ],
-                                    "source": [ "obj-122", 0 ]
-                                }
-                            },
-                            {
-                                "patchline": {
-                                    "destination": [ "obj-124", 1 ],
-                                    "source": [ "obj-123", 0 ]
-                                }
-                            },
-                            {
-                                "patchline": {
-                                    "destination": [ "obj-125", 1 ],
-                                    "source": [ "obj-123", 1 ]
                                 }
                             }
                         ]

@@ -1,15 +1,22 @@
-"""Give every comment that sets a background colour but no text colour a dark grey
-text colour (Max 9's default text colour is light, so such comments are unreadable).
+"""Apply the colour rule for comments (2026-12-09, Horio):
+
+- A heading (a comment with a background colour whose text does not end with ".")
+  gets a white background and black text.
+- A sentence (a comment whose text ends with ".") uses the default colours:
+  its background and text colours are removed.
+- A comment with no background colour is left alone (the red caution keeps
+  its text colour). Labels listed in PLAIN are treated as sentences.
 
     python dev/fix_colors.py STEP400.maxpat [--dry-run]
-
-A comment with only a text colour (the red caution) is left alone.
 """
 import argparse
 
 import maxpat
 
-TEXT_COLOR = [0.2, 0.2, 0.2, 1.0]
+BG_COLOR = [1.0, 1.0, 1.0, 1.0]
+TEXT_COLOR = [0.0, 0.0, 0.0, 1.0]
+# Short labels that are not headings although they have a background.
+PLAIN = {"resend"}
 
 
 def main():
@@ -18,14 +25,23 @@ def main():
     parser.add_argument("--dry-run", action="store_true")
     options = parser.parse_args()
     patch = maxpat.load(options.patch)
-    n = 0
+    headings = sentences = 0
     for box in patch.boxes():
-        if box.maxclass == "comment" and "bgcolor" in box.raw and "textcolor" not in box.raw:
+        if box.maxclass != "comment" or "bgcolor" not in box.raw:
+            continue
+        text = str(box.raw.get("text", "")).strip()
+        if text.endswith(".") or text in PLAIN:
+            box.raw.pop("bgcolor", None)
+            box.raw.pop("textcolor", None)
+            sentences += 1
+        else:
+            box.set("bgcolor", list(BG_COLOR))
             box.set("textcolor", list(TEXT_COLOR))
-            n += 1
+            headings += 1
     if not options.dry_run:
         maxpat.write(options.patch, patch)
-    print("{} comments {}".format(n, "would change" if options.dry_run else "changed"))
+    print("{} headings, {} sentences {}".format(
+        headings, sentences, "would change" if options.dry_run else "changed"))
 
 
 if __name__ == "__main__":
