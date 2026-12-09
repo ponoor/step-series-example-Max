@@ -219,6 +219,67 @@ def is_address(atom):
     return len(atom) > 1 and atom.startswith("/") and atom[1].isalpha()
 
 
+# --- Writing, in the way Max 9 saves a patcher --------------------------------
+
+def _scalar(value):
+    if value is True:
+        return "true"
+    if value is False:
+        return "false"
+    if value is None:
+        return "null"
+    if isinstance(value, float):
+        return repr(value)
+    if isinstance(value, int):
+        return str(value)
+    return json.dumps(value, ensure_ascii=False)
+
+
+def _dump(value, level, out):
+    pad = "    " * (level + 1)
+    if isinstance(value, dict):
+        if not value:
+            out.append("{  }")
+            return
+        out.append("{\n")
+        items = list(value.items())
+        for n, (key, item) in enumerate(items):
+            out.append(pad + json.dumps(key, ensure_ascii=False) + ": ")
+            _dump(item, level + 1, out)
+            out.append(",\n" if n < len(items) - 1 else "\n")
+        out.append("    " * level + "}")
+    elif isinstance(value, list):
+        if not value:
+            out.append("[  ]")
+        elif all(not isinstance(v, (dict, list)) for v in value):
+            out.append("[ " + ", ".join(_scalar(v) for v in value) + " ]")
+        else:
+            out.append("[\n")
+            for n, item in enumerate(value):
+                out.append(pad)
+                _dump(item, level + 1, out)
+                out.append(",\n" if n < len(value) - 1 else "\n")
+            out.append("    " * level + "]")
+    else:
+        out.append(_scalar(value))
+
+
+def dumps(data):
+    """Text of a patcher in the way Max 9 writes it (4 spaces, arrays of plain
+    values on one line, LF, no newline at the end)."""
+    out = []
+    _dump(data, 0, out)
+    return "".join(out)
+
+
+def write(path, data):
+    """Write ``data`` (a dict, or a Patch) to ``path`` as UTF-8 with LF."""
+    if isinstance(data, Patch):
+        data = data.data
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        f.write(dumps(data))
+
+
 # --- JSON round trip ---------------------------------------------------------
 
 def _strict(text):
